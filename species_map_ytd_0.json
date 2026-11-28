@@ -71,7 +71,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 4739,
+    "detections": 4746,
     "left_pct": 80.027,
     "top_pct": 51.189,
     "width_pct": 5.798,
@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2443,
+    "detections": 2447,
     "left_pct": 86.302,
     "top_pct": 51.578,
     "width_pct": 5.504,
@@ -281,11 +281,11 @@
   },
   {
     "common_name": "Green-winged Teal",
-    "detections": 182,
+    "detections": 185,
     "left_pct": 82.082,
-    "top_pct": 15.455,
+    "top_pct": 15.453,
     "width_pct": 5.504,
-    "height_pct": 4.912,
+    "height_pct": 4.916,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gnwtea"
   },
@@ -351,11 +351,11 @@
   },
   {
     "common_name": "Wood Duck",
-    "detections": 130,
+    "detections": 132,
     "left_pct": 91.109,
-    "top_pct": 15.395,
+    "top_pct": 15.393,
     "width_pct": 3.156,
-    "height_pct": 5.033,
+    "height_pct": 5.036,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wooduc"
   },

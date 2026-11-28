@@ -41,9 +41,9 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 2339,
+    "detections": 2341,
     "left_pct": 31.634,
-    "top_pct": 24.024,
+    "top_pct": 24.023,
     "width_pct": 5.022,
     "height_pct": 8.57,
     "site_name": "eBird",
@@ -51,7 +51,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2122,
+    "detections": 2123,
     "left_pct": 79.94,
     "top_pct": 57.266,
     "width_pct": 7.214,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 2113,
+    "detections": 2114,
     "left_pct": 37.25,
     "top_pct": 24.476,
     "width_pct": 6.118,
-    "height_pct": 7.665,
+    "height_pct": 7.666,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 745,
+    "detections": 746,
     "left_pct": 87.748,
-    "top_pct": 56.62,
+    "top_pct": 56.619,
     "width_pct": 6.849,
-    "height_pct": 8.668,
+    "height_pct": 8.669,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -261,11 +261,11 @@
   },
   {
     "common_name": "Wood Duck",
-    "detections": 50,
+    "detections": 52,
     "left_pct": 77.68,
-    "top_pct": 15.951,
+    "top_pct": 15.945,
     "width_pct": 3.927,
-    "height_pct": 6.521,
+    "height_pct": 6.533,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wooduc"
   },
