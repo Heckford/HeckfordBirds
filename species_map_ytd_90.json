@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 616,
+    "detections": 618,
     "left_pct": 81.407,
-    "top_pct": 54.92,
+    "top_pct": 54.918,
     "width_pct": 7.895,
-    "height_pct": 10.861,
+    "height_pct": 10.865,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 410,
+    "detections": 411,
     "left_pct": 23.356,
-    "top_pct": 40.558,
+    "top_pct": 40.557,
     "width_pct": 7.052,
-    "height_pct": 8.406,
+    "height_pct": 8.407,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
