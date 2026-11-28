@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 30270,
+    "detections": 30271,
     "left_pct": 6.032,
     "top_pct": 26.77,
     "width_pct": 6.972,
@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 24612,
+    "detections": 24613,
     "left_pct": 13.48,
     "top_pct": 26.188,
     "width_pct": 7.852,
@@ -62,7 +62,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 4820,
-    "left_pct": 38.286,
+    "left_pct": 38.285,
     "top_pct": 27.293,
     "width_pct": 4.917,
     "height_pct": 5.94,
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 2703,
+    "detections": 2704,
     "left_pct": 8.178,
     "top_pct": 36.128,
     "width_pct": 4.036,
@@ -243,7 +243,7 @@
     "common_name": "Hermit Thrush",
     "detections": 253,
     "left_pct": 41.239,
-    "top_pct": 36.147,
+    "top_pct": 36.146,
     "width_pct": 4.33,
     "height_pct": 5.635,
     "site_name": "eBird",
@@ -262,7 +262,7 @@
   {
     "common_name": "Great Blue Heron",
     "detections": 247,
-    "left_pct": 76.393,
+    "left_pct": 76.394,
     "top_pct": 14.586,
     "width_pct": 5.211,
     "height_pct": 6.651,
@@ -280,24 +280,24 @@
     "target_url": "https://ebird.org/species/gocspa"
   },
   {
+    "common_name": "Green-winged Teal",
+    "detections": 182,
+    "left_pct": 82.081,
+    "top_pct": 15.455,
+    "width_pct": 5.504,
+    "height_pct": 4.912,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/gnwtea"
+  },
+  {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 179,
     "left_pct": 13.774,
-    "top_pct": 43.612,
+    "top_pct": 43.735,
     "width_pct": 6.385,
-    "height_pct": 4.876,
+    "height_pct": 4.63,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
-  },
-  {
-    "common_name": "Green-winged Teal",
-    "detections": 171,
-    "left_pct": 82.081,
-    "top_pct": 15.147,
-    "width_pct": 5.504,
-    "height_pct": 5.528,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/gnwtea"
   },
   {
     "common_name": "Savannah Sparrow",
@@ -823,7 +823,7 @@
     "common_name": "Bohemian Waxwing",
     "detections": 12,
     "left_pct": 13.334,
-    "top_pct": 62.044,
+    "top_pct": 62.043,
     "width_pct": 5.211,
     "height_pct": 4.968,
     "site_name": "eBird",
@@ -1005,14 +1005,14 @@
     "left_pct": 39.221,
     "top_pct": 67.727,
     "width_pct": 6.678,
-    "height_pct": 5.088,
+    "height_pct": 5.089,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whcspa"
   },
   {
     "common_name": "Northern Pintail",
     "detections": 3,
-    "left_pct": 73.696,
+    "left_pct": 73.697,
     "top_pct": 34.33,
     "width_pct": 5.211,
     "height_pct": 4.267,
@@ -1042,7 +1042,7 @@
   {
     "common_name": "Townsend's Solitaire",
     "detections": 3,
-    "left_pct": 6.766,
+    "left_pct": 6.765,
     "top_pct": 73.906,
     "width_pct": 6.385,
     "height_pct": 4.271,
