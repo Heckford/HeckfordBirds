@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Northern Flicker",
-    "detections": 4756,
+    "detections": 4755,
     "left_pct": 73.735,
     "top_pct": 56.691,
     "width_pct": 6.379,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2923,
+    "detections": 2927,
     "left_pct": 80.698,
-    "top_pct": 57.128,
+    "top_pct": 57.127,
     "width_pct": 7.098,
-    "height_pct": 8.705,
+    "height_pct": 8.707,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -312,7 +312,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 47,
-    "left_pct": 4.226,
+    "left_pct": 4.223,
     "top_pct": 51.635,
     "width_pct": 6.379,
     "height_pct": 6.683,
@@ -352,7 +352,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 34,
-    "left_pct": 11.189,
+    "left_pct": 11.186,
     "top_pct": 52.237,
     "width_pct": 8.535,
     "height_pct": 5.48,
@@ -362,7 +362,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 33,
-    "left_pct": 20.309,
+    "left_pct": 20.306,
     "top_pct": 51.64,
     "width_pct": 7.817,
     "height_pct": 6.674,
@@ -411,11 +411,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 29,
-    "left_pct": 28.71,
-    "top_pct": 52.17,
-    "width_pct": 3.243,
-    "height_pct": 5.614,
+    "detections": 30,
+    "left_pct": 28.706,
+    "top_pct": 52.166,
+    "width_pct": 3.249,
+    "height_pct": 5.621,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -432,7 +432,7 @@
   {
     "common_name": "Townsend's Warbler",
     "detections": 25,
-    "left_pct": 32.536,
+    "left_pct": 32.539,
     "top_pct": 52.032,
     "width_pct": 7.098,
     "height_pct": 5.89,
@@ -442,7 +442,7 @@
   {
     "common_name": "American Robin",
     "detections": 24,
-    "left_pct": 40.218,
+    "left_pct": 40.221,
     "top_pct": 51.776,
     "width_pct": 5.66,
     "height_pct": 6.401,
