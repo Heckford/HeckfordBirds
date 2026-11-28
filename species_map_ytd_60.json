@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 12215,
+    "detections": 12219,
     "left_pct": 6.679,
     "top_pct": 24.329,
     "width_pct": 8.535,
@@ -15,7 +15,7 @@
     "left_pct": 15.798,
     "top_pct": 23.8,
     "width_pct": 9.613,
-    "height_pct": 9.612,
+    "height_pct": 9.611,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -32,7 +32,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 3851,
-    "left_pct": 25.995,
+    "left_pct": 25.996,
     "top_pct": 24.485,
     "width_pct": 5.301,
     "height_pct": 8.24,
@@ -44,7 +44,7 @@
     "detections": 3319,
     "left_pct": 31.88,
     "top_pct": 24.405,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 8.4,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
@@ -81,10 +81,10 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1664,
+    "detections": 1665,
     "left_pct": 12.429,
     "top_pct": 34.287,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 8.426,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
@@ -105,7 +105,7 @@
     "left_pct": 88.38,
     "top_pct": 57.755,
     "width_pct": 6.738,
-    "height_pct": 8.293,
+    "height_pct": 8.292,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -115,7 +115,7 @@
     "left_pct": 17.954,
     "top_pct": 34.381,
     "width_pct": 5.66,
-    "height_pct": 8.239,
+    "height_pct": 8.238,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -204,7 +204,7 @@
     "detections": 146,
     "left_pct": 4.455,
     "top_pct": 43.589,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 7.166,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
@@ -214,7 +214,7 @@
     "detections": 145,
     "left_pct": 61.633,
     "top_pct": 50.87,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 6.308,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
@@ -223,7 +223,7 @@
     "common_name": "Hermit Thrush",
     "detections": 124,
     "left_pct": 9.981,
-    "top_pct": 43.721,
+    "top_pct": 43.722,
     "width_pct": 5.301,
     "height_pct": 6.901,
     "site_name": "eBird",
@@ -295,7 +295,7 @@
     "left_pct": 84.539,
     "top_pct": 15.757,
     "width_pct": 6.738,
-    "height_pct": 6.645,
+    "height_pct": 6.644,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gnwtea"
   },
@@ -374,7 +374,7 @@
     "detections": 31,
     "left_pct": 82.315,
     "top_pct": 24.052,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 6.136,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
@@ -643,7 +643,7 @@
     "common_name": "Pine Grosbeak",
     "detections": 8,
     "left_pct": 41.494,
-    "top_pct": 59.191,
+    "top_pct": 59.19,
     "width_pct": 5.301,
     "height_pct": 6.729,
     "site_name": "eBird",
@@ -653,7 +653,7 @@
     "common_name": "American Goldfinch",
     "detections": 8,
     "left_pct": 2.838,
-    "top_pct": 66.796,
+    "top_pct": 66.795,
     "width_pct": 7.098,
     "height_pct": 6.356,
     "site_name": "eBird",
@@ -715,7 +715,7 @@
     "left_pct": 28.399,
     "top_pct": 67.44,
     "width_pct": 4.223,
-    "height_pct": 5.068,
+    "height_pct": 5.067,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eamwre1"
   },
@@ -733,7 +733,7 @@
     "common_name": "Sandhill Crane",
     "detections": 4,
     "left_pct": 88.559,
-    "top_pct": 76.999,
+    "top_pct": 76.998,
     "width_pct": 5.66,
     "height_pct": 6.048,
     "site_name": "eBird",
@@ -744,7 +744,7 @@
     "detections": 4,
     "left_pct": 72.05,
     "top_pct": 39.424,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 5.215,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/horgre"
@@ -794,7 +794,7 @@
     "detections": 3,
     "left_pct": 33.206,
     "top_pct": 67.083,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 5.78,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/purfin"
@@ -854,7 +854,7 @@
     "detections": 2,
     "left_pct": 64.005,
     "top_pct": 65.114,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 6.146,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wesgul"
@@ -984,7 +984,7 @@
     "detections": 1,
     "left_pct": 15.798,
     "top_pct": 81.085,
-    "width_pct": 4.941,
+    "width_pct": 4.942,
     "height_pct": 5.073,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/snobun"
@@ -1013,7 +1013,7 @@
     "common_name": "Virginia Rail",
     "detections": 1,
     "left_pct": 88.2,
-    "top_pct": 84.196,
+    "top_pct": 84.195,
     "width_pct": 5.301,
     "height_pct": 5.832,
     "site_name": "eBird",
