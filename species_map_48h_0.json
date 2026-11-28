@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 113,
+    "detections": 114,
     "left_pct": 19.872,
-    "top_pct": 21.849,
+    "top_pct": 21.84,
     "width_pct": 16.493,
-    "height_pct": 16.175,
+    "height_pct": 16.195,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 79,
-    "left_pct": 4.776,
-    "top_pct": 39.962,
-    "width_pct": 8.515,
-    "height_pct": 13.114,
+    "detections": 83,
+    "left_pct": 4.742,
+    "top_pct": 39.924,
+    "width_pct": 8.583,
+    "height_pct": 13.19,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -72,7 +72,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 22,
-    "left_pct": 14.102,
+    "left_pct": 14.137,
     "top_pct": 39.618,
     "width_pct": 8.371,
     "height_pct": 13.801,
@@ -122,7 +122,7 @@
   {
     "common_name": "Red-breasted Nuthatch",
     "detections": 12,
-    "left_pct": 23.286,
+    "left_pct": 23.32,
     "top_pct": 41.349,
     "width_pct": 13.994,
     "height_pct": 10.339,
@@ -132,7 +132,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 5,
-    "left_pct": 38.092,
+    "left_pct": 38.126,
     "top_pct": 41.002,
     "width_pct": 8.996,
     "height_pct": 11.033,
