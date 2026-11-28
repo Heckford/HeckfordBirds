@@ -291,11 +291,11 @@
   },
   {
     "common_name": "Green-winged Teal",
-    "detections": 170,
+    "detections": 171,
     "left_pct": 82.081,
-    "top_pct": 15.148,
+    "top_pct": 15.147,
     "width_pct": 5.504,
-    "height_pct": 5.526,
+    "height_pct": 5.528,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gnwtea"
   },
