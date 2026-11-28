@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 1409,
+    "detections": 1410,
     "left_pct": 77.666,
     "top_pct": 51.66,
     "width_pct": 7.199,
-    "height_pct": 7.456,
+    "height_pct": 7.457,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 1204,
+    "detections": 1205,
     "left_pct": 14.452,
-    "top_pct": 38.157,
+    "top_pct": 38.156,
     "width_pct": 6.105,
-    "height_pct": 7.64,
+    "height_pct": 7.641,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -271,11 +271,11 @@
   },
   {
     "common_name": "Wood Duck",
-    "detections": 31,
+    "detections": 32,
     "left_pct": 78.942,
-    "top_pct": 15.541,
+    "top_pct": 15.536,
     "width_pct": 3.918,
-    "height_pct": 6.224,
+    "height_pct": 6.234,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wooduc"
   },

@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 604,
+    "detections": 605,
     "left_pct": 85.356,
     "top_pct": 56.327,
     "width_pct": 8.285,
-    "height_pct": 8.347,
+    "height_pct": 8.349,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -251,11 +251,11 @@
   },
   {
     "common_name": "Wood Duck",
-    "detections": 11,
+    "detections": 12,
     "left_pct": 78.906,
-    "top_pct": 16.228,
+    "top_pct": 16.214,
     "width_pct": 4.51,
-    "height_pct": 6.927,
+    "height_pct": 6.956,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wooduc"
   },
