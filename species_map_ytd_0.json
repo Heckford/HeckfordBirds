@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 24617,
+    "detections": 24618,
     "left_pct": 13.48,
     "top_pct": 26.188,
     "width_pct": 7.852,
@@ -51,7 +51,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 6888,
+    "detections": 6889,
     "left_pct": 33.772,
     "top_pct": 26.573,
     "width_pct": 4.036,
@@ -71,9 +71,9 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 4726,
+    "detections": 4731,
     "left_pct": 80.026,
-    "top_pct": 50.383,
+    "top_pct": 50.382,
     "width_pct": 5.798,
     "height_pct": 5.709,
     "site_name": "eBird",
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 2694,
+    "detections": 2698,
     "left_pct": 12.692,
     "top_pct": 35.723,
     "width_pct": 4.623,
-    "height_pct": 6.481,
+    "height_pct": 6.482,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -341,11 +341,11 @@
   },
   {
     "common_name": "Mallard",
-    "detections": 131,
+    "detections": 133,
     "left_pct": 88.062,
-    "top_pct": 15.197,
+    "top_pct": 15.195,
     "width_pct": 2.569,
-    "height_pct": 5.428,
+    "height_pct": 5.432,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mallar3"
   },
