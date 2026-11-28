@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2119,
+    "detections": 2122,
     "left_pct": 79.943,
     "top_pct": 57.272,
     "width_pct": 7.215,
-    "height_pct": 7.377,
+    "height_pct": 7.378,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -241,11 +241,11 @@
   },
   {
     "common_name": "Trumpeter Swan",
-    "detections": 74,
+    "detections": 75,
     "left_pct": 71.335,
-    "top_pct": 15.38,
+    "top_pct": 15.377,
     "width_pct": 5.753,
-    "height_pct": 7.664,
+    "height_pct": 7.67,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/truswa"
   },

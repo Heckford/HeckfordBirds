@@ -71,7 +71,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 4734,
+    "detections": 4737,
     "left_pct": 80.026,
     "top_pct": 50.383,
     "width_pct": 5.798,
@@ -531,11 +531,11 @@
   },
   {
     "common_name": "Common Loon",
-    "detections": 58,
+    "detections": 61,
     "left_pct": 88.264,
-    "top_pct": 21.995,
+    "top_pct": 21.99,
     "width_pct": 3.743,
-    "height_pct": 5.1,
+    "height_pct": 5.11,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
