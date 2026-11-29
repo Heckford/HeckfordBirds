@@ -73,7 +73,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 606,
     "left_pct": 69.207,
-    "top_pct": 69.347,
+    "top_pct": 69.406,
     "width_pct": 7.91,
     "height_pct": 7.577,
     "site_name": "eBird",
@@ -110,12 +110,22 @@
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
+    "common_name": "Hairy Woodpecker",
+    "detections": 244,
+    "left_pct": 77.802,
+    "top_pct": 68.626,
+    "width_pct": 7.488,
+    "height_pct": 9.137,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
+  },
+  {
     "common_name": "Varied Thrush",
     "detections": 216,
     "left_pct": 31.267,
-    "top_pct": 41.622,
+    "top_pct": 41.691,
     "width_pct": 6.222,
-    "height_pct": 8.739,
+    "height_pct": 8.602,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -128,16 +138,6 @@
     "height_pct": 6.877,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
-  },
-  {
-    "common_name": "Hairy Woodpecker",
-    "detections": 210,
-    "left_pct": 77.802,
-    "top_pct": 68.626,
-    "width_pct": 7.488,
-    "height_pct": 9.02,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Glaucous-winged Gull",
@@ -243,7 +243,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 17,
     "left_pct": 85.976,
-    "top_pct": 68.651,
+    "top_pct": 68.71,
     "width_pct": 7.488,
     "height_pct": 8.968,
     "site_name": "eBird",
@@ -393,7 +393,7 @@
     "common_name": "Pileated Woodpecker",
     "detections": 3,
     "left_pct": 71.607,
-    "top_pct": 78.674,
+    "top_pct": 78.791,
     "width_pct": 8.753,
     "height_pct": 7.11,
     "site_name": "eBird",
@@ -503,7 +503,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 2,
     "left_pct": 81.045,
-    "top_pct": 79.095,
+    "top_pct": 79.213,
     "width_pct": 10.019,
     "height_pct": 6.268,
     "site_name": "eBird",
