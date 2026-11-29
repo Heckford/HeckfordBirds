@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Northern Flicker",
-    "detections": 4303,
+    "detections": 4304,
     "left_pct": 73.085,
     "top_pct": 57.025,
     "width_pct": 6.454,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2339,
+    "detections": 2345,
     "left_pct": 80.13,
-    "top_pct": 57.551,
+    "top_pct": 57.55,
     "width_pct": 7.181,
-    "height_pct": 8.932,
+    "height_pct": 8.934,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 2132,
+    "detections": 2135,
     "left_pct": 37.164,
-    "top_pct": 25.224,
+    "top_pct": 25.223,
     "width_pct": 6.09,
-    "height_pct": 7.62,
+    "height_pct": 7.621,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -953,7 +953,7 @@
     "common_name": "Mourning Dove",
     "detections": 1,
     "left_pct": 83.834,
-    "top_pct": 84.062,
+    "top_pct": 84.063,
     "width_pct": 5.363,
     "height_pct": 5.614,
     "site_name": "eBird",
