@@ -222,7 +222,7 @@
   {
     "common_name": "Canada Goose",
     "detections": 332,
-    "left_pct": 71.625,
+    "left_pct": 71.624,
     "top_pct": 14.993,
     "width_pct": 4.006,
     "height_pct": 5.737,
@@ -262,7 +262,7 @@
   {
     "common_name": "Great Blue Heron",
     "detections": 249,
-    "left_pct": 76.104,
+    "left_pct": 76.103,
     "top_pct": 14.562,
     "width_pct": 5.171,
     "height_pct": 6.598,
@@ -282,7 +282,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 185,
-    "left_pct": 81.749,
+    "left_pct": 81.747,
     "top_pct": 15.424,
     "width_pct": 5.462,
     "height_pct": 4.875,
@@ -342,7 +342,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 141,
-    "left_pct": 87.685,
+    "left_pct": 87.683,
     "top_pct": 15.254,
     "width_pct": 3.132,
     "height_pct": 5.215,
@@ -351,11 +351,11 @@
   },
   {
     "common_name": "Mallard",
-    "detections": 136,
-    "left_pct": 91.29,
-    "top_pct": 15.441,
-    "width_pct": 2.719,
-    "height_pct": 4.842,
+    "detections": 138,
+    "left_pct": 91.289,
+    "top_pct": 15.439,
+    "width_pct": 2.722,
+    "height_pct": 4.845,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mallar3"
   },

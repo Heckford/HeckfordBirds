@@ -252,7 +252,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 100,
-    "left_pct": 73.069,
+    "left_pct": 73.065,
     "top_pct": 15.892,
     "width_pct": 3.865,
     "height_pct": 6.286,
@@ -262,7 +262,7 @@
   {
     "common_name": "Trumpeter Swan",
     "detections": 93,
-    "left_pct": 77.518,
+    "left_pct": 77.514,
     "top_pct": 15.279,
     "width_pct": 5.663,
     "height_pct": 7.511,
@@ -282,7 +282,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 66,
-    "left_pct": 83.765,
+    "left_pct": 83.761,
     "top_pct": 16.07,
     "width_pct": 6.741,
     "height_pct": 5.93,
@@ -311,11 +311,11 @@
   },
   {
     "common_name": "Mallard",
-    "detections": 45,
-    "left_pct": 91.091,
-    "top_pct": 16.1,
-    "width_pct": 3.265,
-    "height_pct": 5.869,
+    "detections": 47,
+    "left_pct": 91.086,
+    "top_pct": 16.095,
+    "width_pct": 3.274,
+    "height_pct": 5.879,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mallar3"
   },
