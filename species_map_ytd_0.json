@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Northern Flicker",
-    "detections": 8803,
+    "detections": 8805,
     "left_pct": 74.311,
     "top_pct": 50.046,
     "width_pct": 5.186,
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 2815,
+    "detections": 2837,
     "left_pct": 8.341,
-    "top_pct": 36.191,
+    "top_pct": 36.189,
     "width_pct": 4.017,
-    "height_pct": 5.651,
+    "height_pct": 5.655,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -113,7 +113,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 2462,
     "left_pct": 86.217,
-    "top_pct": 51.377,
+    "top_pct": 51.378,
     "width_pct": 5.478,
     "height_pct": 4.903,
     "site_name": "eBird",

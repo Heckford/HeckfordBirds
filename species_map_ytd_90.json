@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 941,
+    "detections": 949,
     "left_pct": 37.252,
-    "top_pct": 27.64,
+    "top_pct": 27.635,
     "width_pct": 5.8,
-    "height_pct": 10.812,
+    "height_pct": 10.822,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
