@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 3925,
+    "detections": 3926,
     "left_pct": 25.526,
     "top_pct": 24.386,
     "width_pct": 5.311,
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3167,
+    "detections": 3171,
     "left_pct": 80.46,
-    "top_pct": 59.078,
+    "top_pct": 59.077,
     "width_pct": 7.111,
-    "height_pct": 7.264,
+    "height_pct": 7.265,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -81,7 +81,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1794,
+    "detections": 1795,
     "left_pct": 11.934,
     "top_pct": 34.379,
     "width_pct": 4.951,
@@ -152,7 +152,7 @@
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 285,
-    "left_pct": 48.355,
+    "left_pct": 48.353,
     "top_pct": 50.171,
     "width_pct": 7.832,
     "height_pct": 6.941,
@@ -192,7 +192,7 @@
   {
     "common_name": "Killdeer",
     "detections": 172,
-    "left_pct": 56.772,
+    "left_pct": 56.769,
     "top_pct": 50.485,
     "width_pct": 3.567,
     "height_pct": 6.312,
@@ -212,7 +212,7 @@
   {
     "common_name": "Herring Gull",
     "detections": 145,
-    "left_pct": 60.924,
+    "left_pct": 60.921,
     "top_pct": 50.484,
     "width_pct": 4.951,
     "height_pct": 6.314,
@@ -370,12 +370,22 @@
     "target_url": "https://ebird.org/species/orcwar"
   },
   {
+    "common_name": "Dunlin",
+    "detections": 32,
+    "left_pct": 66.458,
+    "top_pct": 50.382,
+    "width_pct": 2.811,
+    "height_pct": 6.518,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/dunlin"
+  },
+  {
     "common_name": "Canada Goose",
     "detections": 31,
     "left_pct": 82.08,
-    "top_pct": 24.438,
+    "top_pct": 24.241,
     "width_pct": 4.951,
-    "height_pct": 6.144,
+    "height_pct": 6.537,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
   },
@@ -388,16 +398,6 @@
     "height_pct": 5.546,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cacgoo1"
-  },
-  {
-    "common_name": "Dunlin",
-    "detections": 31,
-    "left_pct": 66.46,
-    "top_pct": 50.387,
-    "width_pct": 2.806,
-    "height_pct": 6.509,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/dunlin"
   },
   {
     "common_name": "Bushtit",
