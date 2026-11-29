@@ -40,24 +40,24 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
+    "common_name": "Dark-eyed Junco",
+    "detections": 3159,
+    "left_pct": 31.881,
+    "top_pct": 24.779,
+    "width_pct": 6.023,
+    "height_pct": 7.549,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/daejun"
+  },
+  {
     "common_name": "Anna's Hummingbird",
     "detections": 3150,
     "left_pct": 79.986,
-    "top_pct": 57.572,
+    "top_pct": 58.326,
     "width_pct": 7.102,
-    "height_pct": 8.766,
+    "height_pct": 7.259,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
-  },
-  {
-    "common_name": "Dark-eyed Junco",
-    "detections": 3150,
-    "left_pct": 31.881,
-    "top_pct": 24.149,
-    "width_pct": 6.023,
-    "height_pct": 8.81,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Song Sparrow",
@@ -81,7 +81,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1742,
+    "detections": 1744,
     "left_pct": 12.417,
     "top_pct": 34.413,
     "width_pct": 4.945,
@@ -100,24 +100,24 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
+    "common_name": "Belted Kingfisher",
+    "detections": 768,
+    "left_pct": 87.673,
+    "top_pct": 57.809,
+    "width_pct": 6.743,
+    "height_pct": 8.293,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/belkin1"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 768,
     "left_pct": 17.946,
-    "top_pct": 34.804,
+    "top_pct": 34.508,
     "width_pct": 5.664,
-    "height_pct": 7.675,
+    "height_pct": 8.266,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
-  },
-  {
-    "common_name": "Belted Kingfisher",
-    "detections": 766,
-    "left_pct": 87.673,
-    "top_pct": 59.001,
-    "width_pct": 6.743,
-    "height_pct": 5.909,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Varied Thrush",

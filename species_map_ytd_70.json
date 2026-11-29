@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 2119,
+    "detections": 2120,
     "left_pct": 37.471,
     "top_pct": 24.746,
     "width_pct": 6.099,
-    "height_pct": 7.635,
+    "height_pct": 7.636,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1522,
+    "detections": 1524,
     "left_pct": 12.345,
-    "top_pct": 34.458,
+    "top_pct": 34.457,
     "width_pct": 5.007,
-    "height_pct": 8.757,
+    "height_pct": 8.758,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 739,
+    "detections": 741,
     "left_pct": 87.632,
-    "top_pct": 57.794,
+    "top_pct": 57.793,
     "width_pct": 6.828,
-    "height_pct": 8.627,
+    "height_pct": 8.629,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },

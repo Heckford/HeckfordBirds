@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 116,
-    "left_pct": 13.893,
-    "top_pct": 46.531,
+    "detections": 125,
+    "left_pct": 14.032,
+    "top_pct": 46.477,
     "width_pct": 8.834,
-    "height_pct": 11.666,
+    "height_pct": 11.773,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -60,29 +60,29 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 104,
-    "left_pct": 77.754,
-    "top_pct": 55.793,
-    "width_pct": 9.372,
-    "height_pct": 15.213,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Pacific Wren",
-    "detections": 103,
-    "left_pct": 23.427,
-    "top_pct": 46.624,
-    "width_pct": 7.495,
-    "height_pct": 11.478,
+    "detections": 105,
+    "left_pct": 23.566,
+    "top_pct": 45.495,
+    "width_pct": 7.218,
+    "height_pct": 13.738,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
+    "common_name": "Hairy Woodpecker",
+    "detections": 104,
+    "left_pct": 77.754,
+    "top_pct": 56.791,
+    "width_pct": 9.372,
+    "height_pct": 13.216,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
+  },
+  {
     "common_name": "Steller's Jay",
     "detections": 92,
-    "left_pct": 31.622,
+    "left_pct": 31.484,
     "top_pct": 44.776,
     "width_pct": 7.757,
     "height_pct": 15.175,
@@ -92,7 +92,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 44,
-    "left_pct": 40.079,
+    "left_pct": 39.941,
     "top_pct": 45.864,
     "width_pct": 8.295,
     "height_pct": 12.999,
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 21,
+    "detections": 23,
     "left_pct": 76.946,
-    "top_pct": 74.185,
+    "top_pct": 74.156,
     "width_pct": 9.911,
-    "height_pct": 8.572,
+    "height_pct": 8.631,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
