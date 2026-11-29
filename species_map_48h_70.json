@@ -40,24 +40,24 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Song Sparrow",
-    "detections": 105,
-    "left_pct": 9.901,
-    "top_pct": 43.511,
-    "width_pct": 8.404,
-    "height_pct": 15.472,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/sonspa"
-  },
-  {
     "common_name": "Bald Eagle",
-    "detections": 102,
-    "left_pct": 54.365,
+    "detections": 105,
+    "left_pct": 55.209,
     "top_pct": 16.771,
-    "width_pct": 8.834,
-    "height_pct": 14.483,
+    "width_pct": 7.145,
+    "height_pct": 17.665,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
+  },
+  {
+    "common_name": "Song Sparrow",
+    "detections": 105,
+    "left_pct": 9.903,
+    "top_pct": 42.777,
+    "width_pct": 8.399,
+    "height_pct": 16.94,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Hairy Woodpecker",
@@ -72,7 +72,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 88,
-    "left_pct": 19.12,
+    "left_pct": 19.117,
     "top_pct": 43.261,
     "width_pct": 10.279,
     "height_pct": 15.971,
@@ -82,7 +82,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 85,
-    "left_pct": 30.214,
+    "left_pct": 30.211,
     "top_pct": 42.173,
     "width_pct": 9.026,
     "height_pct": 18.147,
@@ -92,7 +92,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 31,
-    "left_pct": 40.054,
+    "left_pct": 40.051,
     "top_pct": 43.766,
     "width_pct": 9.652,
     "height_pct": 14.961,
@@ -213,7 +213,7 @@
     "common_name": "Herring Gull",
     "detections": 2,
     "left_pct": 54.583,
-    "top_pct": 52.231,
+    "top_pct": 55.413,
     "width_pct": 8.399,
     "height_pct": 10.205,
     "site_name": "eBird",
@@ -243,7 +243,7 @@
     "common_name": "Great Horned Owl",
     "detections": 1,
     "left_pct": 53.329,
-    "top_pct": 32.476,
+    "top_pct": 35.658,
     "width_pct": 10.906,
     "height_pct": 12.116,
     "site_name": "eBird",
