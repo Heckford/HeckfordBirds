@@ -3,7 +3,7 @@
     "common_name": "Chestnut-backed Chickadee",
     "detections": 128,
     "left_pct": 7.211,
-    "top_pct": 24.916,
+    "top_pct": 25.037,
     "width_pct": 20.455,
     "height_pct": 20.027,
     "site_name": "eBird",
@@ -12,7 +12,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 82,
-    "left_pct": 64.702,
+    "left_pct": 65.864,
     "top_pct": 56.929,
     "width_pct": 15.031,
     "height_pct": 18.801,
@@ -23,7 +23,7 @@
     "common_name": "Golden-crowned Kinglet",
     "detections": 73,
     "left_pct": 28.673,
-    "top_pct": 25.401,
+    "top_pct": 25.522,
     "width_pct": 18.131,
     "height_pct": 19.056,
     "site_name": "eBird",
@@ -32,8 +32,8 @@
   {
     "common_name": "Steller's Jay",
     "detections": 61,
-    "left_pct": 7.698,
-    "top_pct": 46.454,
+    "left_pct": 8.861,
+    "top_pct": 46.574,
     "width_pct": 12.02,
     "height_pct": 20.169,
     "site_name": "eBird",
@@ -42,7 +42,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 60,
-    "left_pct": 51.756,
+    "left_pct": 52.919,
     "top_pct": 18.016,
     "width_pct": 9.543,
     "height_pct": 23.919,
@@ -52,37 +52,37 @@
   {
     "common_name": "Pacific Wren",
     "detections": 44,
-    "left_pct": 20.725,
-    "top_pct": 47.67,
+    "left_pct": 21.887,
+    "top_pct": 47.79,
     "width_pct": 11.877,
     "height_pct": 17.737,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Dark-eyed Junco",
-    "detections": 15,
-    "left_pct": 33.61,
-    "top_pct": 48.889,
-    "width_pct": 12.707,
-    "height_pct": 15.298,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/daejun"
-  },
-  {
     "common_name": "Song Sparrow",
-    "detections": 13,
-    "left_pct": 5.777,
-    "top_pct": 68.134,
+    "detections": 24,
+    "left_pct": 34.772,
+    "top_pct": 47.623,
     "width_pct": 10.383,
-    "height_pct": 18.09,
+    "height_pct": 18.071,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
+    "common_name": "Dark-eyed Junco",
+    "detections": 15,
+    "left_pct": 4.615,
+    "top_pct": 68.254,
+    "width_pct": 12.707,
+    "height_pct": 17.849,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/daejun"
+  },
+  {
     "common_name": "Hairy Woodpecker",
     "detections": 10,
-    "left_pct": 80.741,
+    "left_pct": 81.903,
     "top_pct": 56.874,
     "width_pct": 13.482,
     "height_pct": 18.912,
@@ -92,7 +92,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 10,
-    "left_pct": 65.09,
+    "left_pct": 66.252,
     "top_pct": 78.862,
     "width_pct": 14.257,
     "height_pct": 12.697,
@@ -102,7 +102,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 4,
-    "left_pct": 17.167,
+    "left_pct": 18.329,
     "top_pct": 69.314,
     "width_pct": 13.482,
     "height_pct": 15.729,
@@ -112,7 +112,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 4,
-    "left_pct": 80.353,
+    "left_pct": 81.516,
     "top_pct": 77.297,
     "width_pct": 13.482,
     "height_pct": 15.827,
@@ -122,7 +122,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 3,
-    "left_pct": 67.801,
+    "left_pct": 68.964,
     "top_pct": 18.051,
     "width_pct": 8.058,
     "height_pct": 14.134,
@@ -132,7 +132,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 2,
-    "left_pct": 76.867,
+    "left_pct": 78.029,
     "top_pct": 18.016,
     "width_pct": 14.257,
     "height_pct": 14.206,
@@ -142,7 +142,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 2,
-    "left_pct": 31.656,
+    "left_pct": 32.818,
     "top_pct": 69.843,
     "width_pct": 16.581,
     "height_pct": 14.67,
@@ -152,7 +152,7 @@
   {
     "common_name": "Common Loon",
     "detections": 2,
-    "left_pct": 74.658,
+    "left_pct": 75.821,
     "top_pct": 33.732,
     "width_pct": 9.608,
     "height_pct": 13.698,
@@ -162,7 +162,7 @@
   {
     "common_name": "Herring Gull",
     "detections": 1,
-    "left_pct": 51.337,
+    "left_pct": 52.499,
     "top_pct": 51.378,
     "width_pct": 10.383,
     "height_pct": 12.721,

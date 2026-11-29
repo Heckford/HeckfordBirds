@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 8180,
+    "detections": 8181,
     "left_pct": 6.344,
     "top_pct": 24.231,
     "width_pct": 8.647,
@@ -23,8 +23,8 @@
     "common_name": "Northern Flicker",
     "detections": 4295,
     "left_pct": 72.789,
-    "top_pct": 56.124,
-    "width_pct": 6.462,
+    "top_pct": 56.125,
+    "width_pct": 6.463,
     "height_pct": 10.017,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
@@ -32,7 +32,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 3638,
-    "left_pct": 25.914,
+    "left_pct": 25.913,
     "top_pct": 24.249,
     "width_pct": 5.37,
     "height_pct": 8.627,
@@ -45,7 +45,7 @@
     "left_pct": 79.844,
     "top_pct": 56.66,
     "width_pct": 7.191,
-    "height_pct": 8.947,
+    "height_pct": 8.946,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -53,7 +53,7 @@
     "common_name": "Dark-eyed Junco",
     "detections": 2116,
     "left_pct": 31.875,
-    "top_pct": 24.104,
+    "top_pct": 24.105,
     "width_pct": 6.098,
     "height_pct": 8.917,
     "site_name": "eBird",
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 2082,
+    "detections": 2109,
     "left_pct": 38.565,
-    "top_pct": 24.342,
+    "top_pct": 24.336,
     "width_pct": 5.006,
-    "height_pct": 8.443,
+    "height_pct": 8.453,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -134,7 +134,7 @@
     "detections": 381,
     "left_pct": 72.243,
     "top_pct": 67.029,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 7.538,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
@@ -242,7 +242,7 @@
   {
     "common_name": "Golden-crowned Sparrow",
     "detections": 72,
-    "left_pct": 18.382,
+    "left_pct": 18.381,
     "top_pct": 44.141,
     "width_pct": 8.647,
     "height_pct": 7.002,
@@ -273,8 +273,8 @@
     "common_name": "Downy Woodpecker",
     "detections": 46,
     "left_pct": 79.297,
-    "top_pct": 67.746,
-    "width_pct": 6.462,
+    "top_pct": 67.745,
+    "width_pct": 6.463,
     "height_pct": 6.105,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dowwoo"
@@ -304,7 +304,7 @@
     "detections": 40,
     "left_pct": 39.544,
     "top_pct": 44.186,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 6.913,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/evegro"
@@ -334,7 +334,7 @@
     "detections": 25,
     "left_pct": 74.428,
     "top_pct": 22.893,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 7.128,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grbher3"
@@ -404,7 +404,7 @@
     "detections": 18,
     "left_pct": 61.754,
     "top_pct": 15.457,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 7.197,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
@@ -414,7 +414,7 @@
     "detections": 18,
     "left_pct": 17.514,
     "top_pct": 52.138,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 6.546,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
@@ -432,8 +432,8 @@
   {
     "common_name": "American Robin",
     "detections": 16,
-    "left_pct": 33.807,
-    "top_pct": 52.38,
+    "left_pct": 33.806,
+    "top_pct": 52.379,
     "width_pct": 5.734,
     "height_pct": 6.062,
     "site_name": "eBird",
@@ -483,7 +483,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 11,
     "left_pct": 86.352,
-    "top_pct": 67.978,
+    "top_pct": 67.977,
     "width_pct": 8.647,
     "height_pct": 5.641,
     "site_name": "eBird",
@@ -494,7 +494,7 @@
     "detections": 9,
     "left_pct": 48.259,
     "top_pct": 24.194,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 6.039,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/perfal"
@@ -572,7 +572,7 @@
   {
     "common_name": "Red Crossbill",
     "detections": 7,
-    "left_pct": 15.219,
+    "left_pct": 15.218,
     "top_pct": 59.749,
     "width_pct": 5.37,
     "height_pct": 5.965,
@@ -582,7 +582,7 @@
   {
     "common_name": "Tundra Swan",
     "detections": 6,
-    "left_pct": 87.011,
+    "left_pct": 87.012,
     "top_pct": 31.509,
     "width_pct": 4.642,
     "height_pct": 5.359,
@@ -604,7 +604,7 @@
     "detections": 5,
     "left_pct": 21.18,
     "top_pct": 59.678,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 6.108,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bohwax"
@@ -644,7 +644,7 @@
     "detections": 4,
     "left_pct": 49.784,
     "top_pct": 65.95,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 5.591,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ribgul"
@@ -684,7 +684,7 @@
     "detections": 2,
     "left_pct": 56.838,
     "top_pct": 66.139,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 5.213,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/marmur"
@@ -694,7 +694,7 @@
     "detections": 2,
     "left_pct": 76.863,
     "top_pct": 38.372,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 5.735,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comgol"
@@ -732,7 +732,7 @@
   {
     "common_name": "White-winged Crossbill",
     "detections": 2,
-    "left_pct": 18.2,
+    "left_pct": 18.199,
     "top_pct": 67.258,
     "width_pct": 8.647,
     "height_pct": 5.213,
@@ -802,7 +802,7 @@
   {
     "common_name": "Common Redpoll",
     "detections": 1,
-    "left_pct": 11.874,
+    "left_pct": 11.873,
     "top_pct": 74.215,
     "width_pct": 5.734,
     "height_pct": 5.324,
@@ -852,7 +852,7 @@
   {
     "common_name": "Purple Finch",
     "detections": 1,
-    "left_pct": 18.2,
+    "left_pct": 18.199,
     "top_pct": 74.017,
     "width_pct": 5.006,
     "height_pct": 5.719,
@@ -924,7 +924,7 @@
     "detections": 1,
     "left_pct": 82.278,
     "top_pct": 45.225,
-    "width_pct": 6.462,
+    "width_pct": 6.463,
     "height_pct": 5.14,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rengre"
