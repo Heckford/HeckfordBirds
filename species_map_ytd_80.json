@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 4735,
+    "detections": 4736,
     "left_pct": 6.717,
     "top_pct": 27.29,
     "width_pct": 8.659,
@@ -12,10 +12,10 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 4307,
-    "left_pct": 15.969,
-    "top_pct": 26.505,
+    "left_pct": 15.968,
+    "top_pct": 26.506,
     "width_pct": 9.753,
-    "height_pct": 10.246,
+    "height_pct": 10.245,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -32,7 +32,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 3243,
-    "left_pct": 26.314,
+    "left_pct": 26.313,
     "top_pct": 27.11,
     "width_pct": 5.378,
     "height_pct": 9.036,
@@ -44,7 +44,7 @@
     "detections": 1504,
     "left_pct": 77.674,
     "top_pct": 50.831,
-    "width_pct": 7.2,
+    "width_pct": 7.201,
     "height_pct": 9.048,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
@@ -55,7 +55,7 @@
     "left_pct": 32.284,
     "top_pct": 27.266,
     "width_pct": 8.294,
-    "height_pct": 8.725,
+    "height_pct": 8.724,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
   },
@@ -115,7 +115,7 @@
     "left_pct": 21.141,
     "top_pct": 38.208,
     "width_pct": 5.378,
-    "height_pct": 7.574,
+    "height_pct": 7.573,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -202,7 +202,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 55,
-    "left_pct": 14.693,
+    "left_pct": 14.692,
     "top_pct": 48.163,
     "width_pct": 7.93,
     "height_pct": 6.12,
@@ -212,7 +212,7 @@
   {
     "common_name": "Trumpeter Swan",
     "detections": 54,
-    "left_pct": 72.615,
+    "left_pct": 72.616,
     "top_pct": 15.332,
     "width_pct": 5.742,
     "height_pct": 6.635,
@@ -293,7 +293,7 @@
     "common_name": "Evening Grosbeak",
     "detections": 30,
     "left_pct": 7.378,
-    "top_pct": 56.097,
+    "top_pct": 56.096,
     "width_pct": 6.471,
     "height_pct": 6.842,
     "site_name": "eBird",
@@ -312,7 +312,7 @@
   {
     "common_name": "Cackling Goose",
     "detections": 17,
-    "left_pct": 69.63,
+    "left_pct": 69.631,
     "top_pct": 23.875,
     "width_pct": 5.742,
     "height_pct": 5.614,
@@ -384,7 +384,7 @@
     "detections": 10,
     "left_pct": 53.911,
     "top_pct": 15.601,
-    "width_pct": 7.2,
+    "width_pct": 7.201,
     "height_pct": 7.105,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nopowl"
@@ -422,7 +422,7 @@
   {
     "common_name": "American Robin",
     "detections": 8,
-    "left_pct": 32.717,
+    "left_pct": 32.716,
     "top_pct": 56.346,
     "width_pct": 5.742,
     "height_pct": 6.344,
@@ -582,7 +582,7 @@
   {
     "common_name": "Horned Grebe",
     "detections": 3,
-    "left_pct": 72.615,
+    "left_pct": 72.616,
     "top_pct": 39.004,
     "width_pct": 5.013,
     "height_pct": 5.29,
@@ -594,7 +594,7 @@
     "detections": 3,
     "left_pct": 36.613,
     "top_pct": 64.024,
-    "width_pct": 7.2,
+    "width_pct": 7.201,
     "height_pct": 5.648,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/towwar"
@@ -673,8 +673,8 @@
     "common_name": "Rufous Hummingbird",
     "detections": 2,
     "left_pct": 79.497,
-    "top_pct": 71.509,
-    "width_pct": 7.2,
+    "top_pct": 71.508,
+    "width_pct": 7.201,
     "height_pct": 5.108,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rufhum"
@@ -684,7 +684,7 @@
     "detections": 2,
     "left_pct": 55.07,
     "top_pct": 65.168,
-    "width_pct": 7.2,
+    "width_pct": 7.201,
     "height_pct": 6.76,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/greyel"
@@ -794,7 +794,7 @@
     "detections": 1,
     "left_pct": 21.027,
     "top_pct": 77.789,
-    "width_pct": 7.2,
+    "width_pct": 7.201,
     "height_pct": 6.015,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mouchi"
@@ -803,7 +803,7 @@
     "common_name": "Mourning Dove",
     "detections": 1,
     "left_pct": 87.29,
-    "top_pct": 71.145,
+    "top_pct": 71.144,
     "width_pct": 5.378,
     "height_pct": 5.836,
     "site_name": "eBird",
