@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 3639,
+    "detections": 3640,
     "left_pct": 25.799,
     "top_pct": 24.128,
     "width_pct": 5.355,
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 436,
+    "detections": 445,
     "left_pct": 23.802,
-    "top_pct": 34.852,
+    "top_pct": 34.847,
     "width_pct": 5.718,
-    "height_pct": 7.618,
+    "height_pct": 7.63,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
