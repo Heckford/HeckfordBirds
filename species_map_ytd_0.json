@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 30986,
+    "detections": 30988,
     "left_pct": 6.206,
     "top_pct": 27.351,
     "width_pct": 6.939,
@@ -51,21 +51,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 7004,
+    "detections": 7045,
     "left_pct": 33.816,
-    "top_pct": 27.158,
+    "top_pct": 27.155,
     "width_pct": 4.017,
-    "height_pct": 7.34,
+    "height_pct": 7.344,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5091,
+    "detections": 5102,
     "left_pct": 79.971,
-    "top_pct": 50.392,
+    "top_pct": 50.391,
     "width_pct": 5.77,
-    "height_pct": 6.866,
+    "height_pct": 6.867,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -91,17 +91,17 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 2782,
+    "detections": 2786,
     "left_pct": 8.342,
     "top_pct": 36.194,
     "width_pct": 4.017,
-    "height_pct": 5.647,
+    "height_pct": 5.648,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 2753,
+    "detections": 2754,
     "left_pct": 12.834,
     "top_pct": 35.792,
     "width_pct": 4.602,
@@ -125,7 +125,7 @@
     "left_pct": 52.31,
     "top_pct": 14.571,
     "width_pct": 3.433,
-    "height_pct": 6.701,
+    "height_pct": 6.7,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -202,7 +202,7 @@
   {
     "common_name": "American Crow",
     "detections": 399,
-    "left_pct": 36.464,
+    "left_pct": 36.463,
     "top_pct": 36.282,
     "width_pct": 4.309,
     "height_pct": 5.471,
@@ -282,7 +282,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 185,
-    "left_pct": 81.927,
+    "left_pct": 81.928,
     "top_pct": 15.435,
     "width_pct": 5.478,
     "height_pct": 4.889,
@@ -502,7 +502,7 @@
   {
     "common_name": "Cackling Goose",
     "detections": 64,
-    "left_pct": 83.093,
+    "left_pct": 83.094,
     "top_pct": 22.619,
     "width_pct": 4.602,
     "height_pct": 4.519,
@@ -593,7 +593,7 @@
     "common_name": "Red Crossbill",
     "detections": 40,
     "left_pct": 28.888,
-    "top_pct": 55.578,
+    "top_pct": 55.579,
     "width_pct": 4.309,
     "height_pct": 4.949,
     "site_name": "eBird",
@@ -873,7 +873,7 @@
     "common_name": "Pine Grosbeak",
     "detections": 8,
     "left_pct": 34.948,
-    "top_pct": 61.678,
+    "top_pct": 61.679,
     "width_pct": 4.309,
     "height_pct": 4.696,
     "site_name": "eBird",
@@ -892,7 +892,7 @@
   {
     "common_name": "Eurasian Wigeon",
     "detections": 7,
-    "left_pct": 84.846,
+    "left_pct": 84.847,
     "top_pct": 29.059,
     "width_pct": 4.894,
     "height_pct": 4.26,
@@ -992,7 +992,7 @@
   {
     "common_name": "Black-throated Gray Warbler",
     "detections": 4,
-    "left_pct": 30.365,
+    "left_pct": 30.364,
     "top_pct": 67.644,
     "width_pct": 8.4,
     "height_pct": 4.196,
@@ -1263,7 +1263,7 @@
     "common_name": "Rock Pigeon",
     "detections": 1,
     "left_pct": 88.754,
-    "top_pct": 71.812,
+    "top_pct": 71.811,
     "width_pct": 3.725,
     "height_pct": 4.788,
     "site_name": "eBird",
