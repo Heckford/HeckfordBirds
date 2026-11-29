@@ -40,24 +40,24 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 3163,
+    "left_pct": 79.987,
+    "top_pct": 57.571,
+    "width_pct": 7.102,
+    "height_pct": 8.769,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Dark-eyed Junco",
     "detections": 3159,
     "left_pct": 31.881,
-    "top_pct": 24.78,
+    "top_pct": 24.148,
     "width_pct": 6.024,
-    "height_pct": 7.548,
+    "height_pct": 8.812,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
-  },
-  {
-    "common_name": "Anna's Hummingbird",
-    "detections": 3151,
-    "left_pct": 79.987,
-    "top_pct": 58.326,
-    "width_pct": 7.102,
-    "height_pct": 7.258,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Song Sparrow",
