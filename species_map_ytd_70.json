@@ -400,24 +400,24 @@
     "target_url": "https://ebird.org/species/dunlin"
   },
   {
+    "common_name": "Great Horned Owl",
+    "detections": 18,
+    "left_pct": 61.548,
+    "top_pct": 15.456,
+    "width_pct": 6.462,
+    "height_pct": 7.198,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/grhowl"
+  },
+  {
     "common_name": "Savannah Sparrow",
     "detections": 18,
     "left_pct": 17.311,
-    "top_pct": 52.295,
+    "top_pct": 52.141,
     "width_pct": 6.462,
-    "height_pct": 6.239,
+    "height_pct": 6.546,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
-  },
-  {
-    "common_name": "Great Horned Owl",
-    "detections": 17,
-    "left_pct": 61.548,
-    "top_pct": 15.677,
-    "width_pct": 6.462,
-    "height_pct": 6.755,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/grhowl"
   },
   {
     "common_name": "Orange-crowned Warbler",
