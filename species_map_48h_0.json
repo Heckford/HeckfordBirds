@@ -428,5 +428,15 @@
     "height_pct": 7.429,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/moudov"
+  },
+  {
+    "common_name": "Bats",
+    "detections": 1,
+    "left_pct": 54.716,
+    "top_pct": 68.197,
+    "width_pct": 3.584,
+    "height_pct": 5.838,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
   }
 ]
