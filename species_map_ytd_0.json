@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 31283,
+    "detections": 31285,
     "left_pct": 5.3,
     "top_pct": 27.104,
     "width_pct": 6.904,
@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 25415,
-    "left_pct": 12.676,
+    "left_pct": 12.675,
     "top_pct": 26.528,
     "width_pct": 7.776,
     "height_pct": 8.069,
@@ -35,7 +35,7 @@
     "left_pct": 25.683,
     "top_pct": 27.078,
     "width_pct": 6.613,
-    "height_pct": 6.97,
+    "height_pct": 6.969,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
   },
@@ -55,7 +55,7 @@
     "left_pct": 32.768,
     "top_pct": 26.91,
     "width_pct": 3.997,
-    "height_pct": 7.306,
+    "height_pct": 7.305,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -253,7 +253,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 252,
     "left_pct": 80.948,
-    "top_pct": 58.88,
+    "top_pct": 58.879,
     "width_pct": 5.159,
     "height_pct": 5.033,
     "site_name": "eBird",
@@ -332,7 +332,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 147,
-    "left_pct": 88.817,
+    "left_pct": 88.818,
     "top_pct": 15.343,
     "width_pct": 3.125,
     "height_pct": 5.005,
@@ -493,7 +493,7 @@
     "common_name": "Swainson's Thrush",
     "detections": 67,
     "left_pct": 28.99,
-    "top_pct": 49.232,
+    "top_pct": 49.231,
     "width_pct": 5.45,
     "height_pct": 4.594,
     "site_name": "eBird",
@@ -913,7 +913,7 @@
     "common_name": "Common Nighthawk",
     "detections": 6,
     "left_pct": 79.295,
-    "top_pct": 71.033,
+    "top_pct": 71.032,
     "width_pct": 5.159,
     "height_pct": 5.023,
     "site_name": "eBird",
@@ -962,7 +962,7 @@
   {
     "common_name": "Barn Swallow",
     "detections": 4,
-    "left_pct": 18.653,
+    "left_pct": 18.652,
     "top_pct": 67.118,
     "width_pct": 3.997,
     "height_pct": 5.138,
@@ -1312,7 +1312,7 @@
   {
     "common_name": "Snow Bunting",
     "detections": 1,
-    "left_pct": 24.085,
+    "left_pct": 24.084,
     "top_pct": 79.136,
     "width_pct": 3.997,
     "height_pct": 4.104,

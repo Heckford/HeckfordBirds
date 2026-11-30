@@ -1,10 +1,10 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 8275,
+    "detections": 8277,
     "left_pct": 5.613,
     "top_pct": 26.923,
-    "width_pct": 8.727,
+    "width_pct": 8.728,
     "height_pct": 8.744,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
@@ -32,7 +32,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 3592,
-    "left_pct": 25.365,
+    "left_pct": 25.364,
     "top_pct": 26.952,
     "width_pct": 5.42,
     "height_pct": 8.686,
@@ -45,7 +45,7 @@
     "left_pct": 79.826,
     "top_pct": 56.706,
     "width_pct": 7.258,
-    "height_pct": 9.04,
+    "height_pct": 9.039,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -55,7 +55,7 @@
     "left_pct": 31.382,
     "top_pct": 26.635,
     "width_pct": 5.053,
-    "height_pct": 9.321,
+    "height_pct": 9.32,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -63,7 +63,7 @@
     "common_name": "Dark-eyed Junco",
     "detections": 2091,
     "left_pct": 37.032,
-    "top_pct": 27.448,
+    "top_pct": 27.449,
     "width_pct": 6.155,
     "height_pct": 7.694,
     "site_name": "eBird",
@@ -105,7 +105,7 @@
     "left_pct": 87.681,
     "top_pct": 56.871,
     "width_pct": 6.89,
-    "height_pct": 8.71,
+    "height_pct": 8.709,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -173,7 +173,7 @@
     "common_name": "Pine Siskin",
     "detections": 144,
     "left_pct": 38.571,
-    "top_pct": 38.155,
+    "top_pct": 38.154,
     "width_pct": 4.685,
     "height_pct": 7.051,
     "site_name": "eBird",
@@ -212,7 +212,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 85,
-    "left_pct": 15.558,
+    "left_pct": 15.557,
     "top_pct": 48.076,
     "width_pct": 7.993,
     "height_pct": 5.861,
@@ -254,7 +254,7 @@
     "detections": 64,
     "left_pct": 30.165,
     "top_pct": 47.726,
-    "width_pct": 8.727,
+    "width_pct": 8.728,
     "height_pct": 6.561,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
@@ -273,7 +273,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 46,
     "left_pct": 79.275,
-    "top_pct": 67.984,
+    "top_pct": 67.983,
     "width_pct": 6.523,
     "height_pct": 6.159,
     "site_name": "eBird",
@@ -282,7 +282,7 @@
   {
     "common_name": "Vesper Bats",
     "detections": 40,
-    "left_pct": 58.371,
+    "left_pct": 58.372,
     "top_pct": 83.797,
     "width_pct": 4.685,
     "height_pct": 5.218,
@@ -303,7 +303,7 @@
     "common_name": "Evening Grosbeak",
     "detections": 39,
     "left_pct": 3.481,
-    "top_pct": 55.872,
+    "top_pct": 55.871,
     "width_pct": 6.523,
     "height_pct": 6.966,
     "site_name": "eBird",
@@ -312,10 +312,10 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 38,
-    "left_pct": 83.753,
+    "left_pct": 83.754,
     "top_pct": 15.363,
     "width_pct": 6.89,
-    "height_pct": 6.739,
+    "height_pct": 6.738,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gnwtea"
   },
@@ -352,7 +352,7 @@
   {
     "common_name": "Bushtit",
     "detections": 21,
-    "left_pct": 10.601,
+    "left_pct": 10.6,
     "top_pct": 56.493,
     "width_pct": 3.3,
     "height_pct": 5.723,
@@ -424,7 +424,7 @@
     "detections": 17,
     "left_pct": 30.207,
     "top_pct": 56.49,
-    "width_pct": 8.727,
+    "width_pct": 8.728,
     "height_pct": 5.729,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/orcwar"
@@ -484,7 +484,7 @@
     "detections": 11,
     "left_pct": 86.395,
     "top_pct": 68.217,
-    "width_pct": 8.727,
+    "width_pct": 8.728,
     "height_pct": 5.692,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
@@ -602,7 +602,7 @@
   {
     "common_name": "Bohemian Waxwing",
     "detections": 5,
-    "left_pct": 23.229,
+    "left_pct": 23.228,
     "top_pct": 63.733,
     "width_pct": 6.523,
     "height_pct": 6.164,
@@ -613,7 +613,7 @@
     "common_name": "Pine Grosbeak",
     "detections": 5,
     "left_pct": 30.348,
-    "top_pct": 63.858,
+    "top_pct": 63.857,
     "width_pct": 5.42,
     "height_pct": 5.916,
     "site_name": "eBird",
@@ -652,7 +652,7 @@
   {
     "common_name": "Horned Grebe",
     "detections": 4,
-    "left_pct": 71.167,
+    "left_pct": 71.168,
     "top_pct": 38.464,
     "width_pct": 5.053,
     "height_pct": 5.349,
@@ -664,7 +664,7 @@
     "detections": 4,
     "left_pct": 3.339,
     "top_pct": 71.403,
-    "width_pct": 8.727,
+    "width_pct": 8.728,
     "height_pct": 5.221,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whtspa"
@@ -692,7 +692,7 @@
   {
     "common_name": "Marbled Murrelet",
     "detections": 2,
-    "left_pct": 56.281,
+    "left_pct": 56.282,
     "top_pct": 65.718,
     "width_pct": 6.523,
     "height_pct": 5.262,
@@ -715,7 +715,7 @@
     "left_pct": 61.196,
     "top_pct": 32.082,
     "width_pct": 6.155,
-    "height_pct": 6.03,
+    "height_pct": 6.031,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rethaw"
   },
@@ -734,7 +734,7 @@
     "detections": 2,
     "left_pct": 17.579,
     "top_pct": 71.383,
-    "width_pct": 8.727,
+    "width_pct": 8.728,
     "height_pct": 5.262,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whwcro"
@@ -753,7 +753,7 @@
     "common_name": "House Sparrow",
     "detections": 2,
     "left_pct": 26.903,
-    "top_pct": 70.977,
+    "top_pct": 70.976,
     "width_pct": 5.42,
     "height_pct": 6.075,
     "site_name": "eBird",
@@ -772,7 +772,7 @@
   {
     "common_name": "Rufous Hummingbird",
     "detections": 2,
-    "left_pct": 80.928,
+    "left_pct": 80.929,
     "top_pct": 76.618,
     "width_pct": 7.258,
     "height_pct": 5.137,
@@ -792,8 +792,8 @@
   {
     "common_name": "European Starling",
     "detections": 2,
-    "left_pct": 3.707,
-    "top_pct": 78.183,
+    "left_pct": 3.706,
+    "top_pct": 78.182,
     "width_pct": 6.89,
     "height_pct": 5.817,
     "site_name": "eBird",
@@ -892,8 +892,8 @@
   {
     "common_name": "Townsend's Solitaire",
     "detections": 1,
-    "left_pct": 23.229,
-    "top_pct": 78.131,
+    "left_pct": 23.228,
+    "top_pct": 78.13,
     "width_pct": 7.993,
     "height_pct": 5.921,
     "site_name": "eBird",
