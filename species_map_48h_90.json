@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 46,
+    "detections": 47,
     "left_pct": 14.999,
-    "top_pct": 49.14,
+    "top_pct": 49.118,
     "width_pct": 18.05,
-    "height_pct": 16.125,
+    "height_pct": 16.169,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
