@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Northern Flicker",
-    "detections": 8806,
+    "detections": 8807,
     "left_pct": 74.433,
     "top_pct": 50.067,
     "width_pct": 5.188,
@@ -61,17 +61,17 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5139,
+    "detections": 5153,
     "left_pct": 80.096,
-    "top_pct": 50.414,
+    "top_pct": 50.413,
     "width_pct": 5.773,
-    "height_pct": 6.869,
+    "height_pct": 6.871,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5016,
+    "detections": 5017,
     "left_pct": 38.19,
     "top_pct": 27.322,
     "width_pct": 4.896,
