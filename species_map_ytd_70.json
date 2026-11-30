@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 8277,
+    "detections": 8278,
     "left_pct": 5.613,
     "top_pct": 26.923,
     "width_pct": 8.728,
@@ -13,7 +13,7 @@
     "common_name": "Chestnut-backed Chickadee",
     "detections": 5976,
     "left_pct": 14.937,
-    "top_pct": 26.267,
+    "top_pct": 26.268,
     "width_pct": 9.83,
     "height_pct": 10.056,
     "site_name": "eBird",
@@ -75,7 +75,7 @@
     "left_pct": 5.544,
     "top_pct": 37.458,
     "width_pct": 8.36,
-    "height_pct": 8.445,
+    "height_pct": 8.444,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
   },
@@ -193,7 +193,7 @@
     "common_name": "Common Raven",
     "detections": 116,
     "left_pct": 3.89,
-    "top_pct": 47.037,
+    "top_pct": 47.036,
     "width_pct": 5.053,
     "height_pct": 7.939,
     "site_name": "eBird",
@@ -302,7 +302,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 39,
-    "left_pct": 3.481,
+    "left_pct": 3.48,
     "top_pct": 55.871,
     "width_pct": 6.523,
     "height_pct": 6.966,
@@ -623,7 +623,7 @@
     "common_name": "Yellow-rumped Warbler",
     "detections": 5,
     "left_pct": 36.366,
-    "top_pct": 63.816,
+    "top_pct": 63.815,
     "width_pct": 8.36,
     "height_pct": 5.999,
     "site_name": "eBird",
@@ -702,7 +702,7 @@
   {
     "common_name": "Common Goldeneye",
     "detections": 2,
-    "left_pct": 76.817,
+    "left_pct": 76.818,
     "top_pct": 38.205,
     "width_pct": 6.523,
     "height_pct": 5.867,
@@ -712,7 +712,7 @@
   {
     "common_name": "Red-tailed Hawk",
     "detections": 2,
-    "left_pct": 61.196,
+    "left_pct": 61.197,
     "top_pct": 32.082,
     "width_pct": 6.155,
     "height_pct": 6.031,
@@ -722,7 +722,7 @@
   {
     "common_name": "Marsh Wren",
     "detections": 2,
-    "left_pct": 12.664,
+    "left_pct": 12.663,
     "top_pct": 70.866,
     "width_pct": 4.318,
     "height_pct": 6.296,
@@ -732,7 +732,7 @@
   {
     "common_name": "White-winged Crossbill",
     "detections": 2,
-    "left_pct": 17.579,
+    "left_pct": 17.578,
     "top_pct": 71.383,
     "width_pct": 8.728,
     "height_pct": 5.262,
@@ -852,7 +852,7 @@
   {
     "common_name": "Purple Finch",
     "detections": 1,
-    "left_pct": 17.579,
+    "left_pct": 17.578,
     "top_pct": 78.205,
     "width_pct": 5.053,
     "height_pct": 5.772,
