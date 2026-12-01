@@ -70,24 +70,24 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
-    "common_name": "Dark-eyed Junco",
-    "detections": 4,
-    "left_pct": 36.024,
-    "top_pct": 64.42,
-    "width_pct": 9.289,
-    "height_pct": 10.901,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/daejun"
-  },
-  {
     "common_name": "Anna's Hummingbird",
     "detections": 3,
     "left_pct": 64.43,
     "top_pct": 48.205,
     "width_pct": 10.989,
-    "height_pct": 10.589,
+    "height_pct": 8.966,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
+  },
+  {
+    "common_name": "Dark-eyed Junco",
+    "detections": 3,
+    "left_pct": 36.024,
+    "top_pct": 65.232,
+    "width_pct": 9.289,
+    "height_pct": 9.277,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Glaucous-winged Gull",
@@ -103,7 +103,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 3,
     "left_pct": 64.713,
-    "top_pct": 59.898,
+    "top_pct": 58.276,
     "width_pct": 10.422,
     "height_pct": 11.282,
     "site_name": "eBird",

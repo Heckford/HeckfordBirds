@@ -50,44 +50,44 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Anna's Hummingbird",
-    "detections": 41,
-    "left_pct": 76.722,
-    "top_pct": 49.755,
-    "width_pct": 9.362,
-    "height_pct": 9.57,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
-  },
-  {
     "common_name": "Pacific Wren",
     "detections": 33,
     "left_pct": 21.01,
-    "top_pct": 46.84,
+    "top_pct": 47.749,
     "width_pct": 6.466,
-    "height_pct": 11.507,
+    "height_pct": 9.689,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Dark-eyed Junco",
-    "detections": 26,
-    "left_pct": 28.104,
-    "top_pct": 47.085,
-    "width_pct": 7.914,
-    "height_pct": 11.018,
+    "common_name": "Anna's Hummingbird",
+    "detections": 30,
+    "left_pct": 76.722,
+    "top_pct": 48.962,
+    "width_pct": 9.362,
+    "height_pct": 11.155,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/species/daejun"
+    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 14,
-    "left_pct": 36.645,
-    "top_pct": 46.781,
+    "left_pct": 28.104,
+    "top_pct": 47.861,
     "width_pct": 6.949,
-    "height_pct": 11.625,
+    "height_pct": 9.466,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
+  },
+  {
+    "common_name": "Dark-eyed Junco",
+    "detections": 11,
+    "left_pct": 35.68,
+    "top_pct": 48.258,
+    "width_pct": 7.914,
+    "height_pct": 8.672,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Glaucous-winged Gull",
