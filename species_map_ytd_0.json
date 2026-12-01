@@ -11,9 +11,9 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 25544,
+    "detections": 25548,
     "left_pct": 12.981,
-    "top_pct": 26.828,
+    "top_pct": 26.827,
     "width_pct": 7.712,
     "height_pct": 8.006,
     "site_name": "eBird",
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5255,
+    "detections": 5280,
     "left_pct": 80.695,
-    "top_pct": 49.883,
+    "top_pct": 49.881,
     "width_pct": 5.694,
-    "height_pct": 6.787,
+    "height_pct": 6.79,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -231,11 +231,11 @@
   },
   {
     "common_name": "Herring Gull",
-    "detections": 305,
+    "detections": 307,
     "left_pct": 59.68,
-    "top_pct": 44.782,
+    "top_pct": 44.781,
     "width_pct": 3.964,
-    "height_pct": 5.057,
+    "height_pct": 5.058,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },
@@ -281,11 +281,11 @@
   },
   {
     "common_name": "Ruby-crowned Kinglet",
-    "detections": 186,
+    "detections": 187,
     "left_pct": 12.548,
-    "top_pct": 43.101,
+    "top_pct": 43.1,
     "width_pct": 6.27,
-    "height_pct": 4.791,
+    "height_pct": 4.792,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
   },
