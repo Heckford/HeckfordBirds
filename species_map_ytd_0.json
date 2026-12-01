@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 31456,
+    "detections": 31457,
     "left_pct": 5.664,
     "top_pct": 27.401,
     "width_pct": 6.847,
@@ -62,7 +62,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 5322,
-    "left_pct": 80.695,
+    "left_pct": 80.696,
     "top_pct": 49.877,
     "width_pct": 5.694,
     "height_pct": 6.793,
@@ -542,7 +542,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 57,
-    "left_pct": 7.971,
+    "left_pct": 7.97,
     "top_pct": 54.857,
     "width_pct": 6.271,
     "height_pct": 5.337,
@@ -1033,7 +1033,7 @@
     "common_name": "Sooty Grouse",
     "detections": 3,
     "left_pct": 84.642,
-    "top_pct": 71.759,
+    "top_pct": 71.758,
     "width_pct": 3.964,
     "height_pct": 4.137,
     "site_name": "eBird",
@@ -1172,7 +1172,7 @@
   {
     "common_name": "Lincoln's Sparrow",
     "detections": 2,
-    "left_pct": 6.097,
+    "left_pct": 6.096,
     "top_pct": 78.525,
     "width_pct": 5.406,
     "height_pct": 4.743,
