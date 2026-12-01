@@ -410,24 +410,24 @@
     "target_url": "https://ebird.org/species/dunlin"
   },
   {
-    "common_name": "Great Horned Owl",
-    "detections": 27,
-    "left_pct": 54.066,
-    "top_pct": 15.547,
-    "width_pct": 6.381,
-    "height_pct": 6.736,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/grhowl"
-  },
-  {
     "common_name": "Northern Pygmy-Owl",
-    "detections": 26,
-    "left_pct": 61.03,
-    "top_pct": 15.344,
+    "detections": 28,
+    "left_pct": 54.066,
+    "top_pct": 15.793,
     "width_pct": 7.1,
-    "height_pct": 7.142,
+    "height_pct": 6.245,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nopowl"
+  },
+  {
+    "common_name": "Great Horned Owl",
+    "detections": 27,
+    "left_pct": 61.749,
+    "top_pct": 15.334,
+    "width_pct": 6.381,
+    "height_pct": 7.162,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/grhowl"
   },
   {
     "common_name": "Eurasian Collared-Dove",

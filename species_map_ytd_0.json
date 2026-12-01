@@ -370,6 +370,16 @@
     "target_url": "https://ebird.org/species/truswa"
   },
   {
+    "common_name": "Northern Pygmy-Owl",
+    "detections": 116,
+    "left_pct": 56.152,
+    "top_pct": 15.27,
+    "width_pct": 5.71,
+    "height_pct": 5.182,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/nopowl"
+  },
+  {
     "common_name": "Vesper Bats",
     "detections": 116,
     "left_pct": 58.648,
@@ -383,21 +393,11 @@
     "common_name": "Evening Grosbeak",
     "detections": 114,
     "left_pct": 41.896,
-    "top_pct": 42.694,
+    "top_pct": 42.736,
     "width_pct": 5.132,
-    "height_pct": 5.512,
+    "height_pct": 5.428,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/evegro"
-  },
-  {
-    "common_name": "Northern Pygmy-Owl",
-    "detections": 114,
-    "left_pct": 56.152,
-    "top_pct": 15.272,
-    "width_pct": 5.71,
-    "height_pct": 5.178,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/nopowl"
   },
   {
     "common_name": "Snow Goose",

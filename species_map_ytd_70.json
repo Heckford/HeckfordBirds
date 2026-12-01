@@ -390,34 +390,34 @@
     "target_url": "https://ebird.org/species/dunlin"
   },
   {
+    "common_name": "Northern Pygmy-Owl",
+    "detections": 19,
+    "left_pct": 53.335,
+    "top_pct": 15.881,
+    "width_pct": 7.112,
+    "height_pct": 6.22,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/nopowl"
+  },
+  {
     "common_name": "Savannah Sparrow",
     "detections": 18,
     "left_pct": 23.627,
-    "top_pct": 55.949,
+    "top_pct": 56.101,
     "width_pct": 6.392,
-    "height_pct": 6.477,
+    "height_pct": 6.173,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
   },
   {
     "common_name": "Great Horned Owl",
     "detections": 17,
-    "left_pct": 53.335,
-    "top_pct": 15.439,
+    "left_pct": 61.032,
+    "top_pct": 15.648,
     "width_pct": 6.392,
-    "height_pct": 7.104,
+    "height_pct": 6.684,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
-  },
-  {
-    "common_name": "Northern Pygmy-Owl",
-    "detections": 17,
-    "left_pct": 60.312,
-    "top_pct": 15.895,
-    "width_pct": 7.112,
-    "height_pct": 6.192,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/nopowl"
   },
   {
     "common_name": "Orange-crowned Warbler",
