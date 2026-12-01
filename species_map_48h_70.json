@@ -2,211 +2,211 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 135,
-    "left_pct": 25.621,
-    "top_pct": 16.599,
-    "width_pct": 14.249,
-    "height_pct": 13.951,
+    "left_pct": 8.42,
+    "top_pct": 32.31,
+    "width_pct": 16.312,
+    "height_pct": 15.97,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Chestnut-backed%20Chickadee"
+    "target_url": "https://ebird.org/species/chbchi"
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 64,
-    "left_pct": 40.572,
-    "top_pct": 16.039,
-    "width_pct": 9.392,
-    "height_pct": 15.071,
+    "detections": 68,
+    "left_pct": 68.039,
+    "top_pct": 47.63,
+    "width_pct": 10.751,
+    "height_pct": 17.432,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Hairy%20Woodpecker"
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Song Sparrow",
     "detections": 48,
-    "left_pct": 50.666,
-    "top_pct": 16.626,
-    "width_pct": 7.633,
-    "height_pct": 13.896,
+    "left_pct": 25.535,
+    "top_pct": 32.341,
+    "width_pct": 8.738,
+    "height_pct": 15.908,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Song%20Sparrow"
+    "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Bald Eagle",
     "detections": 32,
-    "left_pct": 59.001,
-    "top_pct": 17.44,
-    "width_pct": 7.444,
-    "height_pct": 12.269,
+    "left_pct": 51.483,
+    "top_pct": 16.696,
+    "width_pct": 8.521,
+    "height_pct": 14.045,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Bald%20Eagle"
+    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Pacific Wren",
     "detections": 32,
-    "left_pct": 67.146,
-    "top_pct": 16.575,
-    "width_pct": 7.233,
-    "height_pct": 13.999,
+    "left_pct": 35.076,
+    "top_pct": 32.282,
+    "width_pct": 8.279,
+    "height_pct": 16.026,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Pacific%20Wren"
+    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 18,
-    "left_pct": 27.735,
-    "top_pct": 33.827,
-    "width_pct": 10.471,
-    "height_pct": 10.435,
+    "detections": 17,
+    "left_pct": 79.594,
+    "top_pct": 50.416,
+    "width_pct": 11.987,
+    "height_pct": 11.86,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Anna%27s%20Hummingbird"
+    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 13,
-    "left_pct": 38.908,
-    "top_pct": 32.163,
-    "width_pct": 7.772,
-    "height_pct": 13.764,
+    "left_pct": 13.808,
+    "top_pct": 49.513,
+    "width_pct": 8.897,
+    "height_pct": 15.756,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Steller%27s%20Jay"
+    "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 12,
-    "left_pct": 47.382,
-    "top_pct": 33.484,
-    "width_pct": 12.63,
-    "height_pct": 11.122,
+    "detections": 13,
+    "left_pct": 23.509,
+    "top_pct": 50.961,
+    "width_pct": 14.458,
+    "height_pct": 12.859,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Golden-crowned%20Kinglet"
+    "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 7,
-    "left_pct": 60.714,
-    "top_pct": 33.457,
-    "width_pct": 11.551,
-    "height_pct": 11.175,
+    "left_pct": 46.445,
+    "top_pct": 52.149,
+    "width_pct": 13.222,
+    "height_pct": 12.792,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Glaucous-winged%20Gull"
+    "target_url": "https://ebird.org/species/glwgul"
   },
   {
     "common_name": "Belted Kingfisher",
     "detections": 4,
-    "left_pct": 27.007,
-    "top_pct": 48.47,
-    "width_pct": 9.931,
-    "height_pct": 8.089,
+    "left_pct": 68.348,
+    "top_pct": 67.19,
+    "width_pct": 11.369,
+    "height_pct": 9.26,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Belted%20Kingfisher"
+    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Wood Duck",
     "detections": 3,
-    "left_pct": 37.64,
-    "top_pct": 47.601,
-    "width_pct": 5.613,
-    "height_pct": 9.828,
+    "left_pct": 76.597,
+    "top_pct": 16.696,
+    "width_pct": 6.426,
+    "height_pct": 11.25,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Wood%20Duck"
+    "target_url": "https://ebird.org/species/wooduc"
   },
   {
     "common_name": "Dark-eyed Junco",
     "detections": 3,
-    "left_pct": 43.955,
-    "top_pct": 47.375,
-    "width_pct": 8.852,
-    "height_pct": 10.279,
+    "left_pct": 9.267,
+    "top_pct": 66.578,
+    "width_pct": 10.133,
+    "height_pct": 11.766,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Dark-eyed%20Junco"
+    "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 2,
-    "left_pct": 53.508,
-    "top_pct": 46.979,
-    "width_pct": 10.471,
-    "height_pct": 11.071,
+    "left_pct": 45.827,
+    "top_pct": 31.946,
+    "width_pct": 11.987,
+    "height_pct": 12.673,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Northern%20Pygmy-Owl"
+    "target_url": "https://ebird.org/species/nopowl"
   },
   {
     "common_name": "Spotted Towhee",
     "detections": 2,
-    "left_pct": 64.681,
-    "top_pct": 47.284,
-    "width_pct": 8.312,
-    "height_pct": 10.461,
+    "left_pct": 20.203,
+    "top_pct": 66.474,
+    "width_pct": 9.515,
+    "height_pct": 11.975,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Spotted%20Towhee"
+    "target_url": "https://ebird.org/species/spotow"
   },
   {
     "common_name": "Greater White-fronted Goose",
     "detections": 1,
-    "left_pct": 25.927,
-    "top_pct": 59.306,
-    "width_pct": 15.329,
-    "height_pct": 9.565,
+    "left_pct": 71.036,
+    "top_pct": 29.151,
+    "width_pct": 17.548,
+    "height_pct": 10.949,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Greater%20White-fronted%20Goose"
+    "target_url": "https://ebird.org/species/gwfgoo"
   },
   {
     "common_name": "Dunlin",
     "detections": 1,
-    "left_pct": 41.958,
-    "top_pct": 59.384,
-    "width_pct": 3.994,
-    "height_pct": 9.409,
+    "left_pct": 60.47,
+    "top_pct": 53.16,
+    "width_pct": 4.572,
+    "height_pct": 10.77,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Dunlin"
+    "target_url": "https://ebird.org/species/dunlin"
   },
   {
     "common_name": "Bats",
     "detections": 1,
-    "left_pct": 47.782,
-    "top_pct": 87.262,
-    "width_pct": 4.437,
-    "height_pct": 7.227,
+    "left_pct": 53.204,
+    "top_pct": 85.762,
+    "width_pct": 5.079,
+    "height_pct": 8.273,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
   },
   {
     "common_name": "Northern Flicker",
     "detections": 1,
-    "left_pct": 46.654,
-    "top_pct": 59.237,
-    "width_pct": 9.392,
-    "height_pct": 9.702,
+    "left_pct": 80.52,
+    "top_pct": 66.267,
+    "width_pct": 10.751,
+    "height_pct": 11.106,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Northern%20Flicker"
+    "target_url": "https://ebird.org/species/norfli"
   },
   {
     "common_name": "American Goldfinch",
     "detections": 1,
-    "left_pct": 56.747,
-    "top_pct": 59.102,
-    "width_pct": 10.471,
-    "height_pct": 9.971,
+    "left_pct": 30.522,
+    "top_pct": 66.754,
+    "width_pct": 11.987,
+    "height_pct": 11.414,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=American%20Goldfinch"
+    "target_url": "https://ebird.org/species/amegfi"
   },
   {
     "common_name": "Barred Owl",
     "detections": 1,
-    "left_pct": 67.92,
-    "top_pct": 59.737,
-    "width_pct": 6.153,
-    "height_pct": 8.701,
+    "left_pct": 58.617,
+    "top_pct": 33.302,
+    "width_pct": 7.044,
+    "height_pct": 9.96,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Barred%20Owl"
+    "target_url": "https://ebird.org/species/brdowl"
   },
   {
     "common_name": "Greater Yellowlegs",
     "detections": 1,
-    "left_pct": 44.764,
-    "top_pct": 70.126,
-    "width_pct": 10.471,
-    "height_pct": 10.558,
+    "left_pct": 49.75,
+    "top_pct": 66.146,
+    "width_pct": 11.987,
+    "height_pct": 12.086,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Greater%20Yellowlegs"
+    "target_url": "https://ebird.org/species/greyel"
   }
 ]
