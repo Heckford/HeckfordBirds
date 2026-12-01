@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3233,
+    "detections": 3234,
     "left_pct": 80.477,
     "top_pct": 56.72,
     "width_pct": 7.1,
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 800,
+    "detections": 842,
     "left_pct": 88.161,
-    "top_pct": 56.762,
+    "top_pct": 56.743,
     "width_pct": 6.381,
-    "height_pct": 8.725,
+    "height_pct": 8.762,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
