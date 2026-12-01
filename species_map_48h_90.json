@@ -3,7 +3,7 @@
     "common_name": "Chestnut-backed Chickadee",
     "detections": 245,
     "left_pct": 19.45,
-    "top_pct": 35.064,
+    "top_pct": 35.101,
     "width_pct": 15.012,
     "height_pct": 14.698,
     "site_name": "eBird",
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 42,
+    "detections": 40,
     "left_pct": 35.201,
-    "top_pct": 35.283,
+    "top_pct": 35.368,
     "width_pct": 7.62,
-    "height_pct": 14.26,
+    "height_pct": 14.165,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -33,7 +33,7 @@
     "common_name": "Golden-crowned Kinglet",
     "detections": 34,
     "left_pct": 20.303,
-    "top_pct": 50.907,
+    "top_pct": 50.944,
     "width_pct": 13.306,
     "height_pct": 12.612,
     "site_name": "eBird",
@@ -43,7 +43,7 @@
     "common_name": "Song Sparrow",
     "detections": 29,
     "left_pct": 34.348,
-    "top_pct": 50.871,
+    "top_pct": 50.908,
     "width_pct": 7.62,
     "height_pct": 12.684,
     "site_name": "eBird",
@@ -80,24 +80,24 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
-    "common_name": "Anna's Hummingbird",
-    "detections": 6,
-    "left_pct": 64.486,
-    "top_pct": 58.554,
-    "width_pct": 11.032,
-    "height_pct": 11.216,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
-  },
-  {
     "common_name": "Dark-eyed Junco",
     "detections": 4,
     "left_pct": 30.936,
-    "top_pct": 64.664,
+    "top_pct": 65.367,
     "width_pct": 9.326,
-    "height_pct": 10.875,
+    "height_pct": 9.469,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
+  },
+  {
+    "common_name": "Anna's Hummingbird",
+    "detections": 3,
+    "left_pct": 64.486,
+    "top_pct": 58.554,
+    "width_pct": 11.032,
+    "height_pct": 8.963,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Glaucous-winged Gull",
