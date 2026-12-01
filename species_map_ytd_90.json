@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1679,
+    "detections": 1680,
     "left_pct": 26.589,
     "top_pct": 28.297,
     "width_pct": 10.049,
-    "height_pct": 10.47,
+    "height_pct": 10.471,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 617,
+    "detections": 621,
     "left_pct": 69.266,
-    "top_pct": 71.453,
+    "top_pct": 71.451,
     "width_pct": 7.934,
-    "height_pct": 7.589,
+    "height_pct": 7.593,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
