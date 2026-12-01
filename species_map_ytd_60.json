@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 7447,
+    "detections": 7448,
     "left_pct": 15.367,
     "top_pct": 23.527,
     "width_pct": 9.616,
@@ -813,7 +813,7 @@
     "common_name": "Common Redpoll",
     "detections": 2,
     "left_pct": 6.066,
-    "top_pct": 74.516,
+    "top_pct": 74.517,
     "width_pct": 5.662,
     "height_pct": 5.321,
     "site_name": "eBird",

@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 25479,
+    "detections": 25481,
     "left_pct": 12.878,
     "top_pct": 26.68,
     "width_pct": 7.733,
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 2874,
+    "detections": 2875,
     "left_pct": 7.656,
     "top_pct": 35.994,
     "width_pct": 3.975,
