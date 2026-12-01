@@ -10,24 +10,24 @@
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 141,
-    "left_pct": 64.47,
-    "top_pct": 54.033,
-    "width_pct": 9.744,
-    "height_pct": 15.641,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 87,
     "left_pct": 29.706,
-    "top_pct": 34.672,
+    "top_pct": 34.072,
     "width_pct": 13.104,
-    "height_pct": 12.492,
+    "height_pct": 13.693,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
+  },
+  {
+    "common_name": "Hairy Woodpecker",
+    "detections": 68,
+    "left_pct": 64.47,
+    "top_pct": 54.033,
+    "width_pct": 9.744,
+    "height_pct": 16.182,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Song Sparrow",
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 26,
+    "detections": 23,
     "left_pct": 74.942,
-    "top_pct": 55.533,
+    "top_pct": 55.892,
     "width_pct": 10.864,
-    "height_pct": 12.64,
+    "height_pct": 12.464,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -73,7 +73,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 15,
     "left_pct": 64.75,
-    "top_pct": 71.656,
+    "top_pct": 72.202,
     "width_pct": 10.304,
     "height_pct": 9.006,
     "site_name": "eBird",
@@ -110,24 +110,24 @@
     "target_url": "https://ebird.org/species/glwgul"
   },
   {
-    "common_name": "Spotted Towhee",
-    "detections": 4,
-    "left_pct": 29.146,
-    "top_pct": 65.439,
-    "width_pct": 8.624,
-    "height_pct": 11.234,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/spotow"
-  },
-  {
     "common_name": "Northern Flicker",
     "detections": 3,
     "left_pct": 75.782,
-    "top_pct": 70.766,
+    "top_pct": 71.307,
     "width_pct": 9.744,
-    "height_pct": 10.787,
+    "height_pct": 10.796,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
+  },
+  {
+    "common_name": "Spotted Towhee",
+    "detections": 3,
+    "left_pct": 29.146,
+    "top_pct": 65.932,
+    "width_pct": 8.624,
+    "height_pct": 10.248,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/spotow"
   },
   {
     "common_name": "Wood Duck",
