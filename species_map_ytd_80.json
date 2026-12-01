@@ -250,24 +250,24 @@
     "target_url": "https://ebird.org/species/gocspa"
   },
   {
+    "common_name": "Wood Duck",
+    "detections": 34,
+    "left_pct": 77.261,
+    "top_pct": 15.905,
+    "width_pct": 4.284,
+    "height_pct": 6.831,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/wooduc"
+  },
+  {
     "common_name": "American Crow",
     "detections": 34,
     "left_pct": 30.435,
-    "top_pct": 47.888,
+    "top_pct": 47.997,
     "width_pct": 5.878,
-    "height_pct": 7.289,
+    "height_pct": 7.071,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amecro"
-  },
-  {
-    "common_name": "Wood Duck",
-    "detections": 33,
-    "left_pct": 77.261,
-    "top_pct": 15.771,
-    "width_pct": 4.284,
-    "height_pct": 7.1,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/wooduc"
   },
   {
     "common_name": "Evening Grosbeak",
