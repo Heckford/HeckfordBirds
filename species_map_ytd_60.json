@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3207,
+    "detections": 3220,
     "left_pct": 80.477,
-    "top_pct": 56.724,
+    "top_pct": 56.722,
     "width_pct": 7.1,
-    "height_pct": 8.801,
+    "height_pct": 8.805,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 2870,
+    "detections": 2872,
     "left_pct": 38.059,
-    "top_pct": 24.214,
+    "top_pct": 24.213,
     "width_pct": 4.943,
-    "height_pct": 8.299,
+    "height_pct": 8.3,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -221,11 +221,11 @@
   },
   {
     "common_name": "Ruby-crowned Kinglet",
-    "detections": 115,
+    "detections": 118,
     "left_pct": 9.547,
-    "top_pct": 44.587,
+    "top_pct": 44.583,
     "width_pct": 7.819,
-    "height_pct": 6.048,
+    "height_pct": 6.055,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
   },

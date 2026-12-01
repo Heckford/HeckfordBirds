@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 1533,
+    "detections": 1537,
     "left_pct": 79.151,
-    "top_pct": 54.142,
+    "top_pct": 54.141,
     "width_pct": 7.823,
-    "height_pct": 9.883,
+    "height_pct": 9.886,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -201,11 +201,11 @@
   },
   {
     "common_name": "Ruby-crowned Kinglet",
-    "detections": 58,
+    "detections": 60,
     "left_pct": 11.441,
-    "top_pct": 48.323,
+    "top_pct": 48.317,
     "width_pct": 8.615,
-    "height_pct": 6.677,
+    "height_pct": 6.689,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
   },
