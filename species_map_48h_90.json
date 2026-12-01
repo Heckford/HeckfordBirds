@@ -2,151 +2,141 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 74,
-    "left_pct": 28.21,
-    "top_pct": 16.364,
-    "width_pct": 10.064,
-    "height_pct": 21.525,
+    "left_pct": 66.19,
+    "top_pct": 38.549,
+    "width_pct": 12.868,
+    "height_pct": 27.522,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Hairy%20Woodpecker"
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 43,
-    "left_pct": 39.025,
-    "top_pct": 18.595,
-    "width_pct": 15.269,
-    "height_pct": 17.062,
+    "left_pct": 5.634,
+    "top_pct": 28.051,
+    "width_pct": 19.524,
+    "height_pct": 21.816,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Chestnut-backed%20Chickadee"
+    "target_url": "https://ebird.org/species/chbchi"
   },
   {
     "common_name": "Song Sparrow",
     "detections": 29,
-    "left_pct": 55.046,
-    "top_pct": 19.642,
-    "width_pct": 8.233,
-    "height_pct": 14.968,
+    "left_pct": 26.119,
+    "top_pct": 29.39,
+    "width_pct": 10.527,
+    "height_pct": 19.138,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Song%20Sparrow"
+    "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Bald Eagle",
     "detections": 17,
-    "left_pct": 64.031,
-    "top_pct": 20.688,
-    "width_pct": 7.76,
-    "height_pct": 12.877,
+    "left_pct": 46.512,
+    "top_pct": 17.719,
+    "width_pct": 9.922,
+    "height_pct": 16.465,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Bald%20Eagle"
+    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 9,
-    "left_pct": 33.285,
-    "top_pct": 39.017,
-    "width_pct": 8.329,
-    "height_pct": 14.853,
+    "left_pct": 6.682,
+    "top_pct": 51.309,
+    "width_pct": 10.649,
+    "height_pct": 18.991,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Steller%27s%20Jay"
+    "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Anna's Hummingbird",
     "detections": 3,
-    "left_pct": 42.365,
-    "top_pct": 41.704,
-    "width_pct": 11.221,
-    "height_pct": 9.478,
+    "left_pct": 80.019,
+    "top_pct": 46.251,
+    "width_pct": 14.347,
+    "height_pct": 12.118,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Anna%27s%20Hummingbird"
+    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 3,
-    "left_pct": 54.338,
-    "top_pct": 40.83,
-    "width_pct": 12.377,
-    "height_pct": 11.226,
+    "left_pct": 43.56,
+    "top_pct": 60.059,
+    "width_pct": 15.826,
+    "height_pct": 14.354,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Glaucous-winged%20Gull"
+    "target_url": "https://ebird.org/species/glwgul"
   },
   {
     "common_name": "Belted Kingfisher",
     "detections": 3,
-    "left_pct": 28.542,
-    "top_pct": 56.706,
-    "width_pct": 10.642,
-    "height_pct": 8.642,
+    "left_pct": 73.474,
+    "top_pct": 67.514,
+    "width_pct": 13.607,
+    "height_pct": 11.05,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Belted%20Kingfisher"
+    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 2,
-    "left_pct": 39.936,
-    "top_pct": 54.997,
-    "width_pct": 11.221,
-    "height_pct": 12.06,
+    "left_pct": 39.604,
+    "top_pct": 35.626,
+    "width_pct": 14.347,
+    "height_pct": 15.42,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Northern%20Pygmy-Owl"
-  },
-  {
-    "common_name": "Pacific Wren",
-    "detections": 2,
-    "left_pct": 51.909,
-    "top_pct": 56.333,
-    "width_pct": 7.75,
-    "height_pct": 9.389,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Pacific%20Wren"
+    "target_url": "https://ebird.org/species/nopowl"
   },
   {
     "common_name": "Wood Duck",
     "detections": 1,
-    "left_pct": 60.411,
-    "top_pct": 56.219,
-    "width_pct": 6.015,
-    "height_pct": 9.616,
+    "left_pct": 76.432,
+    "top_pct": 17.719,
+    "width_pct": 7.691,
+    "height_pct": 11.817,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Wood%20Duck"
-  },
-  {
-    "common_name": "Dunlin",
-    "detections": 1,
-    "left_pct": 67.178,
-    "top_pct": 55.986,
-    "width_pct": 4.28,
-    "height_pct": 10.082,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Dunlin"
+    "target_url": "https://ebird.org/species/wooduc"
   },
   {
     "common_name": "Bats",
     "detections": 1,
-    "left_pct": 47.623,
-    "top_pct": 86.52,
-    "width_pct": 4.754,
-    "height_pct": 7.744,
+    "left_pct": 48.434,
+    "top_pct": 83.426,
+    "width_pct": 6.079,
+    "height_pct": 9.902,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
   },
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 1,
-    "left_pct": 39.56,
-    "top_pct": 69.133,
-    "width_pct": 13.534,
-    "height_pct": 9.39,
+    "left_pct": 18.293,
+    "top_pct": 54.802,
+    "width_pct": 17.305,
+    "height_pct": 12.006,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Golden-crowned%20Kinglet"
+    "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Barred Owl",
     "detections": 1,
-    "left_pct": 53.846,
-    "top_pct": 68.185,
-    "width_pct": 6.594,
-    "height_pct": 11.286,
+    "left_pct": 54.912,
+    "top_pct": 36.12,
+    "width_pct": 8.431,
+    "height_pct": 14.431,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Barred%20Owl"
+    "target_url": "https://ebird.org/species/brdowl"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 1,
+    "left_pct": 16.185,
+    "top_pct": 71.743,
+    "width_pct": 9.91,
+    "height_pct": 11.254,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
   }
 ]
