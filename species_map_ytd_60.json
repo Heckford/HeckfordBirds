@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 3798,
+    "detections": 3799,
     "left_pct": 25.566,
     "top_pct": 24.242,
     "width_pct": 5.302,
-    "height_pct": 8.242,
+    "height_pct": 8.243,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -312,7 +312,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 52,
-    "left_pct": 3.601,
+    "left_pct": 3.66,
     "top_pct": 52.339,
     "width_pct": 6.381,
     "height_pct": 6.72,
@@ -342,7 +342,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 36,
-    "left_pct": 10.566,
+    "left_pct": 10.625,
     "top_pct": 52.346,
     "width_pct": 7.819,
     "height_pct": 6.705,
@@ -360,34 +360,34 @@
     "target_url": "https://ebird.org/species/grbher3"
   },
   {
+    "common_name": "Canada Goose",
+    "detections": 34,
+    "left_pct": 81.915,
+    "top_pct": 22.961,
+    "width_pct": 4.943,
+    "height_pct": 6.559,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/cangoo"
+  },
+  {
     "common_name": "Orange-crowned Warbler",
     "detections": 33,
-    "left_pct": 18.969,
-    "top_pct": 52.851,
+    "left_pct": 19.028,
+    "top_pct": 52.96,
     "width_pct": 8.538,
-    "height_pct": 5.696,
+    "height_pct": 5.478,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/orcwar"
   },
   {
     "common_name": "Bushtit",
     "detections": 32,
-    "left_pct": 28.091,
-    "top_pct": 52.88,
-    "width_pct": 3.265,
-    "height_pct": 5.639,
+    "left_pct": 28.15,
+    "top_pct": 52.545,
+    "width_pct": 3.145,
+    "height_pct": 6.308,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
-  },
-  {
-    "common_name": "Canada Goose",
-    "detections": 31,
-    "left_pct": 81.915,
-    "top_pct": 22.974,
-    "width_pct": 4.943,
-    "height_pct": 6.534,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/cangoo"
   },
   {
     "common_name": "Cackling Goose",
@@ -452,7 +452,7 @@
   {
     "common_name": "White-throated Sparrow",
     "detections": 21,
-    "left_pct": 31.939,
+    "left_pct": 31.88,
     "top_pct": 52.887,
     "width_pct": 8.538,
     "height_pct": 5.625,
@@ -492,7 +492,7 @@
   {
     "common_name": "House Finch",
     "detections": 17,
-    "left_pct": 41.061,
+    "left_pct": 41.002,
     "top_pct": 52.751,
     "width_pct": 4.583,
     "height_pct": 5.895,

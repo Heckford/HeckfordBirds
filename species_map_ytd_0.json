@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 11814,
+    "detections": 11815,
     "left_pct": 21.161,
     "top_pct": 26.639,
     "width_pct": 4.252,
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5031,
+    "detections": 5037,
     "left_pct": 37.342,
     "top_pct": 27.433,
     "width_pct": 4.829,
-    "height_pct": 6.794,
+    "height_pct": 6.795,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -221,11 +221,11 @@
   },
   {
     "common_name": "Canada Goose",
-    "detections": 332,
+    "detections": 335,
     "left_pct": 72.608,
-    "top_pct": 14.957,
+    "top_pct": 14.956,
     "width_pct": 3.964,
-    "height_pct": 5.673,
+    "height_pct": 5.676,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
   },
@@ -513,7 +513,7 @@
     "common_name": "Yellow-rumped Warbler",
     "detections": 64,
     "left_pct": 35.035,
-    "top_pct": 48.905,
+    "top_pct": 48.906,
     "width_pct": 6.559,
     "height_pct": 5.239,
     "site_name": "eBird",
