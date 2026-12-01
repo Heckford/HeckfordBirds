@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5311,
+    "detections": 5318,
     "left_pct": 80.695,
     "top_pct": 49.878,
     "width_pct": 5.694,
@@ -281,11 +281,11 @@
   },
   {
     "common_name": "Ruby-crowned Kinglet",
-    "detections": 195,
+    "detections": 196,
     "left_pct": 12.548,
-    "top_pct": 43.016,
+    "top_pct": 43.015,
     "width_pct": 6.27,
-    "height_pct": 4.801,
+    "height_pct": 4.802,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
   },
