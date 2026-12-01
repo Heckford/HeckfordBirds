@@ -470,6 +470,16 @@
     "target_url": "https://ebird.org/species/perfal"
   },
   {
+    "common_name": "Barred Owl",
+    "detections": 18,
+    "left_pct": 55.426,
+    "top_pct": 24.003,
+    "width_pct": 4.224,
+    "height_pct": 5.901,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
+  },
+  {
     "common_name": "Black Oystercatcher",
     "detections": 17,
     "left_pct": 51.112,
@@ -483,9 +493,9 @@
     "common_name": "House Finch",
     "detections": 17,
     "left_pct": 41.062,
-    "top_pct": 52.606,
+    "top_pct": 52.746,
     "width_pct": 4.583,
-    "height_pct": 6.175,
+    "height_pct": 5.895,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/houfin"
   },
@@ -503,21 +513,11 @@
     "common_name": "Common Loon",
     "detections": 16,
     "left_pct": 87.374,
-    "top_pct": 31.596,
+    "top_pct": 30.866,
     "width_pct": 4.583,
-    "height_pct": 4.626,
+    "height_pct": 6.087,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
-  },
-  {
-    "common_name": "Barred Owl",
-    "detections": 16,
-    "left_pct": 55.426,
-    "top_pct": 24.015,
-    "width_pct": 4.224,
-    "height_pct": 5.877,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
   },
   {
     "common_name": "American Robin",
