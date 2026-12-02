@@ -531,11 +531,11 @@
   },
   {
     "common_name": "Common Loon",
-    "detections": 61,
+    "detections": 62,
     "left_pct": 88.788,
-    "top_pct": 22.192,
+    "top_pct": 22.191,
     "width_pct": 3.676,
-    "height_pct": 5.013,
+    "height_pct": 5.016,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
