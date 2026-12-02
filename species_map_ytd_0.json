@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 31598,
+    "detections": 31599,
     "left_pct": 5.662,
     "top_pct": 27.337,
     "width_pct": 6.848,
@@ -482,7 +482,7 @@
   {
     "common_name": "Red-eyed Vireo",
     "detections": 73,
-    "left_pct": 24.151,
+    "left_pct": 24.15,
     "top_pct": 49.034,
     "width_pct": 4.541,
     "height_pct": 5.012,
@@ -512,7 +512,7 @@
   {
     "common_name": "Yellow-rumped Warbler",
     "detections": 64,
-    "left_pct": 35.035,
+    "left_pct": 35.034,
     "top_pct": 48.921,
     "width_pct": 6.559,
     "height_pct": 5.238,
@@ -553,7 +553,7 @@
     "common_name": "California Scrub-Jay",
     "detections": 57,
     "left_pct": 10.96,
-    "top_pct": 54.862,
+    "top_pct": 54.861,
     "width_pct": 6.271,
     "height_pct": 5.405,
     "site_name": "eBird",
@@ -862,7 +862,7 @@
   {
     "common_name": "Purple Finch",
     "detections": 8,
-    "left_pct": 29.593,
+    "left_pct": 29.592,
     "top_pct": 61.325,
     "width_pct": 3.964,
     "height_pct": 4.62,
@@ -972,7 +972,7 @@
   {
     "common_name": "Western Gull",
     "detections": 4,
-    "left_pct": 51.36,
+    "left_pct": 51.361,
     "top_pct": 62.911,
     "width_pct": 3.964,
     "height_pct": 4.982,
@@ -1093,7 +1093,7 @@
     "common_name": "Common Redpoll",
     "detections": 2,
     "left_pct": 30.457,
-    "top_pct": 73.14,
+    "top_pct": 73.139,
     "width_pct": 4.541,
     "height_pct": 4.255,
     "site_name": "eBird",
