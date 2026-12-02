@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 164,
+    "detections": 167,
     "left_pct": 21.314,
-    "top_pct": 24.676,
+    "top_pct": 24.657,
     "width_pct": 15.178,
-    "height_pct": 15.134,
+    "height_pct": 15.173,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -102,7 +102,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 16,
-    "left_pct": 78.329,
+    "left_pct": 72.265,
     "top_pct": 76.435,
     "width_pct": 11.935,
     "height_pct": 14.507,
@@ -230,12 +230,22 @@
     "target_url": "https://ebird.org/species/brncre"
   },
   {
+    "common_name": "Northern Flicker",
+    "detections": 1,
+    "left_pct": 85.043,
+    "top_pct": 77.859,
+    "width_pct": 11.286,
+    "height_pct": 11.659,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/norfli"
+  },
+  {
     "common_name": "Herring Gull",
     "detections": 1,
     "left_pct": 54.686,
     "top_pct": 53.84,
     "width_pct": 8.692,
-    "height_pct": 10.215,
+    "height_pct": 10.649,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   }
