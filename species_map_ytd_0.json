@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 31597,
+    "detections": 31598,
     "left_pct": 5.662,
     "top_pct": 27.337,
     "width_pct": 6.848,
@@ -14,8 +14,8 @@
     "detections": 25827,
     "left_pct": 12.978,
     "top_pct": 26.762,
-    "width_pct": 7.712,
-    "height_pct": 8.01,
+    "width_pct": 7.713,
+    "height_pct": 8.009,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -53,7 +53,7 @@
     "common_name": "Song Sparrow",
     "detections": 7177,
     "left_pct": 32.908,
-    "top_pct": 27.143,
+    "top_pct": 27.144,
     "width_pct": 3.964,
     "height_pct": 7.247,
     "site_name": "eBird",
@@ -682,7 +682,7 @@
   {
     "common_name": "Sandhill Crane",
     "detections": 26,
-    "left_pct": 74.047,
+    "left_pct": 74.048,
     "top_pct": 71.106,
     "width_pct": 4.541,
     "height_pct": 5.532,
@@ -963,7 +963,7 @@
     "common_name": "Barn Swallow",
     "detections": 4,
     "left_pct": 18.907,
-    "top_pct": 67.004,
+    "top_pct": 67.003,
     "width_pct": 3.964,
     "height_pct": 5.096,
     "site_name": "eBird",
@@ -1162,7 +1162,7 @@
   {
     "common_name": "Gadwall",
     "detections": 2,
-    "left_pct": 90.373,
+    "left_pct": 90.374,
     "top_pct": 34.584,
     "width_pct": 2.523,
     "height_pct": 4.455,
