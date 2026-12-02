@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 944,
+    "detections": 945,
     "left_pct": 87.271,
     "top_pct": 56.099,
     "width_pct": 6.42,
-    "height_pct": 9.198,
+    "height_pct": 9.199,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
