@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 12004,
+    "detections": 12005,
     "left_pct": 6.214,
     "top_pct": 23.96,
     "width_pct": 8.544,
@@ -41,9 +41,9 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3276,
+    "detections": 3279,
     "left_pct": 80.858,
-    "top_pct": 57.272,
+    "top_pct": 57.271,
     "width_pct": 7.105,
     "height_pct": 8.828,
     "site_name": "eBird",
@@ -412,7 +412,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 27,
-    "left_pct": 54.426,
+    "left_pct": 54.425,
     "top_pct": 15.547,
     "width_pct": 6.385,
     "height_pct": 6.741,
@@ -452,7 +452,7 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 20,
-    "left_pct": 87.288,
+    "left_pct": 87.289,
     "top_pct": 67.455,
     "width_pct": 8.544,
     "height_pct": 5.782,
@@ -502,7 +502,7 @@
   {
     "common_name": "Tundra Swan",
     "detections": 16,
-    "left_pct": 82.589,
+    "left_pct": 82.59,
     "top_pct": 31.954,
     "width_pct": 4.587,
     "height_pct": 5.423,
@@ -842,7 +842,7 @@
   {
     "common_name": "Northern Shrike",
     "detections": 2,
-    "left_pct": 5.315,
+    "left_pct": 5.314,
     "top_pct": 74.855,
     "width_pct": 6.026,
     "height_pct": 5.144,
@@ -862,7 +862,7 @@
   {
     "common_name": "Eurasian Wigeon",
     "detections": 2,
-    "left_pct": 90.593,
+    "left_pct": 90.594,
     "top_pct": 39.252,
     "width_pct": 6.026,
     "height_pct": 5.144,
