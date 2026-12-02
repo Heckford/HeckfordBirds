@@ -70,22 +70,12 @@
     "target_url": "https://ebird.org/species/daejun"
   },
   {
-    "common_name": "Belted Kingfisher",
-    "detections": 19,
-    "left_pct": 72.832,
-    "top_pct": 67.177,
-    "width_pct": 13.411,
-    "height_pct": 11.85,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/belkin1"
-  },
-  {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 17,
     "left_pct": 6.578,
-    "top_pct": 62.748,
+    "top_pct": 63.133,
     "width_pct": 15.598,
-    "height_pct": 13.484,
+    "height_pct": 12.714,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
   },
@@ -95,9 +85,19 @@
     "left_pct": 51.622,
     "top_pct": 17.629,
     "width_pct": 8.309,
-    "height_pct": 14.001,
+    "height_pct": 16.723,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
+  },
+  {
+    "common_name": "Belted Kingfisher",
+    "detections": 15,
+    "left_pct": 72.832,
+    "top_pct": 67.177,
+    "width_pct": 13.411,
+    "height_pct": 11.616,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Steller's Jay",
@@ -133,7 +133,7 @@
     "common_name": "Northern Pygmy-Owl",
     "detections": 2,
     "left_pct": 48.706,
-    "top_pct": 33.051,
+    "top_pct": 35.774,
     "width_pct": 14.14,
     "height_pct": 12.71,
     "site_name": "eBird",
@@ -163,7 +163,7 @@
     "common_name": "Herring Gull",
     "detections": 1,
     "left_pct": 50.893,
-    "top_pct": 70.289,
+    "top_pct": 73.011,
     "width_pct": 9.767,
     "height_pct": 11.966,
     "site_name": "eBird",
@@ -183,7 +183,7 @@
     "common_name": "Barred Owl",
     "detections": 1,
     "left_pct": 51.622,
-    "top_pct": 47.183,
+    "top_pct": 49.905,
     "width_pct": 8.309,
     "height_pct": 14.223,
     "site_name": "eBird",
