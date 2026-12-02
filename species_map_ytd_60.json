@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 7689,
+    "detections": 7690,
     "left_pct": 15.342,
     "top_pct": 23.381,
     "width_pct": 9.623,
@@ -73,7 +73,7 @@
     "common_name": "Red-breasted Nuthatch",
     "detections": 1891,
     "left_pct": 3.201,
-    "top_pct": 34.315,
+    "top_pct": 34.316,
     "width_pct": 8.184,
     "height_pct": 8.132,
     "site_name": "eBird",
