@@ -21,21 +21,21 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 128,
+    "detections": 130,
     "left_pct": 29.682,
-    "top_pct": 20.445,
+    "top_pct": 20.428,
     "width_pct": 17.273,
-    "height_pct": 16.765,
+    "height_pct": 16.801,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 73,
-    "left_pct": 11.003,
-    "top_pct": 42.395,
-    "width_pct": 10.267,
-    "height_pct": 15.726,
+    "detections": 75,
+    "left_pct": 10.98,
+    "top_pct": 42.369,
+    "width_pct": 10.314,
+    "height_pct": 15.778,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -52,7 +52,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 40,
-    "left_pct": 22.23,
+    "left_pct": 22.253,
     "top_pct": 41.388,
     "width_pct": 9.891,
     "height_pct": 17.741,
@@ -62,7 +62,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 30,
-    "left_pct": 33.081,
+    "left_pct": 33.104,
     "top_pct": 43.127,
     "width_pct": 12.106,
     "height_pct": 14.262,
