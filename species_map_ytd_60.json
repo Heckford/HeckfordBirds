@@ -231,11 +231,11 @@
   },
   {
     "common_name": "Wood Duck",
-    "detections": 102,
+    "detections": 103,
     "left_pct": 73.822,
-    "top_pct": 15.891,
+    "top_pct": 15.89,
     "width_pct": 3.867,
-    "height_pct": 6.3,
+    "height_pct": 6.303,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wooduc"
   },
