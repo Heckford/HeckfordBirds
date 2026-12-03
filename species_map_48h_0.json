@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 391,
-    "left_pct": 7.189,
+    "left_pct": 7.184,
     "top_pct": 23.124,
     "width_pct": 14.069,
     "height_pct": 16.731,
@@ -21,31 +21,31 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 354,
-    "left_pct": 21.95,
-    "top_pct": 24.665,
+    "detections": 358,
+    "left_pct": 21.946,
+    "top_pct": 24.653,
     "width_pct": 12.47,
-    "height_pct": 13.648,
+    "height_pct": 13.672,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 164,
-    "left_pct": 35.113,
-    "top_pct": 25.332,
-    "width_pct": 8.271,
-    "height_pct": 12.313,
+    "detections": 165,
+    "left_pct": 35.109,
+    "top_pct": 25.327,
+    "width_pct": 8.28,
+    "height_pct": 12.324,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 163,
+    "detections": 164,
     "left_pct": 80.3,
-    "top_pct": 56.997,
+    "top_pct": 56.991,
     "width_pct": 10.338,
-    "height_pct": 14.484,
+    "height_pct": 14.497,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -80,24 +80,24 @@
     "target_url": "https://ebird.org/species/daejun"
   },
   {
-    "common_name": "Ruby-crowned Kinglet",
-    "detections": 27,
-    "left_pct": 24.034,
-    "top_pct": 42.659,
-    "width_pct": 11.404,
-    "height_pct": 10.073,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/ruckin"
-  },
-  {
     "common_name": "Steller's Jay",
-    "detections": 19,
-    "left_pct": 36.131,
-    "top_pct": 42.506,
+    "detections": 35,
+    "left_pct": 24.034,
+    "top_pct": 40.897,
     "width_pct": 7.674,
-    "height_pct": 10.379,
+    "height_pct": 13.597,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
+  },
+  {
+    "common_name": "Ruby-crowned Kinglet",
+    "detections": 27,
+    "left_pct": 32.401,
+    "top_pct": 42.951,
+    "width_pct": 11.404,
+    "height_pct": 9.489,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/ruckin"
   },
   {
     "common_name": "Spotted Towhee",
