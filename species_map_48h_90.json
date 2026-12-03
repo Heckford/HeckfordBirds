@@ -2,7 +2,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 69,
-    "left_pct": 58.178,
+    "left_pct": 59.359,
     "top_pct": 48.079,
     "width_pct": 13.698,
     "height_pct": 29.298,
@@ -12,7 +12,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 39,
-    "left_pct": 58.606,
+    "left_pct": 59.787,
     "top_pct": 18.12,
     "width_pct": 12.842,
     "height_pct": 20.364,
@@ -20,40 +20,40 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Chestnut-backed Chickadee",
-    "detections": 26,
-    "left_pct": 31.185,
-    "top_pct": 29.667,
-    "width_pct": 20.783,
-    "height_pct": 17.155,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/chbchi"
-  },
-  {
     "common_name": "Pacific Wren",
     "detections": 17,
-    "left_pct": 36.054,
-    "top_pct": 48.357,
-    "width_pct": 11.046,
-    "height_pct": 16.879,
+    "left_pct": 36.302,
+    "top_pct": 29.337,
+    "width_pct": 10.549,
+    "height_pct": 20.162,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 7,
-    "left_pct": 28.124,
-    "top_pct": 66.771,
+    "detections": 6,
+    "left_pct": 32.366,
+    "top_pct": 51.034,
     "width_pct": 18.421,
-    "height_pct": 14.733,
+    "height_pct": 15.681,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
+    "common_name": "Chestnut-backed Chickadee",
+    "detections": 5,
+    "left_pct": 26.943,
+    "top_pct": 68.251,
+    "width_pct": 20.783,
+    "height_pct": 13.584,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/chbchi"
+  },
+  {
     "common_name": "Bushtit",
     "detections": 2,
-    "left_pct": 47.569,
-    "top_pct": 67.805,
+    "left_pct": 48.75,
+    "top_pct": 68.71,
     "width_pct": 7.461,
     "height_pct": 12.666,
     "site_name": "eBird",
@@ -62,7 +62,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 1,
-    "left_pct": 58.178,
+    "left_pct": 59.359,
     "top_pct": 78.912,
     "width_pct": 13.698,
     "height_pct": 14.139,

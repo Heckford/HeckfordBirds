@@ -2,7 +2,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 111,
-    "left_pct": 52.198,
+    "left_pct": 51.593,
     "top_pct": 47.494,
     "width_pct": 13.857,
     "height_pct": 29.637,
@@ -12,7 +12,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 45,
-    "left_pct": 61.279,
+    "left_pct": 60.674,
     "top_pct": 18.197,
     "width_pct": 12.18,
     "height_pct": 19.591,
@@ -20,39 +20,39 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Chestnut-backed Chickadee",
-    "detections": 36,
-    "left_pct": 22.725,
-    "top_pct": 29.424,
-    "width_pct": 21.024,
-    "height_pct": 17.111,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/chbchi"
-  },
-  {
     "common_name": "Pacific Wren",
     "detections": 34,
-    "left_pct": 17.461,
-    "top_pct": 48.088,
-    "width_pct": 11.882,
-    "height_pct": 17.866,
+    "left_pct": 18.066,
+    "top_pct": 36.978,
+    "width_pct": 10.671,
+    "height_pct": 21.421,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 26,
-    "left_pct": 30.378,
-    "top_pct": 48.509,
+    "detections": 23,
+    "left_pct": 29.772,
+    "top_pct": 38.545,
     "width_pct": 18.635,
-    "height_pct": 17.025,
+    "height_pct": 18.289,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
+    "common_name": "Chestnut-backed Chickadee",
+    "detections": 7,
+    "left_pct": 18.862,
+    "top_pct": 60.162,
+    "width_pct": 21.024,
+    "height_pct": 13.845,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/chbchi"
+  },
+  {
     "common_name": "Anna's Hummingbird",
     "detections": 3,
-    "left_pct": 67.09,
+    "left_pct": 66.485,
     "top_pct": 55.889,
     "width_pct": 15.449,
     "height_pct": 12.848,
@@ -62,8 +62,8 @@
   {
     "common_name": "Bushtit",
     "detections": 2,
-    "left_pct": 22.844,
-    "top_pct": 67.507,
+    "left_pct": 40.921,
+    "top_pct": 59.953,
     "width_pct": 6.689,
     "height_pct": 14.265,
     "site_name": "eBird",
@@ -72,21 +72,11 @@
   {
     "common_name": "Northern Flicker",
     "detections": 1,
-    "left_pct": 60.44,
+    "left_pct": 59.835,
     "top_pct": 78.684,
     "width_pct": 13.857,
     "height_pct": 14.314,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
-  },
-  {
-    "common_name": "Dark-eyed Junco",
-    "detections": 1,
-    "left_pct": 30.569,
-    "top_pct": 68.57,
-    "width_pct": 13.06,
-    "height_pct": 12.138,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/daejun"
   }
 ]
