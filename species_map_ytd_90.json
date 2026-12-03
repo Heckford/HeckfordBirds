@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 959,
+    "detections": 965,
     "left_pct": 37.663,
-    "top_pct": 27.195,
+    "top_pct": 27.191,
     "width_pct": 5.906,
-    "height_pct": 10.959,
+    "height_pct": 10.967,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -223,9 +223,9 @@
     "common_name": "Evening Grosbeak",
     "detections": 22,
     "left_pct": 37.1,
-    "top_pct": 52.349,
+    "top_pct": 51.642,
     "width_pct": 7.625,
-    "height_pct": 6.794,
+    "height_pct": 8.207,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/evegro"
   },
