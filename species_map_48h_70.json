@@ -2,7 +2,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 75,
-    "left_pct": 46.347,
+    "left_pct": 48.044,
     "top_pct": 47.918,
     "width_pct": 13.743,
     "height_pct": 29.393,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 43,
+    "detections": 44,
     "left_pct": 10.861,
-    "top_pct": 27.768,
+    "top_pct": 27.723,
     "width_pct": 18.481,
-    "height_pct": 21.279,
+    "height_pct": 21.368,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -32,7 +32,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 39,
-    "left_pct": 55.063,
+    "left_pct": 56.761,
     "top_pct": 18.142,
     "width_pct": 12.659,
     "height_pct": 20.151,
@@ -62,7 +62,7 @@
   {
     "common_name": "Bushtit",
     "detections": 3,
-    "left_pct": 13.65,
+    "left_pct": 7.451,
     "top_pct": 69.484,
     "width_pct": 7.106,
     "height_pct": 14.965,
@@ -72,7 +72,7 @@
   {
     "common_name": "Snow Goose",
     "detections": 2,
-    "left_pct": 80.664,
+    "left_pct": 82.361,
     "top_pct": 18.142,
     "width_pct": 9.004,
     "height_pct": 12.463,
@@ -82,7 +82,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 2,
-    "left_pct": 61.116,
+    "left_pct": 62.814,
     "top_pct": 55.293,
     "width_pct": 15.322,
     "height_pct": 14.643,
@@ -92,7 +92,7 @@
   {
     "common_name": "Western Grebe",
     "detections": 1,
-    "left_pct": 79.479,
+    "left_pct": 81.176,
     "top_pct": 32.144,
     "width_pct": 11.373,
     "height_pct": 13.303,
@@ -102,7 +102,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 1,
-    "left_pct": 54.522,
+    "left_pct": 56.219,
     "top_pct": 78.851,
     "width_pct": 13.743,
     "height_pct": 14.185,
@@ -110,12 +110,22 @@
     "target_url": "https://ebird.org/species/norfli"
   },
   {
+    "common_name": "Steller's Jay",
+    "detections": 1,
+    "left_pct": 15.583,
+    "top_pct": 70.598,
+    "width_pct": 11.373,
+    "height_pct": 12.738,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/stejay"
+  },
+  {
     "common_name": "Townsend's Solitaire",
     "detections": 1,
-    "left_pct": 21.783,
-    "top_pct": 70.189,
+    "left_pct": 27.983,
+    "top_pct": 71.027,
     "width_pct": 16.902,
-    "height_pct": 13.555,
+    "height_pct": 11.88,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/towsol"
   }
