@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 485,
+    "detections": 486,
     "left_pct": 19.978,
-    "top_pct": 34.855,
+    "top_pct": 34.854,
     "width_pct": 5.512,
-    "height_pct": 7.512,
+    "height_pct": 7.513,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -201,11 +201,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 81,
+    "detections": 82,
     "left_pct": 17.363,
-    "top_pct": 44.24,
+    "top_pct": 44.238,
     "width_pct": 5.512,
-    "height_pct": 7.135,
+    "height_pct": 7.14,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
