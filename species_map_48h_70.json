@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 104,
+    "detections": 106,
     "left_pct": 26.308,
-    "top_pct": 19.503,
+    "top_pct": 19.478,
     "width_pct": 20.16,
-    "height_pct": 17.527,
+    "height_pct": 17.577,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 36,
+    "detections": 40,
     "left_pct": 63.803,
-    "top_pct": 46.868,
+    "top_pct": 46.731,
     "width_pct": 14.814,
-    "height_pct": 18.621,
+    "height_pct": 18.894,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
