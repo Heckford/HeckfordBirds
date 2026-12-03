@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 965,
+    "detections": 966,
     "left_pct": 37.663,
     "top_pct": 27.191,
     "width_pct": 5.906,
-    "height_pct": 10.967,
+    "height_pct": 10.968,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 210,
+    "detections": 212,
     "left_pct": 31.569,
-    "top_pct": 41.081,
+    "top_pct": 41.078,
     "width_pct": 6.336,
-    "height_pct": 8.7,
+    "height_pct": 8.706,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -201,11 +201,11 @@
   },
   {
     "common_name": "Ruby-crowned Kinglet",
-    "detections": 31,
+    "detections": 32,
     "left_pct": 27.059,
-    "top_pct": 52.177,
+    "top_pct": 52.171,
     "width_pct": 9.343,
-    "height_pct": 7.137,
+    "height_pct": 7.15,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
   },
