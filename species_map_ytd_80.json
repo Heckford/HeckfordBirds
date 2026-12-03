@@ -233,9 +233,9 @@
     "common_name": "Herring Gull",
     "detections": 35,
     "left_pct": 62.158,
-    "top_pct": 51.348,
+    "top_pct": 51.498,
     "width_pct": 5.673,
-    "height_pct": 7.288,
+    "height_pct": 6.987,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },
@@ -613,9 +613,9 @@
     "common_name": "Peregrine Falcon",
     "detections": 2,
     "left_pct": 50.374,
-    "top_pct": 37.222,
+    "top_pct": 37.612,
     "width_pct": 7.323,
-    "height_pct": 7.347,
+    "height_pct": 6.567,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/perfal"
   },
