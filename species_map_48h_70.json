@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 38,
+    "detections": 33,
     "left_pct": 81.29,
-    "top_pct": 44.336,
+    "top_pct": 44.507,
     "width_pct": 14.979,
-    "height_pct": 18.662,
+    "height_pct": 18.32,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -70,24 +70,24 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Ruby-crowned Kinglet",
-    "detections": 17,
-    "left_pct": 31.72,
-    "top_pct": 45.754,
-    "width_pct": 16.524,
-    "height_pct": 13.808,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/ruckin"
-  },
-  {
     "common_name": "Belted Kingfisher",
     "detections": 11,
     "left_pct": 67.238,
-    "top_pct": 69.54,
+    "top_pct": 70.355,
     "width_pct": 14.207,
-    "height_pct": 17.25,
+    "height_pct": 12.239,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
+  },
+  {
+    "common_name": "Ruby-crowned Kinglet",
+    "detections": 10,
+    "left_pct": 31.72,
+    "top_pct": 45.703,
+    "width_pct": 16.524,
+    "height_pct": 13.911,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/ruckin"
   },
   {
     "common_name": "Steller's Jay",
@@ -163,7 +163,7 @@
     "common_name": "Northern Flicker",
     "detections": 1,
     "left_pct": 82.449,
-    "top_pct": 71.231,
+    "top_pct": 69.54,
     "width_pct": 13.435,
     "height_pct": 13.868,
     "site_name": "eBird",
