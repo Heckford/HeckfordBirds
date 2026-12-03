@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 66,
+    "detections": 61,
     "left_pct": 35.781,
-    "top_pct": 21.315,
+    "top_pct": 21.408,
     "width_pct": 17.605,
-    "height_pct": 16.85,
+    "height_pct": 16.666,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -80,24 +80,24 @@
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
-    "common_name": "Belted Kingfisher",
-    "detections": 14,
-    "left_pct": 57.034,
-    "top_pct": 74.679,
-    "width_pct": 13.843,
-    "height_pct": 17.433,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/belkin1"
-  },
-  {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 11,
     "left_pct": 14.677,
-    "top_pct": 63.706,
+    "top_pct": 63.315,
     "width_pct": 16.1,
-    "height_pct": 13.003,
+    "height_pct": 13.786,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
+  },
+  {
+    "common_name": "Belted Kingfisher",
+    "detections": 10,
+    "left_pct": 57.034,
+    "top_pct": 75.486,
+    "width_pct": 13.843,
+    "height_pct": 11.911,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Steller's Jay",
@@ -133,7 +133,7 @@
     "common_name": "Northern Flicker",
     "detections": 1,
     "left_pct": 71.856,
-    "top_pct": 76.634,
+    "top_pct": 74.679,
     "width_pct": 13.091,
     "height_pct": 13.523,
     "site_name": "eBird",
