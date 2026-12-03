@@ -20,6 +20,16 @@
     "target_url": "https://ebird.org/species/haiwoo"
   },
   {
+    "common_name": "Chestnut-backed Chickadee",
+    "detections": 216,
+    "left_pct": 12.941,
+    "top_pct": 21.232,
+    "width_pct": 18.043,
+    "height_pct": 22.261,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/chbchi"
+  },
+  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 194,
     "left_pct": 32.273,
@@ -128,6 +138,16 @@
     "height_pct": 11.973,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
+  },
+  {
+    "common_name": "Ruby-crowned Kinglet",
+    "detections": 3,
+    "left_pct": 32.929,
+    "top_pct": 63.646,
+    "width_pct": 14.625,
+    "height_pct": 10.616,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/ruckin"
   },
   {
     "common_name": "Wood Duck",

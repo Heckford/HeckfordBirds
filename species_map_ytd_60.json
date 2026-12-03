@@ -33,9 +33,9 @@
     "common_name": "Steller's Jay",
     "detections": 3270,
     "left_pct": 22.866,
-    "top_pct": 23.924,
+    "top_pct": 24.33,
     "width_pct": 5.42,
-    "height_pct": 8.315,
+    "height_pct": 7.501,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -125,7 +125,7 @@
     "left_pct": 11.82,
     "top_pct": 33.858,
     "width_pct": 5.787,
-    "height_pct": 7.757,
+    "height_pct": 6.61,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -195,7 +195,7 @@
     "left_pct": 41.537,
     "top_pct": 33.794,
     "width_pct": 5.052,
-    "height_pct": 7.885,
+    "height_pct": 6.043,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
@@ -305,7 +305,7 @@
     "left_pct": 32.879,
     "top_pct": 43.367,
     "width_pct": 6.522,
-    "height_pct": 6.553,
+    "height_pct": 5.808,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
   },
