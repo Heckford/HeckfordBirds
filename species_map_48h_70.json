@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 23,
+    "detections": 21,
     "left_pct": 53.023,
     "top_pct": 17.739,
     "width_pct": 8.458,
-    "height_pct": 14.483,
+    "height_pct": 14.358,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -173,7 +173,7 @@
     "common_name": "Herring Gull",
     "detections": 1,
     "left_pct": 52.281,
-    "top_pct": 41.264,
+    "top_pct": 41.139,
     "width_pct": 9.942,
     "height_pct": 11.684,
     "site_name": "eBird",
