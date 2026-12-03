@@ -31,18 +31,18 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 61,
-    "left_pct": 8.322,
-    "top_pct": 43.359,
-    "width_pct": 11.571,
-    "height_pct": 17.39,
+    "detections": 62,
+    "left_pct": 8.304,
+    "top_pct": 43.339,
+    "width_pct": 11.607,
+    "height_pct": 17.43,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 60,
-    "left_pct": 20.899,
+    "left_pct": 20.917,
     "top_pct": 40.335,
     "width_pct": 11.145,
     "height_pct": 23.437,
@@ -72,7 +72,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 8,
-    "left_pct": 33.05,
+    "left_pct": 33.068,
     "top_pct": 43.628,
     "width_pct": 11.919,
     "height_pct": 16.851,
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 3,
+    "detections": 4,
     "left_pct": 8.922,
-    "top_pct": 65.704,
+    "top_pct": 65.538,
     "width_pct": 10.371,
-    "height_pct": 13.852,
+    "height_pct": 14.183,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
