@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32063,
+    "detections": 32067,
     "left_pct": 5.485,
     "top_pct": 26.831,
     "width_pct": 6.875,
@@ -34,14 +34,14 @@
     "detections": 8989,
     "left_pct": 25.784,
     "top_pct": 26.812,
-    "width_pct": 6.585,
+    "width_pct": 6.586,
     "height_pct": 6.925,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
   },
   {
     "common_name": "Northern Flicker",
-    "detections": 8809,
+    "detections": 8812,
     "left_pct": 75.313,
     "top_pct": 48.554,
     "width_pct": 5.138,
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 7209,
+    "detections": 7212,
     "left_pct": 32.84,
     "top_pct": 26.64,
     "width_pct": 3.98,
-    "height_pct": 7.269,
+    "height_pct": 7.27,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -422,7 +422,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 12.161,
+    "left_pct": 12.16,
     "top_pct": 49.749,
     "width_pct": 6.875,
     "height_pct": 4.67,
@@ -513,7 +513,7 @@
     "common_name": "Cackling Goose",
     "detections": 64,
     "left_pct": 84.015,
-    "top_pct": 22.509,
+    "top_pct": 22.508,
     "width_pct": 4.559,
     "height_pct": 4.474,
     "site_name": "eBird",
@@ -523,8 +523,8 @@
     "common_name": "Yellow-rumped Warbler",
     "detections": 64,
     "left_pct": 4.949,
-    "top_pct": 55.66,
-    "width_pct": 6.585,
+    "top_pct": 55.659,
+    "width_pct": 6.586,
     "height_pct": 5.018,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/yerwar"
@@ -554,7 +554,7 @@
     "detections": 61,
     "left_pct": 17.324,
     "top_pct": 55.899,
-    "width_pct": 2.628,
+    "width_pct": 2.627,
     "height_pct": 4.539,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
@@ -583,7 +583,7 @@
     "common_name": "Fox Sparrow",
     "detections": 53,
     "left_pct": 26.609,
-    "top_pct": 55.715,
+    "top_pct": 55.714,
     "width_pct": 3.691,
     "height_pct": 4.908,
     "site_name": "eBird",
@@ -602,7 +602,7 @@
   {
     "common_name": "Mourning Dove",
     "detections": 40,
-    "left_pct": 81.934,
+    "left_pct": 81.935,
     "top_pct": 63.591,
     "width_pct": 4.27,
     "height_pct": 5.05,
@@ -654,7 +654,7 @@
     "detections": 32,
     "left_pct": 62.923,
     "top_pct": 77.758,
-    "width_pct": 2.455,
+    "width_pct": 2.454,
     "height_pct": 3.97,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
@@ -673,7 +673,7 @@
     "common_name": "Barred Owl",
     "detections": 28,
     "left_pct": 62.829,
-    "top_pct": 22.439,
+    "top_pct": 22.438,
     "width_pct": 3.401,
     "height_pct": 4.731,
     "site_name": "eBird",
@@ -764,7 +764,7 @@
     "detections": 20,
     "left_pct": 57.764,
     "top_pct": 28.618,
-    "width_pct": 6.585,
+    "width_pct": 6.586,
     "height_pct": 5.268,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nswowl"
@@ -1022,9 +1022,9 @@
   {
     "common_name": "White-crowned Sparrow",
     "detections": 4,
-    "left_pct": 6.064,
+    "left_pct": 6.063,
     "top_pct": 73.201,
-    "width_pct": 6.585,
+    "width_pct": 6.586,
     "height_pct": 5.016,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whcspa"
@@ -1052,8 +1052,8 @@
   {
     "common_name": "Sooty Grouse",
     "detections": 3,
-    "left_pct": 84.883,
-    "top_pct": 70.145,
+    "left_pct": 84.884,
+    "top_pct": 70.146,
     "width_pct": 3.98,
     "height_pct": 4.154,
     "site_name": "eBird",
@@ -1064,7 +1064,7 @@
     "detections": 3,
     "left_pct": 13.119,
     "top_pct": 73.278,
-    "width_pct": 6.585,
+    "width_pct": 6.586,
     "height_pct": 4.862,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bkhgro"
@@ -1113,7 +1113,7 @@
     "common_name": "Common Redpoll",
     "detections": 2,
     "left_pct": 30.524,
-    "top_pct": 73.574,
+    "top_pct": 73.573,
     "width_pct": 4.559,
     "height_pct": 4.271,
     "site_name": "eBird",
@@ -1304,7 +1304,7 @@
     "detections": 1,
     "left_pct": 59.645,
     "top_pct": 68.747,
-    "width_pct": 6.585,
+    "width_pct": 6.586,
     "height_pct": 4.087,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/lobdow"
@@ -1354,7 +1354,7 @@
     "detections": 1,
     "left_pct": 39.57,
     "top_pct": 79.248,
-    "width_pct": 6.585,
+    "width_pct": 6.586,
     "height_pct": 4.42,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amtspa"
