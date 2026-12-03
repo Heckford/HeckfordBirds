@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1687,
+    "detections": 1688,
     "left_pct": 25.997,
     "top_pct": 30.777,
     "width_pct": 10.254,
@@ -151,11 +151,11 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 54,
+    "detections": 58,
     "left_pct": 37.897,
-    "top_pct": 44.279,
+    "top_pct": 44.255,
     "width_pct": 5.937,
-    "height_pct": 9.37,
+    "height_pct": 9.418,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
