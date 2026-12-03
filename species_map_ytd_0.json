@@ -520,24 +520,24 @@
     "target_url": "https://ebird.org/species/yerwar"
   },
   {
+    "common_name": "Common Loon",
+    "detections": 63,
+    "left_pct": 88.782,
+    "top_pct": 22.803,
+    "width_pct": 3.676,
+    "height_pct": 3.786,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/comloo"
+  },
+  {
     "common_name": "Western Tanager",
     "detections": 63,
     "left_pct": 42.063,
-    "top_pct": 49.297,
+    "top_pct": 49.125,
     "width_pct": 4.829,
-    "height_pct": 4.485,
+    "height_pct": 4.828,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/westan"
-  },
-  {
-    "common_name": "Common Loon",
-    "detections": 62,
-    "left_pct": 88.782,
-    "top_pct": 22.188,
-    "width_pct": 3.676,
-    "height_pct": 5.015,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/comloo"
   },
   {
     "common_name": "Bushtit",
