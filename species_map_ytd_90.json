@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1687,
+    "detections": 1688,
     "left_pct": 27.206,
     "top_pct": 27.986,
     "width_pct": 10.16,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1004,
+    "detections": 1005,
     "left_pct": 38.062,
-    "top_pct": 27.783,
+    "top_pct": 27.782,
     "width_pct": 5.882,
-    "height_pct": 11.005,
+    "height_pct": 11.006,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 216,
+    "detections": 218,
     "left_pct": 31.992,
-    "top_pct": 41.697,
+    "top_pct": 41.693,
     "width_pct": 6.31,
-    "height_pct": 8.703,
+    "height_pct": 8.71,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
