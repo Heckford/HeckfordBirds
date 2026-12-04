@@ -510,9 +510,19 @@
     "target_url": "https://ebird.org/species/swathr"
   },
   {
+    "common_name": "Common Loon",
+    "detections": 65,
+    "left_pct": 84.016,
+    "top_pct": 22.225,
+    "width_pct": 3.691,
+    "height_pct": 5.043,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/comloo"
+  },
+  {
     "common_name": "Cackling Goose",
     "detections": 64,
-    "left_pct": 84.016,
+    "left_pct": 88.178,
     "top_pct": 22.51,
     "width_pct": 4.559,
     "height_pct": 4.474,
@@ -523,21 +533,11 @@
     "common_name": "Yellow-rumped Warbler",
     "detections": 64,
     "left_pct": 4.947,
-    "top_pct": 55.704,
+    "top_pct": 55.585,
     "width_pct": 6.586,
-    "height_pct": 5.018,
+    "height_pct": 5.257,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/yerwar"
-  },
-  {
-    "common_name": "Common Loon",
-    "detections": 63,
-    "left_pct": 89.046,
-    "top_pct": 22.228,
-    "width_pct": 3.691,
-    "height_pct": 5.037,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/comloo"
   },
   {
     "common_name": "Western Tanager",
