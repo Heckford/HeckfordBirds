@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1676,
+    "detections": 1677,
     "left_pct": 27.207,
     "top_pct": 31.35,
     "width_pct": 10.16,
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 214,
+    "detections": 215,
     "left_pct": 31.993,
-    "top_pct": 45.05,
+    "top_pct": 45.048,
     "width_pct": 6.31,
-    "height_pct": 8.697,
+    "height_pct": 8.7,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
