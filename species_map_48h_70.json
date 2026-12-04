@@ -70,24 +70,24 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Spotted Towhee",
-    "detections": 18,
-    "left_pct": 26.198,
-    "top_pct": 43.877,
-    "width_pct": 10.919,
-    "height_pct": 16.661,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/spotow"
-  },
-  {
     "common_name": "Song Sparrow",
-    "detections": 16,
-    "left_pct": 38.039,
-    "top_pct": 44.862,
+    "detections": 19,
+    "left_pct": 26.198,
+    "top_pct": 44.061,
     "width_pct": 9.501,
-    "height_pct": 14.691,
+    "height_pct": 16.292,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
+    "common_name": "Spotted Towhee",
+    "detections": 18,
+    "left_pct": 36.621,
+    "top_pct": 44.494,
+    "width_pct": 10.919,
+    "height_pct": 15.426,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/spotow"
   },
   {
     "common_name": "Northern Flicker",

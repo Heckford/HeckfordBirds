@@ -70,24 +70,24 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
-    "common_name": "Spotted Towhee",
-    "detections": 51,
-    "left_pct": 16.286,
-    "top_pct": 43.461,
-    "width_pct": 9.513,
-    "height_pct": 15.301,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/spotow"
-  },
-  {
     "common_name": "Song Sparrow",
-    "detections": 45,
-    "left_pct": 26.602,
-    "top_pct": 44.389,
+    "detections": 67,
+    "left_pct": 16.286,
+    "top_pct": 43.437,
     "width_pct": 8.278,
-    "height_pct": 13.445,
+    "height_pct": 15.349,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
+    "common_name": "Spotted Towhee",
+    "detections": 51,
+    "left_pct": 25.367,
+    "top_pct": 44.041,
+    "width_pct": 9.513,
+    "height_pct": 14.141,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/spotow"
   },
   {
     "common_name": "California Scrub-Jay",
