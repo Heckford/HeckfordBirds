@@ -390,12 +390,22 @@
     "target_url": "https://ebird.org/species/grbher3"
   },
   {
+    "common_name": "Great Horned Owl",
+    "detections": 18,
+    "left_pct": 52.789,
+    "top_pct": 18.06,
+    "width_pct": 6.554,
+    "height_pct": 6.871,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/grhowl"
+  },
+  {
     "common_name": "Northern Pygmy-Owl",
     "detections": 17,
-    "left_pct": 52.789,
-    "top_pct": 18.321,
+    "left_pct": 59.943,
+    "top_pct": 17.857,
     "width_pct": 7.293,
-    "height_pct": 6.349,
+    "height_pct": 7.277,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nopowl"
   },
@@ -403,21 +413,11 @@
     "common_name": "Savannah Sparrow",
     "detections": 17,
     "left_pct": 22.728,
-    "top_pct": 52.481,
+    "top_pct": 52.326,
     "width_pct": 6.554,
-    "height_pct": 6.315,
+    "height_pct": 6.626,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
-  },
-  {
-    "common_name": "Great Horned Owl",
-    "detections": 16,
-    "left_pct": 60.682,
-    "top_pct": 18.077,
-    "width_pct": 6.554,
-    "height_pct": 6.836,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/grhowl"
   },
   {
     "common_name": "Greater White-fronted Goose",
