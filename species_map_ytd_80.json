@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 4565,
+    "detections": 4566,
     "left_pct": 5.655,
     "top_pct": 25.414,
     "width_pct": 9.261,
@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 4370,
+    "detections": 4371,
     "left_pct": 15.55,
     "top_pct": 24.541,
     "width_pct": 10.431,
@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Northern Flicker",
-    "detections": 3303,
+    "detections": 3304,
     "left_pct": 70.753,
     "top_pct": 54.095,
     "width_pct": 6.922,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 2620,
+    "detections": 2626,
     "left_pct": 26.615,
-    "top_pct": 25.315,
+    "top_pct": 25.314,
     "width_pct": 5.752,
-    "height_pct": 9.478,
+    "height_pct": 9.48,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -45,7 +45,7 @@
     "left_pct": 78.308,
     "top_pct": 54.787,
     "width_pct": 7.702,
-    "height_pct": 9.735,
+    "height_pct": 9.734,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -53,7 +53,7 @@
     "common_name": "Pacific Wren",
     "detections": 1320,
     "left_pct": 33,
-    "top_pct": 25.939,
+    "top_pct": 25.94,
     "width_pct": 5.362,
     "height_pct": 8.229,
     "site_name": "eBird",
@@ -92,7 +92,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 993,
-    "left_pct": 86.643,
+    "left_pct": 86.644,
     "top_pct": 55.075,
     "width_pct": 6.922,
     "height_pct": 9.159,
@@ -113,7 +113,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 639,
     "left_pct": 70.363,
-    "top_pct": 66.164,
+    "top_pct": 66.165,
     "width_pct": 7.312,
     "height_pct": 6.737,
     "site_name": "eBird",
@@ -164,8 +164,8 @@
     "detections": 111,
     "left_pct": 48.331,
     "top_pct": 47.78,
-    "width_pct": 8.481,
-    "height_pct": 7.766,
+    "width_pct": 8.482,
+    "height_pct": 7.765,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/glwgul"
   },
@@ -194,7 +194,7 @@
     "detections": 67,
     "left_pct": 12.43,
     "top_pct": 48.102,
-    "width_pct": 8.481,
+    "width_pct": 8.482,
     "height_pct": 6.285,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
@@ -235,14 +235,14 @@
     "left_pct": 57.446,
     "top_pct": 48.362,
     "width_pct": 5.362,
-    "height_pct": 6.602,
+    "height_pct": 6.601,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },
   {
     "common_name": "American Crow",
     "detections": 33,
-    "left_pct": 21.546,
+    "left_pct": 21.545,
     "top_pct": 47.788,
     "width_pct": 5.752,
     "height_pct": 6.914,
@@ -303,8 +303,8 @@
     "common_name": "California Scrub-Jay",
     "detections": 19,
     "left_pct": 12.747,
-    "top_pct": 56.155,
-    "width_pct": 8.481,
+    "top_pct": 56.154,
+    "width_pct": 8.482,
     "height_pct": 7.262,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cowscj1"
@@ -402,7 +402,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 9,
-    "left_pct": 61.101,
+    "left_pct": 61.102,
     "top_pct": 16.75,
     "width_pct": 6.922,
     "height_pct": 7.578,
@@ -565,7 +565,7 @@
     "left_pct": 31.636,
     "top_pct": 64.367,
     "width_pct": 5.752,
-    "height_pct": 7.147,
+    "height_pct": 7.148,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pingro"
   },
@@ -573,7 +573,7 @@
     "common_name": "Greater Yellowlegs",
     "detections": 3,
     "left_pct": 55.764,
-    "top_pct": 56.888,
+    "top_pct": 56.887,
     "width_pct": 7.702,
     "height_pct": 6.182,
     "site_name": "eBird",
@@ -582,7 +582,7 @@
   {
     "common_name": "Western Grebe",
     "detections": 2,
-    "left_pct": 75.505,
+    "left_pct": 75.506,
     "top_pct": 41.104,
     "width_pct": 5.752,
     "height_pct": 7.05,
@@ -623,7 +623,7 @@
     "common_name": "Red Crossbill",
     "detections": 2,
     "left_pct": 38.021,
-    "top_pct": 65.055,
+    "top_pct": 65.054,
     "width_pct": 5.752,
     "height_pct": 5.772,
     "site_name": "eBird",
@@ -672,7 +672,7 @@
   {
     "common_name": "Purple Finch",
     "detections": 1,
-    "left_pct": 21.546,
+    "left_pct": 21.545,
     "top_pct": 72.687,
     "width_pct": 5.362,
     "height_pct": 6.126,
@@ -704,7 +704,7 @@
     "detections": 1,
     "left_pct": 27.541,
     "top_pct": 72.96,
-    "width_pct": 8.481,
+    "width_pct": 8.482,
     "height_pct": 5.579,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/towsol"
