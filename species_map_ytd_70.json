@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 1926,
+    "detections": 1929,
     "left_pct": 37.834,
     "top_pct": 24.049,
     "width_pct": 5.077,
-    "height_pct": 8.504,
+    "height_pct": 8.505,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 454,
+    "detections": 460,
     "left_pct": 19.763,
-    "top_pct": 35.075,
+    "top_pct": 35.072,
     "width_pct": 5.447,
-    "height_pct": 7.377,
+    "height_pct": 7.384,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -241,11 +241,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 62,
+    "detections": 63,
     "left_pct": 23.225,
-    "top_pct": 44.379,
+    "top_pct": 44.376,
     "width_pct": 5.447,
-    "height_pct": 6.943,
+    "height_pct": 6.949,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
