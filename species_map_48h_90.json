@@ -2,7 +2,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 126,
-    "left_pct": 59.125,
+    "left_pct": 59.171,
     "top_pct": 45.762,
     "width_pct": 13.6,
     "height_pct": 29.088,
@@ -11,18 +11,18 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 52,
-    "left_pct": 11.095,
-    "top_pct": 20.526,
-    "width_pct": 11.763,
-    "height_pct": 19.866,
+    "detections": 54,
+    "left_pct": 11.049,
+    "top_pct": 20.464,
+    "width_pct": 11.856,
+    "height_pct": 19.988,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Pacific Wren",
     "detections": 44,
-    "left_pct": 23.874,
+    "left_pct": 23.921,
     "top_pct": 19.69,
     "width_pct": 10.474,
     "height_pct": 21.537,
@@ -32,7 +32,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 35,
-    "left_pct": 68.466,
+    "left_pct": 68.512,
     "top_pct": 18.073,
     "width_pct": 11.098,
     "height_pct": 18.163,
@@ -42,7 +42,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 29,
-    "left_pct": 35.364,
+    "left_pct": 35.41,
     "top_pct": 22.446,
     "width_pct": 20.635,
     "height_pct": 16.025,
@@ -72,7 +72,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 6,
-    "left_pct": 73.741,
+    "left_pct": 73.788,
     "top_pct": 53.602,
     "width_pct": 15.163,
     "height_pct": 13.408,
@@ -82,7 +82,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 6,
-    "left_pct": 67.215,
+    "left_pct": 67.261,
     "top_pct": 76.374,
     "width_pct": 13.6,
     "height_pct": 16.71,
