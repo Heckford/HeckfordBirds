@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32331,
+    "detections": 32332,
     "left_pct": 5.478,
     "top_pct": 26.785,
     "width_pct": 6.876,
@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5512,
+    "detections": 5513,
     "left_pct": 80.925,
     "top_pct": 48.876,
     "width_pct": 5.718,
@@ -1032,7 +1032,7 @@
   {
     "common_name": "Northern Pintail",
     "detections": 3,
-    "left_pct": 79.423,
+    "left_pct": 79.424,
     "top_pct": 34.574,
     "width_pct": 5.139,
     "height_pct": 4.207,
@@ -1182,7 +1182,7 @@
   {
     "common_name": "Lincoln's Sparrow",
     "detections": 2,
-    "left_pct": 5.913,
+    "left_pct": 5.912,
     "top_pct": 79.487,
     "width_pct": 5.428,
     "height_pct": 4.035,
