@@ -222,7 +222,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 1,
-    "left_pct": 53.798,
+    "left_pct": 49.924,
     "top_pct": 31.897,
     "width_pct": 10.616,
     "height_pct": 11.794,
@@ -268,5 +268,15 @@
     "height_pct": 9.358,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
+  },
+  {
+    "common_name": "Barred Owl",
+    "detections": 1,
+    "left_pct": 61.333,
+    "top_pct": 32.876,
+    "width_pct": 6.956,
+    "height_pct": 9.836,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
   }
 ]
