@@ -2,7 +2,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 478,
-    "left_pct": 5.01,
+    "left_pct": 4.969,
     "top_pct": 17.152,
     "width_pct": 14.64,
     "height_pct": 16.951,
@@ -21,18 +21,18 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 239,
-    "left_pct": 20.464,
-    "top_pct": 17.019,
-    "width_pct": 9.615,
-    "height_pct": 17.218,
+    "detections": 250,
+    "left_pct": 20.422,
+    "top_pct": 16.959,
+    "width_pct": 9.698,
+    "height_pct": 17.338,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 196,
-    "left_pct": 30.892,
+    "left_pct": 30.934,
     "top_pct": 16.761,
     "width_pct": 16.517,
     "height_pct": 17.733,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 121,
+    "detections": 122,
     "left_pct": 83.707,
-    "top_pct": 50.087,
+    "top_pct": 50.077,
     "width_pct": 12.137,
-    "height_pct": 16.412,
+    "height_pct": 16.431,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },

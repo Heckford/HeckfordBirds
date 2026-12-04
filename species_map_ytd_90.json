@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1694,
+    "detections": 1691,
     "left_pct": 27.199,
-    "top_pct": 27.991,
+    "top_pct": 27.992,
     "width_pct": 10.164,
-    "height_pct": 10.591,
+    "height_pct": 10.589,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 441,
+    "detections": 445,
     "left_pct": 17.543,
-    "top_pct": 41.334,
+    "top_pct": 41.33,
     "width_pct": 5.884,
-    "height_pct": 9.457,
+    "height_pct": 9.465,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 219,
+    "detections": 213,
     "left_pct": 31.986,
-    "top_pct": 41.708,
+    "top_pct": 41.718,
     "width_pct": 6.312,
-    "height_pct": 8.708,
+    "height_pct": 8.688,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -250,16 +250,6 @@
     "target_url": "https://ebird.org/species/wooduc"
   },
   {
-    "common_name": "Hermit Thrush",
-    "detections": 12,
-    "left_pct": 6.684,
-    "top_pct": 61.413,
-    "width_pct": 6.312,
-    "height_pct": 7.46,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/herthr"
-  },
-  {
     "common_name": "Cackling Goose",
     "detections": 10,
     "left_pct": 84.998,
@@ -268,6 +258,16 @@
     "height_pct": 6.529,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cacgoo1"
+  },
+  {
+    "common_name": "Hermit Thrush",
+    "detections": 8,
+    "left_pct": 6.684,
+    "top_pct": 61.384,
+    "width_pct": 6.312,
+    "height_pct": 7.517,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/herthr"
   },
   {
     "common_name": "Golden-crowned Sparrow",
