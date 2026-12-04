@@ -11,18 +11,18 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 82,
-    "left_pct": 12.6,
-    "top_pct": 21.383,
-    "width_pct": 13.115,
-    "height_pct": 18.966,
+    "detections": 83,
+    "left_pct": 12.583,
+    "top_pct": 21.363,
+    "width_pct": 13.15,
+    "height_pct": 19.005,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 81,
-    "left_pct": 26.688,
+    "left_pct": 26.705,
     "top_pct": 17.898,
     "width_pct": 10.767,
     "height_pct": 25.935,
@@ -32,7 +32,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 40,
-    "left_pct": 38.426,
+    "left_pct": 38.444,
     "top_pct": 21.677,
     "width_pct": 17.496,
     "height_pct": 18.378,
