@@ -2,7 +2,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 4538,
-    "left_pct": 5.984,
+    "left_pct": 5.396,
     "top_pct": 25.532,
     "width_pct": 9.31,
     "height_pct": 9.329,
@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 4293,
-    "left_pct": 15.931,
+    "left_pct": 15.343,
     "top_pct": 24.662,
     "width_pct": 10.487,
     "height_pct": 11.069,
@@ -23,7 +23,7 @@
     "common_name": "Northern Flicker",
     "detections": 3154,
     "left_pct": 71.451,
-    "top_pct": 54.325,
+    "top_pct": 53.182,
     "width_pct": 6.958,
     "height_pct": 11.125,
     "site_name": "eBird",
@@ -32,7 +32,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 2675,
-    "left_pct": 27.055,
+    "left_pct": 26.467,
     "top_pct": 25.418,
     "width_pct": 5.782,
     "height_pct": 9.556,
@@ -43,7 +43,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 1441,
     "left_pct": 79.046,
-    "top_pct": 55.024,
+    "top_pct": 53.881,
     "width_pct": 7.742,
     "height_pct": 9.726,
     "site_name": "eBird",
@@ -52,7 +52,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 1432,
-    "left_pct": 33.474,
+    "left_pct": 32.886,
     "top_pct": 26.026,
     "width_pct": 5.438,
     "height_pct": 8.341,
@@ -62,7 +62,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 1220,
-    "left_pct": 39.55,
+    "left_pct": 38.962,
     "top_pct": 25.64,
     "width_pct": 5.39,
     "height_pct": 9.113,
@@ -72,7 +72,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 1186,
-    "left_pct": 4.758,
+    "left_pct": 4.17,
     "top_pct": 36.686,
     "width_pct": 6.566,
     "height_pct": 9.582,
@@ -82,7 +82,7 @@
   {
     "common_name": "Red-breasted Nuthatch",
     "detections": 1012,
-    "left_pct": 11.962,
+    "left_pct": 11.374,
     "top_pct": 37.679,
     "width_pct": 8.918,
     "height_pct": 7.596,
@@ -93,7 +93,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 992,
     "left_pct": 87.426,
-    "top_pct": 55.282,
+    "top_pct": 54.139,
     "width_pct": 6.958,
     "height_pct": 9.211,
     "site_name": "eBird",
@@ -102,7 +102,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 881,
-    "left_pct": 48.126,
+    "left_pct": 47.538,
     "top_pct": 15.621,
     "width_pct": 4.606,
     "height_pct": 10.001,
@@ -113,7 +113,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 609,
     "left_pct": 71.059,
-    "top_pct": 67.155,
+    "top_pct": 66.011,
     "width_pct": 7.35,
     "height_pct": 6.751,
     "site_name": "eBird",
@@ -121,18 +121,18 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 348,
-    "left_pct": 21.517,
-    "top_pct": 37.488,
+    "detections": 350,
+    "left_pct": 20.929,
+    "top_pct": 37.486,
     "width_pct": 5.782,
-    "height_pct": 7.98,
+    "height_pct": 7.983,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
   {
     "common_name": "Spotted Towhee",
     "detections": 168,
-    "left_pct": 27.937,
+    "left_pct": 27.349,
     "top_pct": 37.195,
     "width_pct": 6.174,
     "height_pct": 8.565,
@@ -142,7 +142,7 @@
   {
     "common_name": "Myotis Bats",
     "detections": 164,
-    "left_pct": 53.099,
+    "left_pct": 52.511,
     "top_pct": 82.555,
     "width_pct": 4.998,
     "height_pct": 6.086,
@@ -151,18 +151,18 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 106,
-    "left_pct": 34.748,
-    "top_pct": 37.83,
+    "detections": 107,
+    "left_pct": 34.16,
+    "top_pct": 37.828,
     "width_pct": 5.782,
-    "height_pct": 7.295,
+    "height_pct": 7.299,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 104,
-    "left_pct": 48.91,
+    "left_pct": 48.322,
     "top_pct": 47.576,
     "width_pct": 8.526,
     "height_pct": 7.775,
@@ -172,7 +172,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 98,
-    "left_pct": 41.167,
+    "left_pct": 40.579,
     "top_pct": 37.696,
     "width_pct": 4.998,
     "height_pct": 7.564,
@@ -182,7 +182,7 @@
   {
     "common_name": "Common Raven",
     "detections": 89,
-    "left_pct": 6.204,
+    "left_pct": 5.616,
     "top_pct": 47.224,
     "width_pct": 5.39,
     "height_pct": 7.951,
@@ -192,7 +192,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 66,
-    "left_pct": 12.231,
+    "left_pct": 11.643,
     "top_pct": 48.042,
     "width_pct": 8.526,
     "height_pct": 6.315,
@@ -202,7 +202,7 @@
   {
     "common_name": "Trumpeter Swan",
     "detections": 53,
-    "left_pct": 73.411,
+    "left_pct": 70.005,
     "top_pct": 15.621,
     "width_pct": 6.174,
     "height_pct": 8.269,
@@ -212,7 +212,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 37,
-    "left_pct": 80.222,
+    "left_pct": 76.817,
     "top_pct": 16.377,
     "width_pct": 4.214,
     "height_pct": 6.756,
@@ -222,7 +222,7 @@
   {
     "common_name": "Vesper Bats",
     "detections": 37,
-    "left_pct": 58.735,
+    "left_pct": 58.147,
     "top_pct": 82.776,
     "width_pct": 4.998,
     "height_pct": 5.642,
@@ -232,7 +232,7 @@
   {
     "common_name": "Herring Gull",
     "detections": 34,
-    "left_pct": 58.073,
+    "left_pct": 57.485,
     "top_pct": 48.149,
     "width_pct": 5.39,
     "height_pct": 6.628,
@@ -242,7 +242,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 32,
-    "left_pct": 21.395,
+    "left_pct": 20.807,
     "top_pct": 47.445,
     "width_pct": 6.958,
     "height_pct": 7.51,
@@ -252,7 +252,7 @@
   {
     "common_name": "Golden-crowned Sparrow",
     "detections": 31,
-    "left_pct": 28.99,
+    "left_pct": 28.402,
     "top_pct": 47.755,
     "width_pct": 9.31,
     "height_pct": 6.889,
@@ -262,7 +262,7 @@
   {
     "common_name": "Hermit Thrush",
     "detections": 29,
-    "left_pct": 38.938,
+    "left_pct": 38.35,
     "top_pct": 47.584,
     "width_pct": 5.782,
     "height_pct": 7.232,
@@ -272,7 +272,7 @@
   {
     "common_name": "American Crow",
     "detections": 25,
-    "left_pct": 8.948,
+    "left_pct": 8.36,
     "top_pct": 56.306,
     "width_pct": 5.782,
     "height_pct": 7.064,
@@ -282,7 +282,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 23,
-    "left_pct": 85.074,
+    "left_pct": 81.668,
     "top_pct": 16.579,
     "width_pct": 7.35,
     "height_pct": 6.353,
@@ -292,7 +292,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 20,
-    "left_pct": 15.367,
+    "left_pct": 14.779,
     "top_pct": 56.131,
     "width_pct": 8.526,
     "height_pct": 7.415,
@@ -303,7 +303,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 20,
     "left_pct": 79.046,
-    "top_pct": 66.405,
+    "top_pct": 65.262,
     "width_pct": 6.958,
     "height_pct": 8.249,
     "site_name": "eBird",
@@ -312,7 +312,7 @@
   {
     "common_name": "Killdeer",
     "detections": 19,
-    "left_pct": 64.1,
+    "left_pct": 63.512,
     "top_pct": 48.268,
     "width_pct": 3.822,
     "height_pct": 6.39,
@@ -322,8 +322,8 @@
   {
     "common_name": "Cackling Goose",
     "detections": 17,
-    "left_pct": 73.999,
-    "top_pct": 25.096,
+    "left_pct": 89.655,
+    "top_pct": 16.734,
     "width_pct": 6.174,
     "height_pct": 6.042,
     "site_name": "eBird",
@@ -332,7 +332,7 @@
   {
     "common_name": "Dunlin",
     "detections": 13,
-    "left_pct": 52.707,
+    "left_pct": 52.119,
     "top_pct": 56.306,
     "width_pct": 3.038,
     "height_pct": 7.004,
@@ -342,7 +342,7 @@
   {
     "common_name": "Cedar Waxwing",
     "detections": 11,
-    "left_pct": 24.531,
+    "left_pct": 23.943,
     "top_pct": 56.422,
     "width_pct": 5.782,
     "height_pct": 6.833,
@@ -350,39 +350,39 @@
     "target_url": "https://ebird.org/species/cedwax"
   },
   {
+    "common_name": "Northern Pygmy-Owl",
+    "detections": 11,
+    "left_pct": 52.781,
+    "top_pct": 17.269,
+    "width_pct": 7.742,
+    "height_pct": 6.705,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/nopowl"
+  },
+  {
     "common_name": "Canada Goose",
     "detections": 10,
-    "left_pct": 80.81,
+    "left_pct": 71.451,
     "top_pct": 24.846,
     "width_pct": 5.39,
-    "height_pct": 6.543,
+    "height_pct": 6.953,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
   },
   {
     "common_name": "Common Loon",
     "detections": 10,
-    "left_pct": 86.838,
-    "top_pct": 25.592,
+    "left_pct": 77.478,
+    "top_pct": 24.998,
     "width_pct": 4.998,
-    "height_pct": 5.051,
+    "height_pct": 6.649,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
   {
-    "common_name": "Northern Pygmy-Owl",
-    "detections": 10,
-    "left_pct": 53.369,
-    "top_pct": 17.282,
-    "width_pct": 7.742,
-    "height_pct": 6.679,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/nopowl"
-  },
-  {
     "common_name": "Bushtit",
     "detections": 10,
-    "left_pct": 30.95,
+    "left_pct": 30.362,
     "top_pct": 56.483,
     "width_pct": 3.43,
     "height_pct": 6.71,
@@ -392,8 +392,8 @@
   {
     "common_name": "Greater White-fronted Goose",
     "detections": 9,
-    "left_pct": 71.451,
-    "top_pct": 33.197,
+    "left_pct": 83.113,
+    "top_pct": 25.193,
     "width_pct": 11.271,
     "height_pct": 6.259,
     "site_name": "eBird",
@@ -402,7 +402,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 9,
-    "left_pct": 61.748,
+    "left_pct": 61.16,
     "top_pct": 16.812,
     "width_pct": 6.958,
     "height_pct": 7.619,
@@ -412,7 +412,7 @@
   {
     "common_name": "Cooper's Hawk",
     "detections": 8,
-    "left_pct": 49.228,
+    "left_pct": 48.64,
     "top_pct": 26.577,
     "width_pct": 5.782,
     "height_pct": 7.09,
@@ -422,8 +422,8 @@
   {
     "common_name": "Great Blue Heron",
     "detections": 8,
-    "left_pct": 83.359,
-    "top_pct": 32.344,
+    "left_pct": 71.377,
+    "top_pct": 32.755,
     "width_pct": 6.958,
     "height_pct": 7.965,
     "site_name": "eBird",
@@ -432,7 +432,7 @@
   {
     "common_name": "Barred Owl",
     "detections": 6,
-    "left_pct": 55.648,
+    "left_pct": 55.06,
     "top_pct": 26.974,
     "width_pct": 4.606,
     "height_pct": 6.296,
@@ -442,8 +442,8 @@
   {
     "common_name": "Mallard",
     "detections": 5,
-    "left_pct": 90.954,
-    "top_pct": 32.999,
+    "left_pct": 78.973,
+    "top_pct": 33.41,
     "width_pct": 3.43,
     "height_pct": 6.655,
     "site_name": "eBird",
@@ -452,7 +452,7 @@
   {
     "common_name": "Bohemian Waxwing",
     "detections": 5,
-    "left_pct": 35.017,
+    "left_pct": 34.429,
     "top_pct": 56.706,
     "width_pct": 6.958,
     "height_pct": 6.265,
@@ -463,7 +463,7 @@
     "common_name": "Pileated Woodpecker",
     "detections": 5,
     "left_pct": 86.642,
-    "top_pct": 67.01,
+    "top_pct": 65.866,
     "width_pct": 8.134,
     "height_pct": 7.041,
     "site_name": "eBird",
@@ -472,8 +472,8 @@
   {
     "common_name": "Tundra Swan",
     "detections": 4,
-    "left_pct": 70.593,
-    "top_pct": 41.94,
+    "left_pct": 83.04,
+    "top_pct": 33.868,
     "width_pct": 4.998,
     "height_pct": 5.738,
     "site_name": "eBird",
@@ -482,7 +482,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 4,
-    "left_pct": 7.576,
+    "left_pct": 6.988,
     "top_pct": 65.157,
     "width_pct": 9.31,
     "height_pct": 5.875,
@@ -492,7 +492,7 @@
   {
     "common_name": "Savannah Sparrow",
     "detections": 4,
-    "left_pct": 17.524,
+    "left_pct": 16.936,
     "top_pct": 64.733,
     "width_pct": 6.958,
     "height_pct": 6.723,
@@ -503,7 +503,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 4,
     "left_pct": 70.863,
-    "top_pct": 75.753,
+    "top_pct": 74.61,
     "width_pct": 9.31,
     "height_pct": 5.926,
     "site_name": "eBird",
@@ -512,7 +512,7 @@
   {
     "common_name": "American Robin",
     "detections": 4,
-    "left_pct": 25.119,
+    "left_pct": 24.531,
     "top_pct": 64.958,
     "width_pct": 6.174,
     "height_pct": 6.272,
@@ -522,7 +522,7 @@
   {
     "common_name": "Bats",
     "detections": 3,
-    "left_pct": 53.653,
+    "left_pct": 53.065,
     "top_pct": 89.596,
     "width_pct": 3.106,
     "height_pct": 5.183,
@@ -532,7 +532,7 @@
   {
     "common_name": "Merlin",
     "detections": 3,
-    "left_pct": 60.891,
+    "left_pct": 60.303,
     "top_pct": 26.702,
     "width_pct": 3.038,
     "height_pct": 6.841,
@@ -542,7 +542,7 @@
   {
     "common_name": "House Finch",
     "detections": 3,
-    "left_pct": 31.93,
+    "left_pct": 31.342,
     "top_pct": 64.875,
     "width_pct": 4.998,
     "height_pct": 6.438,
@@ -552,7 +552,7 @@
   {
     "common_name": "Osprey",
     "detections": 3,
-    "left_pct": 64.566,
+    "left_pct": 63.978,
     "top_pct": 26.756,
     "width_pct": 3.038,
     "height_pct": 6.732,
@@ -562,7 +562,7 @@
   {
     "common_name": "Pine Grosbeak",
     "detections": 3,
-    "left_pct": 37.566,
+    "left_pct": 36.978,
     "top_pct": 64.501,
     "width_pct": 5.782,
     "height_pct": 7.186,
@@ -572,7 +572,7 @@
   {
     "common_name": "Greater Yellowlegs",
     "detections": 3,
-    "left_pct": 56.383,
+    "left_pct": 55.795,
     "top_pct": 56.701,
     "width_pct": 7.742,
     "height_pct": 6.215,
@@ -582,8 +582,8 @@
   {
     "common_name": "Western Grebe",
     "detections": 2,
-    "left_pct": 76.229,
-    "top_pct": 41.265,
+    "left_pct": 88.675,
+    "top_pct": 33.193,
     "width_pct": 5.782,
     "height_pct": 7.088,
     "site_name": "eBird",
@@ -592,7 +592,7 @@
   {
     "common_name": "Big Brown Bat",
     "detections": 2,
-    "left_pct": 57.397,
+    "left_pct": 56.809,
     "top_pct": 89.621,
     "width_pct": 5.782,
     "height_pct": 5.132,
@@ -602,7 +602,7 @@
   {
     "common_name": "Peregrine Falcon",
     "detections": 2,
-    "left_pct": 51.335,
+    "left_pct": 50.747,
     "top_pct": 34.623,
     "width_pct": 6.958,
     "height_pct": 6.981,
@@ -612,7 +612,7 @@
   {
     "common_name": "Black Oystercatcher",
     "detections": 2,
-    "left_pct": 50.551,
+    "left_pct": 49.963,
     "top_pct": 64.365,
     "width_pct": 8.134,
     "height_pct": 5.628,
@@ -622,7 +622,7 @@
   {
     "common_name": "Red Crossbill",
     "detections": 2,
-    "left_pct": 7.38,
+    "left_pct": 6.792,
     "top_pct": 73.043,
     "width_pct": 5.782,
     "height_pct": 5.803,
@@ -632,7 +632,7 @@
   {
     "common_name": "White-winged Crossbill",
     "detections": 2,
-    "left_pct": 13.799,
+    "left_pct": 13.211,
     "top_pct": 73.131,
     "width_pct": 9.31,
     "height_pct": 5.628,
@@ -643,7 +643,7 @@
     "common_name": "Rufous Hummingbird",
     "detections": 2,
     "left_pct": 80.81,
-    "top_pct": 75.61,
+    "top_pct": 74.467,
     "width_pct": 7.742,
     "height_pct": 6.211,
     "site_name": "eBird",
@@ -652,7 +652,7 @@
   {
     "common_name": "Short-eared Owl",
     "detections": 1,
-    "left_pct": 58.931,
+    "left_pct": 58.343,
     "top_pct": 35.077,
     "width_pct": 6.566,
     "height_pct": 6.071,
@@ -662,7 +662,7 @@
   {
     "common_name": "Marsh Wren",
     "detections": 1,
-    "left_pct": 23.747,
+    "left_pct": 23.159,
     "top_pct": 72.643,
     "width_pct": 4.606,
     "height_pct": 6.605,
@@ -672,7 +672,7 @@
   {
     "common_name": "Purple Finch",
     "detections": 1,
-    "left_pct": 28.99,
+    "left_pct": 28.402,
     "top_pct": 72.866,
     "width_pct": 5.39,
     "height_pct": 6.158,
@@ -682,7 +682,7 @@
   {
     "common_name": "Ring-billed Gull",
     "detections": 1,
-    "left_pct": 59.323,
+    "left_pct": 58.735,
     "top_pct": 64.266,
     "width_pct": 6.958,
     "height_pct": 5.827,
@@ -692,8 +692,8 @@
   {
     "common_name": "Eurasian Wigeon",
     "detections": 1,
-    "left_pct": 82.648,
-    "top_pct": 42.042,
+    "left_pct": 76.621,
+    "top_pct": 41.676,
     "width_pct": 6.566,
     "height_pct": 5.534,
     "site_name": "eBird",
@@ -702,7 +702,7 @@
   {
     "common_name": "Townsend's Solitaire",
     "detections": 1,
-    "left_pct": 35.017,
+    "left_pct": 34.429,
     "top_pct": 73.141,
     "width_pct": 8.526,
     "height_pct": 5.608,
@@ -712,7 +712,7 @@
   {
     "common_name": "Whimbrel",
     "detections": 1,
-    "left_pct": 56.505,
+    "left_pct": 55.917,
     "top_pct": 71.048,
     "width_pct": 3.822,
     "height_pct": 5.534,
@@ -722,7 +722,7 @@
   {
     "common_name": "Black-billed Magpie",
     "detections": 1,
-    "left_pct": 13.407,
+    "left_pct": 12.819,
     "top_pct": 80.203,
     "width_pct": 8.134,
     "height_pct": 5.534,
@@ -732,7 +732,7 @@
   {
     "common_name": "Snow Bunting",
     "detections": 1,
-    "left_pct": 22.179,
+    "left_pct": 21.591,
     "top_pct": 80.203,
     "width_pct": 5.39,
     "height_pct": 5.534,
@@ -742,8 +742,8 @@
   {
     "common_name": "Horned Grebe",
     "detections": 1,
-    "left_pct": 89.851,
-    "top_pct": 42.042,
+    "left_pct": 83.824,
+    "top_pct": 41.676,
     "width_pct": 5.39,
     "height_pct": 5.534,
     "site_name": "eBird",
@@ -753,7 +753,7 @@
     "common_name": "Mourning Dove",
     "detections": 1,
     "left_pct": 89.19,
-    "top_pct": 75.689,
+    "top_pct": 74.546,
     "width_pct": 5.782,
     "height_pct": 6.053,
     "site_name": "eBird",
@@ -762,7 +762,7 @@
   {
     "common_name": "White-throated Sparrow",
     "detections": 1,
-    "left_pct": 28.206,
+    "left_pct": 27.618,
     "top_pct": 80.267,
     "width_pct": 9.31,
     "height_pct": 5.406,

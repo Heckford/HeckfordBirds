@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32422,
+    "detections": 32423,
     "left_pct": 6.268,
     "top_pct": 26.554,
     "width_pct": 6.93,
@@ -51,7 +51,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 7570,
+    "detections": 7571,
     "left_pct": 33.841,
     "top_pct": 26.349,
     "width_pct": 4.012,
@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5543,
+    "detections": 5544,
     "left_pct": 80.029,
     "top_pct": 49.88,
     "width_pct": 5.763,
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Northern Pygmy-Owl",
-    "detections": 116,
+    "detections": 117,
     "left_pct": 56.311,
-    "top_pct": 15.328,
+    "top_pct": 15.327,
     "width_pct": 5.763,
-    "height_pct": 5.224,
+    "height_pct": 5.226,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nopowl"
   },
@@ -673,7 +673,7 @@
     "common_name": "Greater White-fronted Goose",
     "detections": 31,
     "left_pct": 71.841,
-    "top_pct": 28.54,
+    "top_pct": 28.539,
     "width_pct": 8.389,
     "height_pct": 4.682,
     "site_name": "eBird",
@@ -791,11 +791,11 @@
   },
   {
     "common_name": "Red-tailed Hawk",
-    "detections": 14,
+    "detections": 15,
     "left_pct": 63.916,
-    "top_pct": 28.856,
+    "top_pct": 28.852,
     "width_pct": 4.887,
-    "height_pct": 4.973,
+    "height_pct": 4.983,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rethaw"
   },
@@ -823,7 +823,7 @@
     "common_name": "Bohemian Waxwing",
     "detections": 12,
     "left_pct": 13.964,
-    "top_pct": 61.907,
+    "top_pct": 61.906,
     "width_pct": 5.179,
     "height_pct": 4.934,
     "site_name": "eBird",
@@ -1042,7 +1042,7 @@
   {
     "common_name": "Common Goldeneye",
     "detections": 3,
-    "left_pct": 84.168,
+    "left_pct": 84.169,
     "top_pct": 34.276,
     "width_pct": 5.179,
     "height_pct": 4.669,
