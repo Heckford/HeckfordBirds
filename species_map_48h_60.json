@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 56,
+    "detections": 57,
     "left_pct": 82.041,
-    "top_pct": 56.675,
+    "top_pct": 56.663,
     "width_pct": 11.02,
-    "height_pct": 11.446,
+    "height_pct": 11.47,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -272,7 +272,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 1,
-    "left_pct": 19.282,
+    "left_pct": 16.489,
     "top_pct": 75.128,
     "width_pct": 9.316,
     "height_pct": 9.85,
@@ -290,12 +290,22 @@
     "target_url": "https://ebird.org/species/glwgul"
   },
   {
+    "common_name": "Bushtit",
+    "detections": 1,
+    "left_pct": 26.544,
+    "top_pct": 75.775,
+    "width_pct": 4.847,
+    "height_pct": 8.557,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/bushti"
+  },
+  {
     "common_name": "Pine Siskin",
     "detections": 1,
-    "left_pct": 29.337,
-    "top_pct": 75.263,
+    "left_pct": 32.129,
+    "top_pct": 75.344,
     "width_pct": 7.044,
-    "height_pct": 9.58,
+    "height_pct": 9.419,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
   }
