@@ -2,7 +2,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 281,
-    "left_pct": 4.086,
+    "left_pct": 4.024,
     "top_pct": 21.299,
     "width_pct": 11.703,
     "height_pct": 20.439,
@@ -11,18 +11,18 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 140,
-    "left_pct": 16.652,
-    "top_pct": 23.409,
-    "width_pct": 11.091,
-    "height_pct": 16.218,
+    "detections": 148,
+    "left_pct": 16.59,
+    "top_pct": 23.34,
+    "width_pct": 11.214,
+    "height_pct": 16.356,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 134,
-    "left_pct": 28.605,
+    "left_pct": 28.667,
     "top_pct": 23.533,
     "width_pct": 15.525,
     "height_pct": 15.969,
@@ -42,7 +42,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 98,
-    "left_pct": 70.636,
+    "left_pct": 70.698,
     "top_pct": 59.073,
     "width_pct": 11.544,
     "height_pct": 20.578,
@@ -62,7 +62,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 64,
-    "left_pct": 47.448,
+    "left_pct": 47.509,
     "top_pct": 17.079,
     "width_pct": 7.564,
     "height_pct": 18.46,
@@ -70,24 +70,24 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 29,
+    "left_pct": 83.105,
+    "top_pct": 63.017,
+    "width_pct": 12.871,
+    "height_pct": 12.689,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 28,
     "left_pct": 33.622,
-    "top_pct": 43.995,
+    "top_pct": 44.612,
     "width_pct": 10.217,
-    "height_pct": 16.321,
+    "height_pct": 15.087,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
-  },
-  {
-    "common_name": "Anna's Hummingbird",
-    "detections": 23,
-    "left_pct": 83.043,
-    "top_pct": 61.909,
-    "width_pct": 12.871,
-    "height_pct": 14.906,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "California Scrub-Jay",
@@ -102,7 +102,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 3,
-    "left_pct": 55.874,
+    "left_pct": 55.935,
     "top_pct": 19.389,
     "width_pct": 11.544,
     "height_pct": 13.841,
@@ -112,7 +112,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 3,
-    "left_pct": 77.503,
+    "left_pct": 77.565,
     "top_pct": 80.944,
     "width_pct": 11.544,
     "height_pct": 12.827,
@@ -122,7 +122,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 2,
-    "left_pct": 74.285,
+    "left_pct": 74.347,
     "top_pct": 17.079,
     "width_pct": 6.9,
     "height_pct": 11.495,
@@ -132,7 +132,7 @@
   {
     "common_name": "Trumpeter Swan",
     "detections": 2,
-    "left_pct": 82.048,
+    "left_pct": 82.109,
     "top_pct": 17.109,
     "width_pct": 10.217,
     "height_pct": 11.435,
@@ -142,7 +142,7 @@
   {
     "common_name": "Barred Owl",
     "detections": 2,
-    "left_pct": 46.784,
+    "left_pct": 46.846,
     "top_pct": 36.833,
     "width_pct": 7.564,
     "height_pct": 13.554,
@@ -152,7 +152,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 1,
-    "left_pct": 72.626,
+    "left_pct": 72.688,
     "top_pct": 29.868,
     "width_pct": 12.208,
     "height_pct": 11.486,
@@ -162,7 +162,7 @@
   {
     "common_name": "Dunlin",
     "detections": 1,
-    "left_pct": 54.737,
+    "left_pct": 54.799,
     "top_pct": 58.474,
     "width_pct": 5.392,
     "height_pct": 10.594,
@@ -172,7 +172,7 @@
   {
     "common_name": "Tundra Swan",
     "detections": 1,
-    "left_pct": 85.697,
+    "left_pct": 85.759,
     "top_pct": 30.694,
     "width_pct": 8.227,
     "height_pct": 9.833,
@@ -182,7 +182,7 @@
   {
     "common_name": "Common Loon",
     "detections": 1,
-    "left_pct": 79.162,
+    "left_pct": 79.223,
     "top_pct": 42.647,
     "width_pct": 8.227,
     "height_pct": 8.339,
@@ -192,7 +192,7 @@
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 1,
-    "left_pct": 55.21,
+    "left_pct": 55.272,
     "top_pct": 38.039,
     "width_pct": 12.871,
     "height_pct": 11.143,

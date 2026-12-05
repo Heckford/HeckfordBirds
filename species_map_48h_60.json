@@ -2,7 +2,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 340,
-    "left_pct": 11.154,
+    "left_pct": 11.11,
     "top_pct": 26.357,
     "width_pct": 10.119,
     "height_pct": 17.672,
@@ -12,7 +12,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 216,
-    "left_pct": 22.019,
+    "left_pct": 21.976,
     "top_pct": 27.238,
     "width_pct": 13.424,
     "height_pct": 15.91,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 151,
-    "left_pct": 36.189,
-    "top_pct": 26.873,
-    "width_pct": 7.882,
-    "height_pct": 16.641,
+    "detections": 160,
+    "left_pct": 36.145,
+    "top_pct": 26.796,
+    "width_pct": 7.97,
+    "height_pct": 16.794,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 44,
+    "detections": 54,
     "left_pct": 81.193,
-    "top_pct": 68.32,
+    "top_pct": 68.183,
     "width_pct": 11.129,
-    "height_pct": 11.3,
+    "height_pct": 11.573,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
