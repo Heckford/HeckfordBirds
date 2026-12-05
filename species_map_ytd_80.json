@@ -1,8 +1,8 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 4562,
-    "left_pct": 6.003,
+    "detections": 4563,
+    "left_pct": 6.002,
     "top_pct": 25.581,
     "width_pct": 9.312,
     "height_pct": 9.33,
@@ -25,7 +25,7 @@
     "left_pct": 71.454,
     "top_pct": 54.327,
     "width_pct": 6.959,
-    "height_pct": 11.12,
+    "height_pct": 11.119,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
@@ -33,7 +33,7 @@
     "common_name": "Steller's Jay",
     "detections": 2675,
     "left_pct": 27.076,
-    "top_pct": 25.469,
+    "top_pct": 25.47,
     "width_pct": 5.783,
     "height_pct": 9.552,
     "site_name": "eBird",
@@ -82,7 +82,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 1052,
-    "left_pct": 87.43,
+    "left_pct": 87.431,
     "top_pct": 54.585,
     "width_pct": 6.959,
     "height_pct": 10.603,
@@ -112,7 +112,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 615,
-    "left_pct": 71.061,
+    "left_pct": 71.062,
     "top_pct": 66.545,
     "width_pct": 7.351,
     "height_pct": 6.754,
@@ -164,7 +164,7 @@
     "detections": 104,
     "left_pct": 48.91,
     "top_pct": 47.574,
-    "width_pct": 8.527,
+    "width_pct": 8.528,
     "height_pct": 7.774,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/glwgul"
@@ -182,7 +182,7 @@
   {
     "common_name": "Common Raven",
     "detections": 89,
-    "left_pct": 6.199,
+    "left_pct": 6.198,
     "top_pct": 47.266,
     "width_pct": 5.391,
     "height_pct": 7.95,
@@ -192,9 +192,9 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 66,
-    "left_pct": 12.227,
-    "top_pct": 48.084,
-    "width_pct": 8.527,
+    "left_pct": 12.226,
+    "top_pct": 48.083,
+    "width_pct": 8.528,
     "height_pct": 6.314,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
@@ -252,7 +252,7 @@
   {
     "common_name": "Golden-crowned Sparrow",
     "detections": 31,
-    "left_pct": 28.988,
+    "left_pct": 28.987,
     "top_pct": 47.796,
     "width_pct": 9.312,
     "height_pct": 6.889,
@@ -304,7 +304,7 @@
     "detections": 20,
     "left_pct": 11.565,
     "top_pct": 56.171,
-    "width_pct": 8.527,
+    "width_pct": 8.528,
     "height_pct": 7.32,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cowscj1"
@@ -342,7 +342,7 @@
   {
     "common_name": "Cedar Waxwing",
     "detections": 11,
-    "left_pct": 20.73,
+    "left_pct": 20.729,
     "top_pct": 56.415,
     "width_pct": 5.783,
     "height_pct": 6.833,
@@ -502,7 +502,7 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 4,
-    "left_pct": 70.865,
+    "left_pct": 70.866,
     "top_pct": 74.542,
     "width_pct": 9.312,
     "height_pct": 5.926,
@@ -512,7 +512,7 @@
   {
     "common_name": "American Robin",
     "detections": 4,
-    "left_pct": 18.108,
+    "left_pct": 18.107,
     "top_pct": 64.904,
     "width_pct": 6.175,
     "height_pct": 6.273,
@@ -533,7 +533,7 @@
     "common_name": "Merlin",
     "detections": 3,
     "left_pct": 60.892,
-    "top_pct": 26.699,
+    "top_pct": 26.698,
     "width_pct": 3.039,
     "height_pct": 6.841,
     "site_name": "eBird",
@@ -592,10 +592,10 @@
   {
     "common_name": "Big Brown Bat",
     "detections": 2,
-    "left_pct": 57.397,
+    "left_pct": 57.398,
     "top_pct": 89.62,
     "width_pct": 5.783,
-    "height_pct": 5.132,
+    "height_pct": 5.133,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Eptesicus%20fuscus"
   },
@@ -623,17 +623,17 @@
     "common_name": "Red Crossbill",
     "detections": 2,
     "left_pct": 36.976,
-    "top_pct": 65.139,
+    "top_pct": 65.138,
     "width_pct": 5.783,
-    "height_pct": 5.803,
+    "height_pct": 5.804,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/redcro"
   },
   {
     "common_name": "White-winged Crossbill",
     "detections": 2,
-    "left_pct": 6.199,
-    "top_pct": 73.078,
+    "left_pct": 6.198,
+    "top_pct": 73.077,
     "width_pct": 9.312,
     "height_pct": 5.628,
     "site_name": "eBird",
@@ -704,7 +704,7 @@
     "detections": 1,
     "left_pct": 27.419,
     "top_pct": 73.087,
-    "width_pct": 8.527,
+    "width_pct": 8.528,
     "height_pct": 5.609,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/towsol"
@@ -713,7 +713,7 @@
     "common_name": "Whimbrel",
     "detections": 1,
     "left_pct": 56.506,
-    "top_pct": 71.047,
+    "top_pct": 71.046,
     "width_pct": 3.823,
     "height_pct": 5.535,
     "site_name": "eBird",
