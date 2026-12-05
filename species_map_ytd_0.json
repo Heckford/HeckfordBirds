@@ -51,7 +51,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 7641,
+    "detections": 7643,
     "left_pct": 33.841,
     "top_pct": 26.346,
     "width_pct": 4.012,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5549,
+    "detections": 5560,
     "left_pct": 80.03,
-    "top_pct": 49.88,
+    "top_pct": 49.879,
     "width_pct": 5.763,
-    "height_pct": 6.883,
+    "height_pct": 6.884,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
