@@ -12,7 +12,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 87,
-    "left_pct": 8.793,
+    "left_pct": 8.809,
     "top_pct": 24.438,
     "width_pct": 13.581,
     "height_pct": 22.37,
@@ -22,7 +22,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 86,
-    "left_pct": 23.412,
+    "left_pct": 23.428,
     "top_pct": 23.131,
     "width_pct": 12.007,
     "height_pct": 24.984,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 76,
-    "left_pct": 36.458,
-    "top_pct": 23.155,
-    "width_pct": 11.337,
-    "height_pct": 24.936,
+    "detections": 75,
+    "left_pct": 36.474,
+    "top_pct": 23.185,
+    "width_pct": 11.305,
+    "height_pct": 24.876,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
