@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32437,
+    "detections": 32439,
     "left_pct": 6.268,
     "top_pct": 26.554,
     "width_pct": 6.93,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5544,
+    "detections": 5548,
     "left_pct": 80.03,
     "top_pct": 49.88,
     "width_pct": 5.763,
-    "height_pct": 6.882,
+    "height_pct": 6.883,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -272,7 +272,7 @@
   {
     "common_name": "Golden-crowned Sparrow",
     "detections": 217,
-    "left_pct": 5.831,
+    "left_pct": 5.83,
     "top_pct": 43.189,
     "width_pct": 6.93,
     "height_pct": 5.256,
@@ -783,7 +783,7 @@
     "common_name": "Brewer's Blackbird",
     "detections": 17,
     "left_pct": 7.727,
-    "top_pct": 62.126,
+    "top_pct": 62.125,
     "width_pct": 5.763,
     "height_pct": 4.495,
     "site_name": "eBird",
@@ -912,7 +912,7 @@
   {
     "common_name": "Horned Grebe",
     "detections": 7,
-    "left_pct": 90.26,
+    "left_pct": 90.261,
     "top_pct": 28.754,
     "width_pct": 4.012,
     "height_pct": 4.253,
@@ -943,7 +943,7 @@
     "common_name": "MacGillivray's Warbler",
     "detections": 6,
     "left_pct": 7.782,
-    "top_pct": 68.023,
+    "top_pct": 68.022,
     "width_pct": 6.93,
     "height_pct": 4.431,
     "site_name": "eBird",
