@@ -51,18 +51,18 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1439,
-    "left_pct": 32.909,
+    "detections": 1440,
+    "left_pct": 32.908,
     "top_pct": 26.063,
     "width_pct": 5.435,
-    "height_pct": 8.334,
+    "height_pct": 8.335,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Song Sparrow",
     "detections": 1244,
-    "left_pct": 38.979,
+    "left_pct": 38.98,
     "top_pct": 25.671,
     "width_pct": 5.383,
     "height_pct": 9.118,
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 345,
+    "detections": 347,
     "left_pct": 20.971,
-    "top_pct": 37.515,
+    "top_pct": 37.513,
     "width_pct": 5.774,
-    "height_pct": 7.963,
+    "height_pct": 7.967,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },

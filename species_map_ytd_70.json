@@ -71,9 +71,9 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1722,
+    "detections": 1724,
     "left_pct": 5.085,
-    "top_pct": 34.764,
+    "top_pct": 34.763,
     "width_pct": 5.077,
     "height_pct": 7.608,
     "site_name": "eBird",
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 1149,
+    "detections": 1151,
     "left_pct": 87.722,
-    "top_pct": 60.237,
+    "top_pct": 60.236,
     "width_pct": 6.554,
-    "height_pct": 8.376,
+    "height_pct": 8.378,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 465,
+    "detections": 467,
     "left_pct": 19.763,
-    "top_pct": 34.868,
+    "top_pct": 34.867,
     "width_pct": 5.447,
-    "height_pct": 7.399,
+    "height_pct": 7.401,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -221,11 +221,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 66,
+    "detections": 67,
     "left_pct": 17.178,
-    "top_pct": 44.109,
+    "top_pct": 44.107,
     "width_pct": 5.447,
-    "height_pct": 6.971,
+    "height_pct": 6.977,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
