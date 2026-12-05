@@ -51,17 +51,17 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 7659,
+    "detections": 7680,
     "left_pct": 33.841,
-    "top_pct": 26.345,
+    "top_pct": 26.344,
     "width_pct": 4.012,
-    "height_pct": 7.362,
+    "height_pct": 7.364,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5577,
+    "detections": 5581,
     "left_pct": 80.031,
     "top_pct": 49.878,
     "width_pct": 5.763,
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3256,
+    "detections": 3257,
     "left_pct": 8.402,
     "top_pct": 35.799,
     "width_pct": 4.012,
-    "height_pct": 5.687,
+    "height_pct": 5.688,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
