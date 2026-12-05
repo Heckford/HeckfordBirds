@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32499,
+    "detections": 32500,
     "left_pct": 6.267,
     "top_pct": 26.551,
     "width_pct": 6.93,
@@ -42,7 +42,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 8831,
-    "left_pct": 74.274,
+    "left_pct": 74.275,
     "top_pct": 49.558,
     "width_pct": 5.179,
     "height_pct": 7.525,
@@ -342,7 +342,7 @@
   {
     "common_name": "Mallard",
     "detections": 146,
-    "left_pct": 91.526,
+    "left_pct": 91.527,
     "top_pct": 15.161,
     "width_pct": 2.553,
     "height_pct": 5.409,
@@ -503,7 +503,7 @@
     "common_name": "Swainson's Thrush",
     "detections": 67,
     "left_pct": 38.131,
-    "top_pct": 49.456,
+    "top_pct": 49.455,
     "width_pct": 5.471,
     "height_pct": 5.249,
     "site_name": "eBird",
@@ -783,7 +783,7 @@
     "common_name": "Brewer's Blackbird",
     "detections": 17,
     "left_pct": 7.726,
-    "top_pct": 62.128,
+    "top_pct": 62.127,
     "width_pct": 5.763,
     "height_pct": 4.495,
     "site_name": "eBird",
@@ -942,7 +942,7 @@
   {
     "common_name": "MacGillivray's Warbler",
     "detections": 6,
-    "left_pct": 7.781,
+    "left_pct": 7.78,
     "top_pct": 68.025,
     "width_pct": 6.93,
     "height_pct": 4.431,
@@ -1333,7 +1333,7 @@
     "common_name": "American Redstart",
     "detections": 1,
     "left_pct": 29.61,
-    "top_pct": 79.413,
+    "top_pct": 79.412,
     "width_pct": 5.471,
     "height_pct": 4.635,
     "site_name": "eBird",
