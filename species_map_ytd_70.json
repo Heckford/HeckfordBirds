@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 8179,
+    "detections": 8180,
     "left_pct": 5.154,
     "top_pct": 23.59,
     "width_pct": 8.77,
@@ -25,7 +25,7 @@
     "left_pct": 72.675,
     "top_pct": 58.287,
     "width_pct": 6.554,
-    "height_pct": 10.031,
+    "height_pct": 10.03,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 2113,
+    "detections": 2111,
     "left_pct": 31.049,
     "top_pct": 23.31,
     "width_pct": 5.077,
-    "height_pct": 9.347,
+    "height_pct": 9.346,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -105,7 +105,7 @@
     "left_pct": 47.851,
     "top_pct": 17.206,
     "width_pct": 4.339,
-    "height_pct": 9.127,
+    "height_pct": 9.126,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -185,7 +185,7 @@
     "left_pct": 2.869,
     "top_pct": 43.814,
     "width_pct": 5.077,
-    "height_pct": 7.404,
+    "height_pct": 7.403,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
@@ -211,11 +211,11 @@
   },
   {
     "common_name": "Trumpeter Swan",
-    "detections": 74,
+    "detections": 75,
     "left_pct": 71.314,
-    "top_pct": 17.252,
+    "top_pct": 17.25,
     "width_pct": 5.816,
-    "height_pct": 6.69,
+    "height_pct": 6.695,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/truswa"
   },
@@ -233,7 +233,7 @@
     "common_name": "Hermit Thrush",
     "detections": 67,
     "left_pct": 23.225,
-    "top_pct": 44.129,
+    "top_pct": 44.128,
     "width_pct": 5.447,
     "height_pct": 6.775,
     "site_name": "eBird",
@@ -255,7 +255,7 @@
     "left_pct": 29.272,
     "top_pct": 44.243,
     "width_pct": 8.77,
-    "height_pct": 6.546,
+    "height_pct": 6.545,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
@@ -530,24 +530,24 @@
     "target_url": "https://ebird.org/species/perfal"
   },
   {
+    "common_name": "Tundra Swan",
+    "detections": 7,
+    "left_pct": 78.284,
+    "top_pct": 33.879,
+    "width_pct": 4.708,
+    "height_pct": 5.459,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/tunswa"
+  },
+  {
     "common_name": "Snow Goose",
     "detections": 6,
-    "left_pct": 78.284,
+    "left_pct": 83.592,
     "top_pct": 33.891,
     "width_pct": 4.339,
     "height_pct": 5.435,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/snogoo"
-  },
-  {
-    "common_name": "Tundra Swan",
-    "detections": 6,
-    "left_pct": 83.222,
-    "top_pct": 33.891,
-    "width_pct": 4.708,
-    "height_pct": 5.435,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/tunswa"
   },
   {
     "common_name": "Red Crossbill",
