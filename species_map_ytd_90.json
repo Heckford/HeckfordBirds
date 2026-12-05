@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1046,
+    "detections": 1055,
     "left_pct": 38.216,
-    "top_pct": 27.764,
+    "top_pct": 27.758,
     "width_pct": 5.806,
-    "height_pct": 10.936,
+    "height_pct": 10.947,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -261,11 +261,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 8,
+    "detections": 9,
     "left_pct": 10.715,
-    "top_pct": 61.482,
+    "top_pct": 61.461,
     "width_pct": 6.229,
-    "height_pct": 7.423,
+    "height_pct": 7.465,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
