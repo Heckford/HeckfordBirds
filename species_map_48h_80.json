@@ -12,7 +12,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 170,
-    "left_pct": 14.016,
+    "left_pct": 14.023,
     "top_pct": 23.295,
     "width_pct": 9.29,
     "height_pct": 20.325,
@@ -22,7 +22,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 164,
-    "left_pct": 24.127,
+    "left_pct": 24.134,
     "top_pct": 25.369,
     "width_pct": 14.774,
     "height_pct": 16.176,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 161,
-    "left_pct": 39.721,
-    "top_pct": 24.649,
-    "width_pct": 10.686,
-    "height_pct": 17.617,
+    "detections": 160,
+    "left_pct": 39.728,
+    "top_pct": 24.658,
+    "width_pct": 10.672,
+    "height_pct": 17.599,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 24,
+    "detections": 22,
     "left_pct": 41.887,
-    "top_pct": 45.501,
+    "top_pct": 45.578,
     "width_pct": 9.723,
-    "height_pct": 14.366,
+    "height_pct": 14.213,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
