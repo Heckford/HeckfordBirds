@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 11891,
+    "detections": 11892,
     "left_pct": 3.21,
     "top_pct": 23.893,
     "width_pct": 8.608,
@@ -65,7 +65,7 @@
     "left_pct": 35.287,
     "top_pct": 24.042,
     "width_pct": 4.984,
-    "height_pct": 8.328,
+    "height_pct": 8.327,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -623,7 +623,7 @@
     "common_name": "Pine Grosbeak",
     "detections": 7,
     "left_pct": 39.047,
-    "top_pct": 59.189,
+    "top_pct": 59.188,
     "width_pct": 5.346,
     "height_pct": 6.759,
     "site_name": "eBird",
@@ -813,7 +813,7 @@
     "common_name": "Short-eared Owl",
     "detections": 2,
     "left_pct": 51.959,
-    "top_pct": 41.654,
+    "top_pct": 41.655,
     "width_pct": 6.071,
     "height_pct": 5.693,
     "site_name": "eBird",

@@ -130,24 +130,24 @@
     "target_url": "https://ebird.org/species/comrav"
   },
   {
-    "common_name": "Ruby-crowned Kinglet",
-    "detections": 6,
-    "left_pct": 5.744,
-    "top_pct": 56.38,
-    "width_pct": 11.958,
-    "height_pct": 8.771,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/ruckin"
-  },
-  {
     "common_name": "Savannah Sparrow",
-    "detections": 6,
-    "left_pct": 18.428,
-    "top_pct": 55.675,
+    "detections": 7,
+    "left_pct": 5.744,
+    "top_pct": 55.348,
     "width_pct": 9.723,
-    "height_pct": 10.181,
+    "height_pct": 10.834,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
+  },
+  {
+    "common_name": "Ruby-crowned Kinglet",
+    "detections": 6,
+    "left_pct": 16.193,
+    "top_pct": 56.135,
+    "width_pct": 11.958,
+    "height_pct": 9.26,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/ruckin"
   },
   {
     "common_name": "Western Grebe",
