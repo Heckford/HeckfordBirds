@@ -42,7 +42,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 187,
-    "left_pct": 8.625,
+    "left_pct": 8.635,
     "top_pct": 38.656,
     "width_pct": 8.049,
     "height_pct": 17.736,
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 162,
-    "left_pct": 17.401,
-    "top_pct": 41.118,
-    "width_pct": 8.581,
-    "height_pct": 12.811,
+    "detections": 160,
+    "left_pct": 17.411,
+    "top_pct": 41.129,
+    "width_pct": 8.562,
+    "height_pct": 12.789,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -82,7 +82,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 67,
-    "left_pct": 26.71,
+    "left_pct": 26.7,
     "top_pct": 40.894,
     "width_pct": 8.608,
     "height_pct": 13.259,
@@ -92,7 +92,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 24,
-    "left_pct": 36.045,
+    "left_pct": 36.035,
     "top_pct": 41.203,
     "width_pct": 11.962,
     "height_pct": 12.64,
