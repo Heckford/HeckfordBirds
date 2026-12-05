@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32498,
+    "detections": 32499,
     "left_pct": 6.267,
     "top_pct": 26.551,
     "width_pct": 6.93,
@@ -22,7 +22,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 12033,
-    "left_pct": 21.951,
+    "left_pct": 21.95,
     "top_pct": 25.788,
     "width_pct": 4.304,
     "height_pct": 8.471,
@@ -173,7 +173,7 @@
     "common_name": "Varied Thrush",
     "detections": 863,
     "left_pct": 27.513,
-    "top_pct": 35.793,
+    "top_pct": 35.792,
     "width_pct": 4.304,
     "height_pct": 5.694,
     "site_name": "eBird",
@@ -232,7 +232,7 @@
   {
     "common_name": "Herring Gull",
     "detections": 307,
-    "left_pct": 59.794,
+    "left_pct": 59.795,
     "top_pct": 44.782,
     "width_pct": 4.012,
     "height_pct": 5.112,
@@ -275,7 +275,7 @@
     "left_pct": 5.829,
     "top_pct": 43.188,
     "width_pct": 6.93,
-    "height_pct": 5.257,
+    "height_pct": 5.256,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
@@ -1125,7 +1125,7 @@
     "left_pct": 60.933,
     "top_pct": 63.467,
     "width_pct": 4.887,
-    "height_pct": 4.159,
+    "height_pct": 4.16,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rudtur"
   },
@@ -1165,7 +1165,7 @@
     "left_pct": 42.23,
     "top_pct": 73.856,
     "width_pct": 4.887,
-    "height_pct": 4.159,
+    "height_pct": 4.16,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norshr4"
   },
@@ -1175,7 +1175,7 @@
     "left_pct": 66.295,
     "top_pct": 63.467,
     "width_pct": 4.012,
-    "height_pct": 4.159,
+    "height_pct": 4.16,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/y00478"
   },
@@ -1215,7 +1215,7 @@
     "left_pct": 52.015,
     "top_pct": 68.717,
     "width_pct": 2.845,
-    "height_pct": 4.159,
+    "height_pct": 4.16,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whimbr5"
   },
