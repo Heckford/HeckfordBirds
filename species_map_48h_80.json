@@ -162,7 +162,7 @@
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 1,
-    "left_pct": 55.562,
+    "left_pct": 59.194,
     "top_pct": 33.85,
     "width_pct": 11.095,
     "height_pct": 11.044,
@@ -188,15 +188,5 @@
     "height_pct": 9.483,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
-  },
-  {
-    "common_name": "Barred Owl",
-    "detections": 1,
-    "left_pct": 67.401,
-    "top_pct": 34.762,
-    "width_pct": 6.52,
-    "height_pct": 9.22,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
   }
 ]
