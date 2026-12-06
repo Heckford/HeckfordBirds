@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32512,
+    "detections": 32513,
     "left_pct": 6.268,
     "top_pct": 26.55,
     "width_pct": 6.93,
@@ -583,7 +583,7 @@
     "common_name": "Fox Sparrow",
     "detections": 53,
     "left_pct": 26,
-    "top_pct": 55.789,
+    "top_pct": 55.788,
     "width_pct": 3.72,
     "height_pct": 4.946,
     "site_name": "eBird",
@@ -972,7 +972,7 @@
   {
     "common_name": "Barn Swallow",
     "detections": 4,
-    "left_pct": 20.256,
+    "left_pct": 20.255,
     "top_pct": 67.787,
     "width_pct": 4.012,
     "height_pct": 4.913,
