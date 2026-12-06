@@ -2,7 +2,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 167,
-    "left_pct": 18.196,
+    "left_pct": 18.256,
     "top_pct": 26.058,
     "width_pct": 10.03,
     "height_pct": 17.517,
@@ -12,7 +12,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 152,
-    "left_pct": 28.966,
+    "left_pct": 29.025,
     "top_pct": 27.169,
     "width_pct": 10.753,
     "height_pct": 15.295,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 101,
-    "left_pct": 40.458,
-    "top_pct": 27.095,
-    "width_pct": 9.304,
-    "height_pct": 15.442,
+    "detections": 95,
+    "left_pct": 40.517,
+    "top_pct": 27.174,
+    "width_pct": 9.185,
+    "height_pct": 15.285,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -110,24 +110,24 @@
     "target_url": "https://ebird.org/species/belkin1"
   },
   {
-    "common_name": "Northern Flicker",
-    "detections": 3,
-    "left_pct": 65.31,
-    "top_pct": 72.157,
-    "width_pct": 9.894,
-    "height_pct": 11.166,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/norfli"
-  },
-  {
     "common_name": "Wood Duck",
     "detections": 2,
     "left_pct": 77.678,
     "top_pct": 16.282,
     "width_pct": 5.914,
-    "height_pct": 9.941,
+    "height_pct": 9.539,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wooduc"
+  },
+  {
+    "common_name": "Northern Flicker",
+    "detections": 2,
+    "left_pct": 65.31,
+    "top_pct": 72.355,
+    "width_pct": 9.894,
+    "height_pct": 10.769,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/norfli"
   },
   {
     "common_name": "Downy Woodpecker",
