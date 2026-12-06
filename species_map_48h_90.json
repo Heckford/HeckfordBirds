@@ -2,7 +2,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 67,
-    "left_pct": 13.856,
+    "left_pct": 13.978,
     "top_pct": 23.365,
     "width_pct": 12.908,
     "height_pct": 26.569,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 53,
-    "left_pct": 27.803,
-    "top_pct": 24.9,
-    "width_pct": 13.324,
-    "height_pct": 23.5,
+    "detections": 49,
+    "left_pct": 27.925,
+    "top_pct": 25.076,
+    "width_pct": 13.08,
+    "height_pct": 23.146,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 29,
+    "detections": 28,
     "left_pct": 7.08,
-    "top_pct": 51.731,
+    "top_pct": 51.783,
     "width_pct": 21.09,
-    "height_pct": 17.8,
+    "height_pct": 17.696,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
