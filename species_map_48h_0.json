@@ -2,7 +2,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 466,
-    "left_pct": 12.894,
+    "left_pct": 12.891,
     "top_pct": 25.002,
     "width_pct": 8.655,
     "height_pct": 15.115,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 220,
-    "left_pct": 34.307,
-    "top_pct": 25.356,
-    "width_pct": 6.84,
-    "height_pct": 14.405,
+    "detections": 221,
+    "left_pct": 34.304,
+    "top_pct": 25.351,
+    "width_pct": 6.846,
+    "height_pct": 14.416,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
