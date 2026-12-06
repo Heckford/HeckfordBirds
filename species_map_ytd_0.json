@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3295,
+    "detections": 3306,
     "left_pct": 8.402,
     "top_pct": 35.793,
     "width_pct": 4.012,
-    "height_pct": 5.692,
+    "height_pct": 5.693,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -231,11 +231,11 @@
   },
   {
     "common_name": "Herring Gull",
-    "detections": 307,
+    "detections": 310,
     "left_pct": 59.794,
-    "top_pct": 44.784,
+    "top_pct": 44.782,
     "width_pct": 4.012,
-    "height_pct": 5.112,
+    "height_pct": 5.114,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },
