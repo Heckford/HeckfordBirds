@@ -2,7 +2,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 124,
-    "left_pct": 54.573,
+    "left_pct": 54.562,
     "top_pct": 48.193,
     "width_pct": 9.911,
     "height_pct": 21.198,
@@ -11,18 +11,18 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 111,
-    "left_pct": 15.608,
-    "top_pct": 30.86,
-    "width_pct": 10.725,
-    "height_pct": 15.27,
+    "detections": 110,
+    "left_pct": 15.619,
+    "top_pct": 30.872,
+    "width_pct": 10.703,
+    "height_pct": 15.245,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Song Sparrow",
     "detections": 94,
-    "left_pct": 27.074,
+    "left_pct": 27.063,
     "top_pct": 30.158,
     "width_pct": 9.443,
     "height_pct": 16.673,
@@ -32,7 +32,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 88,
-    "left_pct": 37.258,
+    "left_pct": 37.247,
     "top_pct": 29.737,
     "width_pct": 15.037,
     "height_pct": 17.515,
@@ -52,7 +52,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 56,
-    "left_pct": 60.959,
+    "left_pct": 60.948,
     "top_pct": 16.29,
     "width_pct": 8.93,
     "height_pct": 14.284,
@@ -72,7 +72,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 16,
-    "left_pct": 65.225,
+    "left_pct": 65.214,
     "top_pct": 53.323,
     "width_pct": 11.05,
     "height_pct": 10.938,
@@ -102,7 +102,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 6,
-    "left_pct": 54.858,
+    "left_pct": 54.847,
     "top_pct": 70.501,
     "width_pct": 10.481,
     "height_pct": 12.474,
@@ -112,7 +112,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 2,
-    "left_pct": 78.468,
+    "left_pct": 78.457,
     "top_pct": 16.29,
     "width_pct": 5.924,
     "height_pct": 9.613,
@@ -122,7 +122,7 @@
   {
     "common_name": "Downy Woodpecker",
     "detections": 2,
-    "left_pct": 66.079,
+    "left_pct": 66.068,
     "top_pct": 70.625,
     "width_pct": 9.911,
     "height_pct": 12.226,
@@ -142,7 +142,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 1,
-    "left_pct": 60.469,
+    "left_pct": 60.458,
     "top_pct": 84.086,
     "width_pct": 9.911,
     "height_pct": 10.23,
@@ -152,7 +152,7 @@
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 1,
-    "left_pct": 59.899,
+    "left_pct": 59.888,
     "top_pct": 31.685,
     "width_pct": 11.05,
     "height_pct": 9.566,
