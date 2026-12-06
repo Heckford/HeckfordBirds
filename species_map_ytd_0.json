@@ -131,7 +131,7 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 1660,
+    "detections": 1661,
     "left_pct": 73.836,
     "top_pct": 57.792,
     "width_pct": 5.179,
@@ -703,7 +703,7 @@
     "common_name": "Sandhill Crane",
     "detections": 26,
     "left_pct": 73.198,
-    "top_pct": 70.944,
+    "top_pct": 70.945,
     "width_pct": 4.596,
     "height_pct": 5.595,
     "site_name": "eBird",
