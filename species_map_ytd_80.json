@@ -151,11 +151,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 102,
+    "detections": 103,
     "left_pct": 34.436,
-    "top_pct": 38.178,
+    "top_pct": 38.176,
     "width_pct": 5.826,
-    "height_pct": 7.338,
+    "height_pct": 7.343,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },

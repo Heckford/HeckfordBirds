@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32506,
+    "detections": 32510,
     "left_pct": 6.268,
     "top_pct": 26.55,
     "width_pct": 6.93,
@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 26173,
+    "detections": 26187,
     "left_pct": 13.672,
     "top_pct": 25.976,
     "width_pct": 7.805,
@@ -22,7 +22,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 12055,
-    "left_pct": 21.952,
+    "left_pct": 21.951,
     "top_pct": 25.786,
     "width_pct": 4.304,
     "height_pct": 8.472,
@@ -33,7 +33,7 @@
     "common_name": "Red-breasted Nuthatch",
     "detections": 9008,
     "left_pct": 26.729,
-    "top_pct": 26.535,
+    "top_pct": 26.536,
     "width_pct": 6.638,
     "height_pct": 6.973,
     "site_name": "eBird",
@@ -51,7 +51,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 7689,
+    "detections": 7693,
     "left_pct": 33.841,
     "top_pct": 26.34,
     "width_pct": 4.012,
@@ -104,7 +104,7 @@
     "detections": 2883,
     "left_pct": 12.888,
     "top_pct": 35.418,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 6.443,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
@@ -354,7 +354,7 @@
     "detections": 143,
     "left_pct": 37.89,
     "top_pct": 43.26,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 5.113,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amerob"
@@ -364,7 +364,7 @@
     "detections": 122,
     "left_pct": 74.073,
     "top_pct": 21.874,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 5.953,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/truswa"
@@ -382,7 +382,7 @@
   {
     "common_name": "Vesper Bats",
     "detections": 116,
-    "left_pct": 58.729,
+    "left_pct": 58.73,
     "top_pct": 77.525,
     "width_pct": 3.72,
     "height_pct": 4.157,
@@ -463,7 +463,7 @@
     "common_name": "White-throated Sparrow",
     "detections": 91,
     "left_pct": 25.658,
-    "top_pct": 49.859,
+    "top_pct": 49.858,
     "width_pct": 6.93,
     "height_pct": 4.446,
     "site_name": "eBird",
@@ -482,7 +482,7 @@
   {
     "common_name": "Pileated Woodpecker",
     "detections": 76,
-    "left_pct": 74.419,
+    "left_pct": 74.42,
     "top_pct": 64.652,
     "width_pct": 6.054,
     "height_pct": 5.581,
@@ -494,7 +494,7 @@
     "detections": 73,
     "left_pct": 33.062,
     "top_pct": 49.644,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 4.875,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/reevir1"
@@ -522,9 +522,9 @@
   {
     "common_name": "Cackling Goose",
     "detections": 64,
-    "left_pct": 87.239,
+    "left_pct": 87.24,
     "top_pct": 22.596,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 4.508,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cacgoo1"
@@ -555,7 +555,7 @@
     "left_pct": 14.402,
     "top_pct": 55.818,
     "width_pct": 4.887,
-    "height_pct": 4.884,
+    "height_pct": 4.883,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/westan"
   },
@@ -563,7 +563,7 @@
     "common_name": "Dunlin",
     "detections": 60,
     "left_pct": 49.933,
-    "top_pct": 51.512,
+    "top_pct": 51.511,
     "width_pct": 2.523,
     "height_pct": 4.842,
     "site_name": "eBird",
@@ -704,7 +704,7 @@
     "detections": 26,
     "left_pct": 73.198,
     "top_pct": 70.944,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 5.595,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sancra"
@@ -753,7 +753,7 @@
     "common_name": "House Sparrow",
     "detections": 24,
     "left_pct": 42.376,
-    "top_pct": 55.715,
+    "top_pct": 55.714,
     "width_pct": 4.304,
     "height_pct": 5.09,
     "site_name": "eBird",
@@ -964,7 +964,7 @@
     "detections": 4,
     "left_pct": 15.186,
     "top_pct": 67.914,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 4.655,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amepip"
@@ -1052,7 +1052,7 @@
   {
     "common_name": "Sooty Grouse",
     "detections": 3,
-    "left_pct": 83.92,
+    "left_pct": 83.921,
     "top_pct": 71.649,
     "width_pct": 4.012,
     "height_pct": 4.186,
@@ -1114,7 +1114,7 @@
     "detections": 2,
     "left_pct": 31.507,
     "top_pct": 73.785,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 4.305,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/redpol1"
@@ -1203,7 +1203,7 @@
     "common_name": "Clark's Nutcracker",
     "detections": 2,
     "left_pct": 12.651,
-    "top_pct": 79.342,
+    "top_pct": 79.341,
     "width_pct": 5.763,
     "height_pct": 4.78,
     "site_name": "eBird",
@@ -1233,7 +1233,7 @@
     "common_name": "Lesser Yellowlegs",
     "detections": 2,
     "left_pct": 55.334,
-    "top_pct": 68.691,
+    "top_pct": 68.69,
     "width_pct": 5.471,
     "height_pct": 4.215,
     "site_name": "eBird",
@@ -1244,7 +1244,7 @@
     "detections": 2,
     "left_pct": 56.355,
     "top_pct": 87.203,
-    "width_pct": 7.221,
+    "width_pct": 7.222,
     "height_pct": 3.796,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Corynorhinus%20townsendii"
@@ -1344,7 +1344,7 @@
     "detections": 1,
     "left_pct": 35.556,
     "top_pct": 79.498,
-    "width_pct": 4.595,
+    "width_pct": 4.596,
     "height_pct": 4.468,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pygnut"
