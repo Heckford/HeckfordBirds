@@ -1,9 +1,9 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 11673,
+    "detections": 11674,
     "left_pct": 3.111,
-    "top_pct": 24.198,
+    "top_pct": 24.199,
     "width_pct": 8.694,
     "height_pct": 8.711,
     "site_name": "eBird",
@@ -35,7 +35,7 @@
     "left_pct": 22.786,
     "top_pct": 24.407,
     "width_pct": 5.399,
-    "height_pct": 8.294,
+    "height_pct": 8.293,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -55,17 +55,17 @@
     "left_pct": 28.78,
     "top_pct": 24.069,
     "width_pct": 6.131,
-    "height_pct": 8.971,
+    "height_pct": 8.97,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 2483,
+    "detections": 2484,
     "left_pct": 35.507,
     "top_pct": 24.374,
     "width_pct": 5.033,
-    "height_pct": 8.36,
+    "height_pct": 8.361,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -85,7 +85,7 @@
     "left_pct": 2.859,
     "top_pct": 35.369,
     "width_pct": 8.328,
-    "height_pct": 6.862,
+    "height_pct": 6.861,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
   },
@@ -175,7 +175,7 @@
     "left_pct": 35.392,
     "top_pct": 34.863,
     "width_pct": 5.033,
-    "height_pct": 7.873,
+    "height_pct": 7.872,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
@@ -265,7 +265,7 @@
     "left_pct": 29.581,
     "top_pct": 44.244,
     "width_pct": 5.399,
-    "height_pct": 6.746,
+    "height_pct": 6.745,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cedwax"
   },
@@ -273,7 +273,7 @@
     "common_name": "Green-winged Teal",
     "detections": 63,
     "left_pct": 84.649,
-    "top_pct": 17.804,
+    "top_pct": 17.805,
     "width_pct": 6.864,
     "height_pct": 6.8,
     "site_name": "eBird",
@@ -345,7 +345,7 @@
     "left_pct": 18.21,
     "top_pct": 52.249,
     "width_pct": 3.203,
-    "height_pct": 6.469,
+    "height_pct": 6.468,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -385,7 +385,7 @@
     "left_pct": 49.629,
     "top_pct": 63.07,
     "width_pct": 3.144,
-    "height_pct": 6.047,
+    "height_pct": 6.046,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dunlin"
   },
