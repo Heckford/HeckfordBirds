@@ -161,11 +161,11 @@
   },
   {
     "common_name": "Great Horned Owl",
-    "detections": 5,
+    "detections": 6,
     "left_pct": 55.281,
-    "top_pct": 17.201,
+    "top_pct": 17.127,
     "width_pct": 8.538,
-    "height_pct": 10.477,
+    "height_pct": 10.625,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
   },
