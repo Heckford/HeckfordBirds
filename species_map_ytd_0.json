@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 12055,
+    "detections": 12057,
     "left_pct": 21.951,
     "top_pct": 25.786,
     "width_pct": 4.304,
@@ -1203,7 +1203,7 @@
     "common_name": "Clark's Nutcracker",
     "detections": 2,
     "left_pct": 12.651,
-    "top_pct": 79.341,
+    "top_pct": 79.342,
     "width_pct": 5.763,
     "height_pct": 4.78,
     "site_name": "eBird",
