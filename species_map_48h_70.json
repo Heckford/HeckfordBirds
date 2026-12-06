@@ -2,7 +2,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 293,
-    "left_pct": 5.09,
+    "left_pct": 6.008,
     "top_pct": 21.944,
     "width_pct": 11.394,
     "height_pct": 19.899,
@@ -10,24 +10,24 @@
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
-    "common_name": "Pacific Wren",
-    "detections": 176,
-    "left_pct": 17.324,
-    "top_pct": 23.765,
-    "width_pct": 11.215,
-    "height_pct": 16.256,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/pacwre1"
-  },
-  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 174,
-    "left_pct": 29.378,
-    "top_pct": 23.852,
+    "left_pct": 18.242,
+    "top_pct": 23.039,
     "width_pct": 15.115,
-    "height_pct": 16.082,
+    "height_pct": 17.708,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 174,
+    "left_pct": 34.197,
+    "top_pct": 22.082,
+    "width_pct": 9.379,
+    "height_pct": 19.623,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Hairy Woodpecker",

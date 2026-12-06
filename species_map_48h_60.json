@@ -2,7 +2,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 359,
-    "left_pct": 12.683,
+    "left_pct": 12.695,
     "top_pct": 22.285,
     "width_pct": 9.687,
     "height_pct": 16.917,
@@ -12,7 +12,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 265,
-    "left_pct": 23.084,
+    "left_pct": 23.096,
     "top_pct": 22.937,
     "width_pct": 12.85,
     "height_pct": 15.611,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 190,
-    "left_pct": 36.648,
-    "top_pct": 22.548,
-    "width_pct": 7.807,
-    "height_pct": 16.39,
+    "detections": 187,
+    "left_pct": 36.66,
+    "top_pct": 22.569,
+    "width_pct": 7.783,
+    "height_pct": 16.347,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
