@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32518,
+    "detections": 32521,
     "left_pct": 6.268,
     "top_pct": 26.55,
     "width_pct": 6.93,
@@ -183,7 +183,7 @@
     "common_name": "Myotis Bats",
     "detections": 793,
     "left_pct": 54.535,
-    "top_pct": 77.351,
+    "top_pct": 77.35,
     "width_pct": 3.72,
     "height_pct": 4.505,
     "site_name": "iNaturalist",
@@ -193,7 +193,7 @@
     "common_name": "Pine Siskin",
     "detections": 463,
     "left_pct": 32.291,
-    "top_pct": 35.835,
+    "top_pct": 35.834,
     "width_pct": 3.72,
     "height_pct": 5.613,
     "site_name": "eBird",
@@ -472,7 +472,7 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 79,
-    "left_pct": 85.142,
+    "left_pct": 85.143,
     "top_pct": 58.46,
     "width_pct": 6.93,
     "height_pct": 4.813,
@@ -553,7 +553,7 @@
     "common_name": "Western Tanager",
     "detections": 63,
     "left_pct": 14.402,
-    "top_pct": 55.82,
+    "top_pct": 55.819,
     "width_pct": 4.887,
     "height_pct": 4.883,
     "site_name": "eBird",
@@ -653,7 +653,7 @@
     "common_name": "Barred Owl",
     "detections": 32,
     "left_pct": 61.808,
-    "top_pct": 22.54,
+    "top_pct": 22.539,
     "width_pct": 3.428,
     "height_pct": 4.787,
     "site_name": "eBird",
@@ -912,7 +912,7 @@
   {
     "common_name": "Horned Grebe",
     "detections": 7,
-    "left_pct": 90.157,
+    "left_pct": 90.158,
     "top_pct": 28.753,
     "width_pct": 4.012,
     "height_pct": 4.252,
@@ -953,7 +953,7 @@
     "common_name": "Black-bellied Plover",
     "detections": 5,
     "left_pct": 49.626,
-    "top_pct": 63.117,
+    "top_pct": 63.116,
     "width_pct": 6.346,
     "height_pct": 4.863,
     "site_name": "eBird",
@@ -965,7 +965,7 @@
     "left_pct": 15.186,
     "top_pct": 67.916,
     "width_pct": 4.596,
-    "height_pct": 4.655,
+    "height_pct": 4.656,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amepip"
   },
@@ -992,7 +992,7 @@
   {
     "common_name": "Townsend's Solitaire",
     "detections": 4,
-    "left_pct": 24.742,
+    "left_pct": 24.741,
     "top_pct": 67.835,
     "width_pct": 6.346,
     "height_pct": 4.817,
@@ -1222,7 +1222,7 @@
   {
     "common_name": "Pied-billed Grebe",
     "detections": 2,
-    "left_pct": 74.565,
+    "left_pct": 74.566,
     "top_pct": 39.997,
     "width_pct": 5.471,
     "height_pct": 5.114,
@@ -1262,7 +1262,7 @@
   {
     "common_name": "Sooty Shearwater",
     "detections": 1,
-    "left_pct": 80.51,
+    "left_pct": 80.511,
     "top_pct": 40.495,
     "width_pct": 5.179,
     "height_pct": 4.119,
@@ -1365,7 +1365,7 @@
     "left_pct": 61.224,
     "top_pct": 91.726,
     "width_pct": 4.887,
-    "height_pct": 3.763,
+    "height_pct": 3.764,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis%20volans"
   }
