@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32513,
+    "detections": 32514,
     "left_pct": 6.268,
     "top_pct": 26.55,
     "width_pct": 6.93,
@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5591,
+    "detections": 5594,
     "left_pct": 79.927,
     "top_pct": 49.876,
     "width_pct": 5.763,
@@ -313,7 +313,7 @@
     "common_name": "European Starling",
     "detections": 171,
     "left_pct": 25.708,
-    "top_pct": 43.203,
+    "top_pct": 43.202,
     "width_pct": 5.471,
     "height_pct": 5.231,
     "site_name": "eBird",
@@ -833,7 +833,7 @@
     "common_name": "Marsh Wren",
     "detections": 12,
     "left_pct": 19.617,
-    "top_pct": 62.301,
+    "top_pct": 62.3,
     "width_pct": 3.428,
     "height_pct": 4.157,
     "site_name": "eBird",
