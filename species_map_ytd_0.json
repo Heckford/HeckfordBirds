@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32504,
+    "detections": 32506,
     "left_pct": 6.267,
     "top_pct": 26.551,
     "width_pct": 6.93,
@@ -302,7 +302,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 189,
-    "left_pct": 81.97,
+    "left_pct": 81.971,
     "top_pct": 15.426,
     "width_pct": 5.471,
     "height_pct": 4.879,
@@ -413,7 +413,7 @@
     "common_name": "House Finch",
     "detections": 111,
     "left_pct": 7.238,
-    "top_pct": 49.576,
+    "top_pct": 49.575,
     "width_pct": 3.72,
     "height_pct": 5.009,
     "site_name": "eBird",
@@ -933,7 +933,7 @@
     "common_name": "Common Nighthawk",
     "detections": 6,
     "left_pct": 78.268,
-    "top_pct": 71.222,
+    "top_pct": 71.221,
     "width_pct": 5.179,
     "height_pct": 5.04,
     "site_name": "eBird",
@@ -975,7 +975,7 @@
     "left_pct": 20.254,
     "top_pct": 67.783,
     "width_pct": 4.012,
-    "height_pct": 4.913,
+    "height_pct": 4.914,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/barswa"
   },
@@ -1313,7 +1313,7 @@
     "common_name": "Snow Bunting",
     "detections": 1,
     "left_pct": 25.124,
-    "top_pct": 79.671,
+    "top_pct": 79.67,
     "width_pct": 4.012,
     "height_pct": 4.119,
     "site_name": "eBird",
