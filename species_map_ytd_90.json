@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1659,
+    "detections": 1660,
     "left_pct": 29.773,
     "top_pct": 27.156,
     "width_pct": 10.113,
-    "height_pct": 10.572,
+    "height_pct": 10.573,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 217,
+    "detections": 218,
     "left_pct": 34.498,
-    "top_pct": 39.531,
+    "top_pct": 39.529,
     "width_pct": 6.281,
-    "height_pct": 8.69,
+    "height_pct": 8.693,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -151,11 +151,11 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 57,
+    "detections": 61,
     "left_pct": 41.47,
-    "top_pct": 39.217,
+    "top_pct": 39.194,
     "width_pct": 5.855,
-    "height_pct": 9.317,
+    "height_pct": 9.363,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
@@ -251,11 +251,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 8,
+    "detections": 9,
     "left_pct": 12.808,
-    "top_pct": 60.285,
+    "top_pct": 60.265,
     "width_pct": 6.281,
-    "height_pct": 7.289,
+    "height_pct": 7.329,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
