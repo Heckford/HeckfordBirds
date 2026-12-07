@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32586,
+    "detections": 32588,
     "left_pct": 6.268,
     "top_pct": 26.55,
     "width_pct": 6.93,
@@ -51,7 +51,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 7747,
+    "detections": 7749,
     "left_pct": 33.842,
     "top_pct": 26.339,
     "width_pct": 4.012,
@@ -101,7 +101,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 2885,
+    "detections": 2886,
     "left_pct": 12.888,
     "top_pct": 35.418,
     "width_pct": 4.596,
@@ -192,7 +192,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 463,
-    "left_pct": 32.292,
+    "left_pct": 32.291,
     "top_pct": 35.833,
     "width_pct": 3.72,
     "height_pct": 5.612,
@@ -253,7 +253,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 254,
     "left_pct": 79.489,
-    "top_pct": 58.342,
+    "top_pct": 58.341,
     "width_pct": 5.179,
     "height_pct": 5.046,
     "site_name": "eBird",
@@ -532,7 +532,7 @@
   {
     "common_name": "Cackling Goose",
     "detections": 64,
-    "left_pct": 87.239,
+    "left_pct": 87.24,
     "top_pct": 22.597,
     "width_pct": 4.596,
     "height_pct": 4.508,
@@ -1052,8 +1052,8 @@
   {
     "common_name": "Sooty Grouse",
     "detections": 3,
-    "left_pct": 83.92,
-    "top_pct": 71.647,
+    "left_pct": 83.921,
+    "top_pct": 71.646,
     "width_pct": 4.012,
     "height_pct": 4.186,
     "site_name": "eBird",
@@ -1093,7 +1093,7 @@
     "common_name": "Eastern Kingbird",
     "detections": 3,
     "left_pct": 25.854,
-    "top_pct": 73.762,
+    "top_pct": 73.761,
     "width_pct": 5.179,
     "height_pct": 4.353,
     "site_name": "eBird",
@@ -1153,7 +1153,7 @@
     "common_name": "Rock Pigeon",
     "detections": 2,
     "left_pct": 81.094,
-    "top_pct": 77.249,
+    "top_pct": 77.248,
     "width_pct": 3.72,
     "height_pct": 4.339,
     "site_name": "eBird",
