@@ -20,30 +20,30 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Bald Eagle",
-    "detections": 13,
-    "left_pct": 58.697,
-    "top_pct": 19.02,
-    "width_pct": 10.195,
-    "height_pct": 22.915,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
-  },
-  {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 11,
+    "detections": 15,
     "left_pct": 16.13,
-    "top_pct": 54.598,
+    "top_pct": 54.889,
     "width_pct": 20.926,
-    "height_pct": 19.064,
+    "height_pct": 18.484,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
+  },
+  {
+    "common_name": "Bald Eagle",
+    "detections": 13,
+    "left_pct": 58.16,
+    "top_pct": 19.02,
+    "width_pct": 11.268,
+    "height_pct": 19.002,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Anna's Hummingbird",
     "detections": 4,
     "left_pct": 55.12,
-    "top_pct": 52.834,
+    "top_pct": 48.921,
     "width_pct": 17.349,
     "height_pct": 17.178,
     "site_name": "eBird",
@@ -63,7 +63,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 3,
     "left_pct": 56.014,
-    "top_pct": 71.757,
+    "top_pct": 67.843,
     "width_pct": 15.56,
     "height_pct": 18.24,
     "site_name": "eBird",

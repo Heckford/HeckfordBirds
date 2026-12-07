@@ -2,7 +2,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 67,
-    "left_pct": 10.073,
+    "left_pct": 9.12,
     "top_pct": 17.64,
     "width_pct": 10.514,
     "height_pct": 27.583,
@@ -12,7 +12,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 40,
-    "left_pct": 59.689,
+    "left_pct": 59.847,
     "top_pct": 42.677,
     "width_pct": 14.165,
     "height_pct": 17.407,
@@ -20,24 +20,24 @@
     "target_url": "https://ebird.org/species/annhum"
   },
   {
-    "common_name": "Pacific Wren",
-    "detections": 32,
-    "left_pct": 21.536,
-    "top_pct": 20.922,
-    "width_pct": 9.941,
-    "height_pct": 21.019,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/pacwre1"
-  },
-  {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 26,
-    "left_pct": 32.426,
-    "top_pct": 22.273,
+    "detections": 40,
+    "left_pct": 20.584,
+    "top_pct": 22.44,
     "width_pct": 17.086,
-    "height_pct": 18.317,
+    "height_pct": 17.984,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 32,
+    "left_pct": 38.619,
+    "top_pct": 22.709,
+    "width_pct": 11.845,
+    "height_pct": 17.445,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Song Sparrow",
@@ -52,7 +52,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 15,
-    "left_pct": 61.921,
+    "left_pct": 62.08,
     "top_pct": 17.64,
     "width_pct": 9.701,
     "height_pct": 16.138,
@@ -61,18 +61,18 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 13,
+    "detections": 14,
     "left_pct": 20.296,
-    "top_pct": 48.684,
+    "top_pct": 48.606,
     "width_pct": 19.277,
-    "height_pct": 14.35,
+    "height_pct": 14.508,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
     "common_name": "Hairy Woodpecker",
     "detections": 10,
-    "left_pct": 53.227,
+    "left_pct": 53.385,
     "top_pct": 61.508,
     "width_pct": 12.705,
     "height_pct": 16.601,
@@ -92,7 +92,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 3,
-    "left_pct": 83.127,
+    "left_pct": 83.286,
     "top_pct": 17.64,
     "width_pct": 7.594,
     "height_pct": 13.108,
@@ -122,7 +122,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 1,
-    "left_pct": 66.881,
+    "left_pct": 67.04,
     "top_pct": 63.114,
     "width_pct": 13.435,
     "height_pct": 13.389,

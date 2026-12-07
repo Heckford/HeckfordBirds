@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1658,
+    "detections": 1662,
     "left_pct": 29.774,
-    "top_pct": 27.177,
+    "top_pct": 27.176,
     "width_pct": 10.113,
-    "height_pct": 10.572,
+    "height_pct": 10.575,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 205,
+    "detections": 206,
     "left_pct": 34.498,
-    "top_pct": 39.572,
+    "top_pct": 39.57,
     "width_pct": 6.281,
-    "height_pct": 8.649,
+    "height_pct": 8.652,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
