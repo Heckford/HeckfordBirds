@@ -2,7 +2,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 59,
-    "left_pct": 18.327,
+    "left_pct": 18.375,
     "top_pct": 21.172,
     "width_pct": 12.095,
     "height_pct": 31.728,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 42,
-    "left_pct": 31.514,
-    "top_pct": 26.346,
-    "width_pct": 14.8,
-    "height_pct": 21.38,
+    "detections": 41,
+    "left_pct": 31.561,
+    "top_pct": 26.399,
+    "width_pct": 14.705,
+    "height_pct": 21.274,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
