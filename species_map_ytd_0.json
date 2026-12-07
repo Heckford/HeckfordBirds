@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5658,
+    "detections": 5677,
     "left_pct": 79.926,
-    "top_pct": 49.872,
+    "top_pct": 49.871,
     "width_pct": 5.763,
-    "height_pct": 6.892,
+    "height_pct": 6.894,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -412,7 +412,7 @@
   {
     "common_name": "House Finch",
     "detections": 111,
-    "left_pct": 7.237,
+    "left_pct": 7.29,
     "top_pct": 49.578,
     "width_pct": 3.72,
     "height_pct": 5.008,
@@ -422,7 +422,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 11.431,
+    "left_pct": 11.484,
     "top_pct": 49.73,
     "width_pct": 6.93,
     "height_pct": 4.705,
@@ -442,7 +442,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 98,
-    "left_pct": 18.835,
+    "left_pct": 18.888,
     "top_pct": 49.325,
     "width_pct": 6.346,
     "height_pct": 5.515,
@@ -462,7 +462,7 @@
   {
     "common_name": "White-throated Sparrow",
     "detections": 91,
-    "left_pct": 25.655,
+    "left_pct": 25.708,
     "top_pct": 49.859,
     "width_pct": 6.93,
     "height_pct": 4.446,
@@ -492,7 +492,7 @@
   {
     "common_name": "Red-eyed Vireo",
     "detections": 73,
-    "left_pct": 33.059,
+    "left_pct": 33.112,
     "top_pct": 49.645,
     "width_pct": 4.595,
     "height_pct": 4.875,
@@ -500,24 +500,24 @@
     "target_url": "https://ebird.org/species/reevir1"
   },
   {
-    "common_name": "Swainson's Thrush",
-    "detections": 67,
-    "left_pct": 38.128,
-    "top_pct": 49.458,
-    "width_pct": 5.471,
-    "height_pct": 5.248,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/swathr"
-  },
-  {
     "common_name": "Bushtit",
-    "detections": 67,
-    "left_pct": 44.073,
-    "top_pct": 49.788,
-    "width_pct": 2.66,
-    "height_pct": 4.588,
+    "detections": 69,
+    "left_pct": 38.182,
+    "top_pct": 49.512,
+    "width_pct": 2.553,
+    "height_pct": 5.14,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
+  },
+  {
+    "common_name": "Swainson's Thrush",
+    "detections": 67,
+    "left_pct": 41.209,
+    "top_pct": 49.779,
+    "width_pct": 5.471,
+    "height_pct": 4.607,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/swathr"
   },
   {
     "common_name": "Common Loon",
