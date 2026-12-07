@@ -132,21 +132,11 @@
   {
     "common_name": "Savannah Sparrow",
     "detections": 1,
-    "left_pct": 23.917,
+    "left_pct": 27.443,
     "top_pct": 80.645,
     "width_pct": 12.651,
     "height_pct": 12.756,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
-  },
-  {
-    "common_name": "Bushtit",
-    "detections": 1,
-    "left_pct": 37.513,
-    "top_pct": 80.888,
-    "width_pct": 6.107,
-    "height_pct": 12.269,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/bushti"
   }
 ]
