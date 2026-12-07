@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32521,
+    "detections": 32522,
     "left_pct": 6.268,
     "top_pct": 26.55,
     "width_pct": 6.93,
@@ -61,9 +61,9 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5596,
+    "detections": 5597,
     "left_pct": 79.927,
-    "top_pct": 49.876,
+    "top_pct": 49.875,
     "width_pct": 5.763,
     "height_pct": 6.886,
     "site_name": "eBird",
@@ -152,7 +152,7 @@
   {
     "common_name": "Cedar Waxwing",
     "detections": 1029,
-    "left_pct": 22.736,
+    "left_pct": 22.735,
     "top_pct": 35.648,
     "width_pct": 4.304,
     "height_pct": 5.986,
@@ -272,7 +272,7 @@
   {
     "common_name": "Golden-crowned Sparrow",
     "detections": 218,
-    "left_pct": 5.831,
+    "left_pct": 5.83,
     "top_pct": 43.19,
     "width_pct": 6.93,
     "height_pct": 5.256,
@@ -355,7 +355,7 @@
     "left_pct": 37.89,
     "top_pct": 43.262,
     "width_pct": 4.596,
-    "height_pct": 5.113,
+    "height_pct": 5.112,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amerob"
   },
