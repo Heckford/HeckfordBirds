@@ -50,24 +50,24 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Common Raven",
-    "detections": 11,
-    "left_pct": 25.415,
-    "top_pct": 41.328,
-    "width_pct": 9.336,
-    "height_pct": 19.065,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/comrav"
-  },
-  {
     "common_name": "Song Sparrow",
-    "detections": 9,
-    "left_pct": 35.657,
-    "top_pct": 43.095,
+    "detections": 17,
+    "left_pct": 25.415,
+    "top_pct": 41.383,
     "width_pct": 9.336,
-    "height_pct": 15.531,
+    "height_pct": 18.956,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
+    "common_name": "Common Raven",
+    "detections": 11,
+    "left_pct": 35.657,
+    "top_pct": 42.121,
+    "width_pct": 9.336,
+    "height_pct": 17.478,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/comrav"
   },
   {
     "common_name": "Red-breasted Nuthatch",
