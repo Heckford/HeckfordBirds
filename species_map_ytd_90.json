@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1653,
+    "detections": 1659,
     "left_pct": 29.868,
-    "top_pct": 27.439,
+    "top_pct": 27.437,
     "width_pct": 10.063,
-    "height_pct": 10.516,
+    "height_pct": 10.52,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 203,
+    "detections": 209,
     "left_pct": 34.787,
-    "top_pct": 39.916,
+    "top_pct": 39.905,
     "width_pct": 6.249,
-    "height_pct": 8.599,
+    "height_pct": 8.619,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -250,12 +250,22 @@
     "target_url": "https://ebird.org/species/dowwoo"
   },
   {
-    "common_name": "Golden-crowned Sparrow",
+    "common_name": "Hermit Thrush",
     "detections": 8,
     "left_pct": 20.143,
-    "top_pct": 60.18,
+    "top_pct": 60.097,
+    "width_pct": 6.249,
+    "height_pct": 7.253,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/herthr"
+  },
+  {
+    "common_name": "Golden-crowned Sparrow",
+    "detections": 8,
+    "left_pct": 27.081,
+    "top_pct": 59.945,
     "width_pct": 10.063,
-    "height_pct": 7.087,
+    "height_pct": 7.556,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
@@ -263,9 +273,9 @@
     "common_name": "Green-winged Teal",
     "detections": 7,
     "left_pct": 81.896,
-    "top_pct": 17.08,
+    "top_pct": 16.681,
     "width_pct": 7.944,
-    "height_pct": 6.609,
+    "height_pct": 7.406,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gnwtea"
   },
@@ -273,9 +283,9 @@
     "common_name": "Common Loon",
     "detections": 7,
     "left_pct": 70.43,
-    "top_pct": 25.962,
+    "top_pct": 26.82,
     "width_pct": 5.402,
-    "height_pct": 7.161,
+    "height_pct": 5.445,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
@@ -283,21 +293,11 @@
     "common_name": "Cooper's Hawk",
     "detections": 6,
     "left_pct": 57.957,
-    "top_pct": 17.309,
+    "top_pct": 17.644,
     "width_pct": 6.249,
-    "height_pct": 8.322,
+    "height_pct": 7.652,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/coohaw"
-  },
-  {
-    "common_name": "Hermit Thrush",
-    "detections": 6,
-    "left_pct": 30.894,
-    "top_pct": 60.144,
-    "width_pct": 6.249,
-    "height_pct": 7.16,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/herthr"
   },
   {
     "common_name": "Herring Gull",
