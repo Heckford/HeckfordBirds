@@ -381,11 +381,11 @@
   },
   {
     "common_name": "Vesper Bats",
-    "detections": 116,
+    "detections": 117,
     "left_pct": 58.729,
-    "top_pct": 77.527,
+    "top_pct": 77.526,
     "width_pct": 3.72,
-    "height_pct": 4.156,
+    "height_pct": 4.157,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
   },

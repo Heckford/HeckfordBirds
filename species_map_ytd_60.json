@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 574,
+    "detections": 575,
     "left_pct": 18.456,
-    "top_pct": 34.93,
+    "top_pct": 34.929,
     "width_pct": 5.346,
-    "height_pct": 7.32,
+    "height_pct": 7.321,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -380,24 +380,24 @@
     "target_url": "https://ebird.org/species/dunlin"
   },
   {
+    "common_name": "Vesper Bats",
+    "detections": 25,
+    "left_pct": 59.888,
+    "top_pct": 81.065,
+    "width_pct": 4.621,
+    "height_pct": 5.027,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
+  },
+  {
     "common_name": "Orange-crowned Warbler",
     "detections": 24,
     "left_pct": 22.373,
-    "top_pct": 52.243,
+    "top_pct": 52.35,
     "width_pct": 8.608,
-    "height_pct": 5.682,
+    "height_pct": 5.467,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/orcwar"
-  },
-  {
-    "common_name": "Vesper Bats",
-    "detections": 24,
-    "left_pct": 59.888,
-    "top_pct": 81.068,
-    "width_pct": 4.621,
-    "height_pct": 5.021,
-    "site_name": "iNaturalist",
-    "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
   },
   {
     "common_name": "Northern Pygmy-Owl",

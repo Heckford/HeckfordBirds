@@ -2,7 +2,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 45,
-    "left_pct": 17.255,
+    "left_pct": 16.561,
     "top_pct": 17.331,
     "width_pct": 9.985,
     "height_pct": 26.194,
@@ -12,7 +12,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 30,
-    "left_pct": 28.141,
+    "left_pct": 27.448,
     "top_pct": 20.874,
     "width_pct": 16.225,
     "height_pct": 19.108,
@@ -22,7 +22,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 25,
-    "left_pct": 15.799,
+    "left_pct": 15.106,
     "top_pct": 44.903,
     "width_pct": 18.305,
     "height_pct": 16.028,
@@ -32,7 +32,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 19,
-    "left_pct": 35.006,
+    "left_pct": 34.313,
     "top_pct": 44.877,
     "width_pct": 10.815,
     "height_pct": 16.081,
@@ -42,7 +42,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 18,
-    "left_pct": 54.906,
+    "left_pct": 54.212,
     "top_pct": 41.353,
     "width_pct": 13.452,
     "height_pct": 18.742,
@@ -52,7 +52,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 12,
-    "left_pct": 15.625,
+    "left_pct": 14.932,
     "top_pct": 62.31,
     "width_pct": 9.291,
     "height_pct": 18.076,
@@ -62,7 +62,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 6,
-    "left_pct": 48.769,
+    "left_pct": 48.076,
     "top_pct": 61.447,
     "width_pct": 12.758,
     "height_pct": 16.528,
@@ -72,7 +72,7 @@
   {
     "common_name": "Common Raven",
     "detections": 5,
-    "left_pct": 25.818,
+    "left_pct": 25.125,
     "top_pct": 62.937,
     "width_pct": 9.291,
     "height_pct": 16.822,
@@ -82,7 +82,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 4,
-    "left_pct": 57.679,
+    "left_pct": 56.986,
     "top_pct": 17.331,
     "width_pct": 7.905,
     "height_pct": 15.572,
@@ -102,7 +102,7 @@
   {
     "common_name": "American Crow",
     "detections": 1,
-    "left_pct": 36.011,
+    "left_pct": 35.318,
     "top_pct": 65.616,
     "width_pct": 9.985,
     "height_pct": 11.464,
@@ -112,7 +112,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 1,
-    "left_pct": 62.429,
+    "left_pct": 61.736,
     "top_pct": 63.81,
     "width_pct": 12.065,
     "height_pct": 11.803,
@@ -122,11 +122,21 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 1,
-    "left_pct": 25.471,
+    "left_pct": 24.778,
     "top_pct": 81.738,
     "width_pct": 10.678,
     "height_pct": 11.859,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
+  },
+  {
+    "common_name": "Vesper Bats",
+    "detections": 1,
+    "left_pct": 76.47,
+    "top_pct": 37.823,
+    "width_pct": 8.598,
+    "height_pct": 9.284,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
   }
 ]
