@@ -2,7 +2,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 4399,
-    "left_pct": 6.017,
+    "left_pct": 6.016,
     "top_pct": 26.369,
     "width_pct": 9.265,
     "height_pct": 9.283,
@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 4209,
-    "left_pct": 15.916,
+    "left_pct": 15.915,
     "top_pct": 25.495,
     "width_pct": 10.435,
     "height_pct": 11.03,
@@ -32,7 +32,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 2519,
-    "left_pct": 26.985,
+    "left_pct": 26.984,
     "top_pct": 26.271,
     "width_pct": 5.754,
     "height_pct": 9.479,
@@ -51,18 +51,18 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1339,
-    "left_pct": 33.373,
-    "top_pct": 26.875,
-    "width_pct": 5.385,
-    "height_pct": 8.271,
+    "detections": 1342,
+    "left_pct": 33.372,
+    "top_pct": 26.874,
+    "width_pct": 5.387,
+    "height_pct": 8.273,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Dark-eyed Junco",
     "detections": 1136,
-    "left_pct": 39.392,
+    "left_pct": 39.393,
     "top_pct": 26.93,
     "width_pct": 6.534,
     "height_pct": 8.159,
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 328,
+    "detections": 329,
     "left_pct": 21.461,
-    "top_pct": 38.051,
+    "top_pct": 38.05,
     "width_pct": 5.754,
-    "height_pct": 7.921,
+    "height_pct": 7.922,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },

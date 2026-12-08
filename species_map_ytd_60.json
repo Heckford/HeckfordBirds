@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1847,
+    "detections": 1850,
     "left_pct": 40.352,
-    "top_pct": 25.303,
+    "top_pct": 25.302,
     "width_pct": 4.874,
-    "height_pct": 7.138,
+    "height_pct": 7.139,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 547,
+    "detections": 550,
     "left_pct": 20.989,
-    "top_pct": 35.374,
+    "top_pct": 35.373,
     "width_pct": 5.228,
-    "height_pct": 7.135,
+    "height_pct": 7.138,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
