@@ -12,7 +12,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 56,
-    "left_pct": 52.084,
+    "left_pct": 51.963,
     "top_pct": 39.669,
     "width_pct": 12.533,
     "height_pct": 22.827,
@@ -32,7 +32,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 26,
-    "left_pct": 8.768,
+    "left_pct": 8.889,
     "top_pct": 40.596,
     "width_pct": 19.016,
     "height_pct": 20.159,
@@ -40,29 +40,29 @@
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
-    "common_name": "Song Sparrow",
-    "detections": 20,
-    "left_pct": 28.72,
-    "top_pct": 41.614,
-    "width_pct": 9.894,
-    "height_pct": 18.122,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/sonspa"
-  },
-  {
     "common_name": "Anna's Hummingbird",
-    "detections": 19,
-    "left_pct": 65.554,
-    "top_pct": 43.35,
+    "detections": 25,
+    "left_pct": 65.432,
+    "top_pct": 41.149,
     "width_pct": 13.974,
-    "height_pct": 15.466,
+    "height_pct": 19.868,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
+    "common_name": "Song Sparrow",
+    "detections": 20,
+    "left_pct": 28.841,
+    "top_pct": 40.748,
+    "width_pct": 9.652,
+    "height_pct": 19.855,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
     "common_name": "Common Raven",
     "detections": 9,
-    "left_pct": 39.551,
+    "left_pct": 39.43,
     "top_pct": 42.055,
     "width_pct": 9.652,
     "height_pct": 17.241,
@@ -72,7 +72,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 6,
-    "left_pct": 59.179,
+    "left_pct": 59.058,
     "top_pct": 63.901,
     "width_pct": 13.253,
     "height_pct": 11.788,
@@ -92,7 +92,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 4,
-    "left_pct": 61.7,
+    "left_pct": 61.579,
     "top_pct": 17.557,
     "width_pct": 8.211,
     "height_pct": 13.334,
@@ -102,7 +102,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 2,
-    "left_pct": 83.021,
+    "left_pct": 82.899,
     "top_pct": 17.557,
     "width_pct": 7.491,
     "height_pct": 12.934,
@@ -142,7 +142,7 @@
   {
     "common_name": "Myotis Bats",
     "detections": 1,
-    "left_pct": 82.3,
+    "left_pct": 82.179,
     "top_pct": 39.27,
     "width_pct": 8.932,
     "height_pct": 9.645,
@@ -162,7 +162,7 @@
   {
     "common_name": "Vesper Bats",
     "detections": 1,
-    "left_pct": 82.3,
+    "left_pct": 82.179,
     "top_pct": 50.319,
     "width_pct": 8.932,
     "height_pct": 9.645,
