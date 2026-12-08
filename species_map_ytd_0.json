@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32622,
+    "detections": 32623,
     "left_pct": 6.271,
     "top_pct": 26.553,
     "width_pct": 6.929,
@@ -105,7 +105,7 @@
     "left_pct": 12.89,
     "top_pct": 35.419,
     "width_pct": 4.595,
-    "height_pct": 6.442,
+    "height_pct": 6.441,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -393,7 +393,7 @@
     "common_name": "Snow Goose",
     "detections": 115,
     "left_pct": 79.141,
-    "top_pct": 22.549,
+    "top_pct": 22.548,
     "width_pct": 3.428,
     "height_pct": 4.602,
     "site_name": "eBird",
@@ -932,7 +932,7 @@
   {
     "common_name": "Common Nighthawk",
     "detections": 6,
-    "left_pct": 78.265,
+    "left_pct": 78.266,
     "top_pct": 71.214,
     "width_pct": 5.179,
     "height_pct": 5.039,
