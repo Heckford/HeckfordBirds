@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5697,
+    "detections": 5698,
     "left_pct": 79.926,
     "top_pct": 49.867,
     "width_pct": 5.763,
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 3428,
+    "detections": 3434,
     "left_pct": 43.69,
     "top_pct": 26.567,
     "width_pct": 4.012,
-    "height_pct": 6.829,
+    "height_pct": 6.83,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
@@ -101,7 +101,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 2893,
+    "detections": 2894,
     "left_pct": 12.889,
     "top_pct": 35.376,
     "width_pct": 4.595,
