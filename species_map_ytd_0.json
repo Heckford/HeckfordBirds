@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32621,
+    "detections": 32622,
     "left_pct": 6.271,
     "top_pct": 26.553,
     "width_pct": 6.929,
@@ -15,7 +15,7 @@
     "left_pct": 13.675,
     "top_pct": 25.979,
     "width_pct": 7.805,
-    "height_pct": 8.091,
+    "height_pct": 8.09,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -45,7 +45,7 @@
     "left_pct": 74.272,
     "top_pct": 49.554,
     "width_pct": 5.179,
-    "height_pct": 7.522,
+    "height_pct": 7.521,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },

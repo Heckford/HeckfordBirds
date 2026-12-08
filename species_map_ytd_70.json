@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 465,
+    "detections": 466,
     "left_pct": 20.049,
-    "top_pct": 34.448,
+    "top_pct": 34.447,
     "width_pct": 5.533,
-    "height_pct": 7.534,
+    "height_pct": 7.535,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -141,11 +141,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 198,
+    "detections": 199,
     "left_pct": 32.71,
-    "top_pct": 33.758,
+    "top_pct": 33.756,
     "width_pct": 5.533,
-    "height_pct": 8.914,
+    "height_pct": 8.917,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
