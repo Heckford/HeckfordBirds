@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32705,
+    "detections": 32706,
     "left_pct": 6.269,
     "top_pct": 26.51,
     "width_pct": 6.93,
@@ -61,9 +61,9 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5699,
+    "detections": 5702,
     "left_pct": 79.926,
-    "top_pct": 49.867,
+    "top_pct": 49.866,
     "width_pct": 5.763,
     "height_pct": 6.894,
     "site_name": "eBird",
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 3434,
+    "detections": 3439,
     "left_pct": 43.69,
-    "top_pct": 26.567,
+    "top_pct": 26.566,
     "width_pct": 4.012,
-    "height_pct": 6.83,
+    "height_pct": 6.831,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
@@ -101,7 +101,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 2899,
+    "detections": 2900,
     "left_pct": 12.889,
     "top_pct": 35.376,
     "width_pct": 4.595,
@@ -271,11 +271,11 @@
   },
   {
     "common_name": "Golden-crowned Sparrow",
-    "detections": 218,
+    "detections": 219,
     "left_pct": 5.832,
-    "top_pct": 43.146,
+    "top_pct": 43.145,
     "width_pct": 6.93,
-    "height_pct": 5.255,
+    "height_pct": 5.256,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
@@ -543,7 +543,7 @@
     "common_name": "Yellow-rumped Warbler",
     "detections": 64,
     "left_pct": 7.291,
-    "top_pct": 55.773,
+    "top_pct": 55.772,
     "width_pct": 6.638,
     "height_pct": 5.056,
     "site_name": "eBird",
