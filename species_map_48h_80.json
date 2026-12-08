@@ -112,22 +112,12 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 1,
-    "left_pct": 12.604,
+    "left_pct": 18.749,
     "top_pct": 74.202,
     "width_pct": 12.876,
     "height_pct": 15.287,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
-  },
-  {
-    "common_name": "Pacific Wren",
-    "detections": 1,
-    "left_pct": 26.567,
-    "top_pct": 74.508,
-    "width_pct": 11.204,
-    "height_pct": 14.675,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Vesper Bats",
