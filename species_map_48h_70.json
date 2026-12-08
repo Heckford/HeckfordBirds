@@ -130,12 +130,22 @@
     "target_url": "https://ebird.org/species/haiwoo"
   },
   {
+    "common_name": "Myotis Bats",
+    "detections": 1,
+    "left_pct": 86.675,
+    "top_pct": 45.336,
+    "width_pct": 9.648,
+    "height_pct": 10.418,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 1,
     "left_pct": 36.987,
-    "top_pct": 72.437,
+    "top_pct": 72.896,
     "width_pct": 11.982,
-    "height_pct": 14.226,
+    "height_pct": 13.308,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -143,7 +153,7 @@
     "common_name": "Vesper Bats",
     "detections": 1,
     "left_pct": 86.675,
-    "top_pct": 45.336,
+    "top_pct": 57.272,
     "width_pct": 9.648,
     "height_pct": 10.418,
     "site_name": "iNaturalist",

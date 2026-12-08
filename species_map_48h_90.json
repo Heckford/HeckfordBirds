@@ -100,10 +100,20 @@
     "target_url": "https://ebird.org/species/wooduc"
   },
   {
-    "common_name": "Vesper Bats",
+    "common_name": "Myotis Bats",
     "detections": 1,
     "left_pct": 73.211,
     "top_pct": 42.522,
+    "width_pct": 10.108,
+    "height_pct": 10.915,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
+  },
+  {
+    "common_name": "Vesper Bats",
+    "detections": 1,
+    "left_pct": 73.211,
+    "top_pct": 55.026,
     "width_pct": 10.108,
     "height_pct": 10.915,
     "site_name": "iNaturalist",

@@ -140,12 +140,22 @@
     "target_url": "https://ebird.org/species/grbher3"
   },
   {
+    "common_name": "Myotis Bats",
+    "detections": 1,
+    "left_pct": 76.831,
+    "top_pct": 56.274,
+    "width_pct": 9.162,
+    "height_pct": 9.893,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 1,
     "left_pct": 37.608,
-    "top_pct": 69.21,
+    "top_pct": 68.774,
     "width_pct": 11.378,
-    "height_pct": 12.636,
+    "height_pct": 13.508,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -153,7 +163,7 @@
     "common_name": "Vesper Bats",
     "detections": 1,
     "left_pct": 76.831,
-    "top_pct": 56.274,
+    "top_pct": 67.608,
     "width_pct": 9.162,
     "height_pct": 9.893,
     "site_name": "iNaturalist",
