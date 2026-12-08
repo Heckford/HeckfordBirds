@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 26258,
+    "detections": 26260,
     "left_pct": 13.673,
     "top_pct": 25.936,
     "width_pct": 7.805,
@@ -101,7 +101,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 2900,
+    "detections": 2903,
     "left_pct": 12.889,
     "top_pct": 35.374,
     "width_pct": 4.596,

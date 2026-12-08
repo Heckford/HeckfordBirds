@@ -3,7 +3,7 @@
     "common_name": "Pacific Wren",
     "detections": 34,
     "left_pct": 8.613,
-    "top_pct": 20.802,
+    "top_pct": 21.073,
     "width_pct": 13.086,
     "height_pct": 26.935,
     "site_name": "eBird",
@@ -20,12 +20,22 @@
     "target_url": "https://ebird.org/species/haiwoo"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 22,
+    "left_pct": 66.136,
+    "top_pct": 46.677,
+    "width_pct": 15.711,
+    "height_pct": 23.976,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 22,
     "left_pct": 22.752,
-    "top_pct": 24.676,
+    "top_pct": 22.464,
     "width_pct": 21.38,
-    "height_pct": 19.186,
+    "height_pct": 24.153,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -33,21 +43,11 @@
     "common_name": "Golden-crowned Kinglet",
     "detections": 22,
     "left_pct": 4.992,
-    "top_pct": 49.316,
+    "top_pct": 50.328,
     "width_pct": 18.951,
-    "height_pct": 22.102,
+    "height_pct": 20.077,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
-  },
-  {
-    "common_name": "Anna's Hummingbird",
-    "detections": 10,
-    "left_pct": 66.136,
-    "top_pct": 48.45,
-    "width_pct": 15.711,
-    "height_pct": 20.429,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Common Raven",
@@ -102,8 +102,8 @@
   {
     "common_name": "Steller's Jay",
     "detections": 2,
-    "left_pct": 16.614,
-    "top_pct": 72.997,
+    "left_pct": 9.798,
+    "top_pct": 72.726,
     "width_pct": 11.662,
     "height_pct": 17.432,
     "site_name": "eBird",
@@ -120,12 +120,22 @@
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
   },
   {
+    "common_name": "Spotted Towhee",
+    "detections": 1,
+    "left_pct": 22.513,
+    "top_pct": 74.516,
+    "width_pct": 12.472,
+    "height_pct": 13.851,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/spotow"
+  },
+  {
     "common_name": "Bushtit",
     "detections": 1,
-    "left_pct": 29.328,
-    "top_pct": 74.88,
-    "width_pct": 6.803,
-    "height_pct": 13.666,
+    "left_pct": 36.037,
+    "top_pct": 75.343,
+    "width_pct": 6.91,
+    "height_pct": 12.199,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
