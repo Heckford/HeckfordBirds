@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 4419,
+    "detections": 4420,
     "left_pct": 6.013,
     "top_pct": 26.63,
     "width_pct": 9.266,
@@ -14,7 +14,7 @@
     "detections": 4210,
     "left_pct": 15.913,
     "top_pct": 25.76,
-    "width_pct": 10.436,
+    "width_pct": 10.437,
     "height_pct": 11.025,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
@@ -42,7 +42,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 1437,
-    "left_pct": 78.018,
+    "left_pct": 78.019,
     "top_pct": 58.339,
     "width_pct": 7.705,
     "height_pct": 9.703,
@@ -62,7 +62,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 1136,
-    "left_pct": 39.391,
+    "left_pct": 39.39,
     "top_pct": 27.194,
     "width_pct": 6.535,
     "height_pct": 8.157,
@@ -133,7 +133,7 @@
     "common_name": "Spotted Towhee",
     "detections": 151,
     "left_pct": 27.847,
-    "top_pct": 38.04,
+    "top_pct": 38.039,
     "width_pct": 6.145,
     "height_pct": 8.469,
     "site_name": "eBird",
@@ -282,8 +282,8 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 22,
-    "left_pct": 5.742,
-    "top_pct": 56.596,
+    "left_pct": 5.741,
+    "top_pct": 56.595,
     "width_pct": 8.486,
     "height_pct": 7.327,
     "site_name": "eBird",
@@ -342,7 +342,7 @@
   {
     "common_name": "Common Loon",
     "detections": 10,
-    "left_pct": 75.604,
+    "left_pct": 75.605,
     "top_pct": 24.826,
     "width_pct": 4.974,
     "height_pct": 5.029,
@@ -383,7 +383,7 @@
     "common_name": "Cedar Waxwing",
     "detections": 7,
     "left_pct": 25.324,
-    "top_pct": 56.92,
+    "top_pct": 56.919,
     "width_pct": 5.755,
     "height_pct": 6.679,
     "site_name": "eBird",
@@ -392,7 +392,7 @@
   {
     "common_name": "Greater White-fronted Goose",
     "detections": 6,
-    "left_pct": 70.849,
+    "left_pct": 70.85,
     "top_pct": 31.975,
     "width_pct": 11.217,
     "height_pct": 6.139,
@@ -413,7 +413,7 @@
     "common_name": "Bohemian Waxwing",
     "detections": 5,
     "left_pct": 31.713,
-    "top_pct": 57.141,
+    "top_pct": 57.14,
     "width_pct": 6.925,
     "height_pct": 6.237,
     "site_name": "eBird",
@@ -455,7 +455,7 @@
     "left_pct": 89.479,
     "top_pct": 32.07,
     "width_pct": 3.414,
-    "height_pct": 5.948,
+    "height_pct": 5.949,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mallar3"
   },
@@ -522,7 +522,7 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 3,
-    "left_pct": 84.992,
+    "left_pct": 84.993,
     "top_pct": 69.986,
     "width_pct": 9.266,
     "height_pct": 5.847,
@@ -632,7 +632,7 @@
   {
     "common_name": "Marsh Wren",
     "detections": 1,
-    "left_pct": 15.143,
+    "left_pct": 15.142,
     "top_pct": 72.445,
     "width_pct": 4.584,
     "height_pct": 5.33,
@@ -713,7 +713,7 @@
     "common_name": "Snow Bunting",
     "detections": 1,
     "left_pct": 23.287,
-    "top_pct": 79.126,
+    "top_pct": 79.125,
     "width_pct": 5.365,
     "height_pct": 5.508,
     "site_name": "eBird",
@@ -742,8 +742,8 @@
   {
     "common_name": "Mourning Dove",
     "detections": 1,
-    "left_pct": 87.528,
-    "top_pct": 77.41,
+    "left_pct": 87.529,
+    "top_pct": 77.409,
     "width_pct": 5.755,
     "height_pct": 6.245,
     "site_name": "eBird",
