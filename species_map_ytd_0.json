@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32623,
+    "detections": 32624,
     "left_pct": 6.271,
     "top_pct": 26.553,
     "width_pct": 6.929,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 26232,
+    "detections": 26236,
     "left_pct": 13.675,
     "top_pct": 25.979,
     "width_pct": 7.805,
-    "height_pct": 8.09,
+    "height_pct": 8.091,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -103,7 +103,7 @@
     "common_name": "Spotted Towhee",
     "detections": 2886,
     "left_pct": 12.891,
-    "top_pct": 35.42,
+    "top_pct": 35.419,
     "width_pct": 4.595,
     "height_pct": 6.441,
     "site_name": "eBird",
@@ -1202,7 +1202,7 @@
   {
     "common_name": "Clark's Nutcracker",
     "detections": 2,
-    "left_pct": 12.654,
+    "left_pct": 12.653,
     "top_pct": 79.34,
     "width_pct": 5.762,
     "height_pct": 4.78,
