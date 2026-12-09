@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 226,
+    "detections": 215,
     "left_pct": 54.55,
-    "top_pct": 52.702,
+    "top_pct": 52.767,
     "width_pct": 12.477,
-    "height_pct": 16.225,
+    "height_pct": 16.096,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -52,7 +52,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 48,
-    "left_pct": 11.164,
+    "left_pct": 11.235,
     "top_pct": 37.742,
     "width_pct": 8.8,
     "height_pct": 13.539,
@@ -62,7 +62,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 21,
-    "left_pct": 20.8,
+    "left_pct": 20.872,
     "top_pct": 37.449,
     "width_pct": 9.905,
     "height_pct": 14.126,
@@ -72,7 +72,7 @@
   {
     "common_name": "Common Raven",
     "detections": 15,
-    "left_pct": 31.541,
+    "left_pct": 31.612,
     "top_pct": 36.782,
     "width_pct": 8.618,
     "height_pct": 15.459,
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 13,
-    "left_pct": 40.995,
-    "top_pct": 37.907,
-    "width_pct": 6.454,
-    "height_pct": 13.209,
+    "detections": 11,
+    "left_pct": 41.067,
+    "top_pct": 38.017,
+    "width_pct": 6.311,
+    "height_pct": 12.99,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
