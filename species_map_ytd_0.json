@@ -251,11 +251,11 @@
   },
   {
     "common_name": "Downy Woodpecker",
-    "detections": 255,
+    "detections": 256,
     "left_pct": 80.966,
     "top_pct": 59.286,
     "width_pct": 5.236,
-    "height_pct": 5.101,
+    "height_pct": 5.102,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dowwoo"
   },
