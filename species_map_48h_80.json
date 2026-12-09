@@ -12,7 +12,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 95,
-    "left_pct": 7.617,
+    "left_pct": 7.596,
     "top_pct": 17.615,
     "width_pct": 17.016,
     "height_pct": 21.244,
@@ -32,7 +32,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 62,
-    "left_pct": 25.578,
+    "left_pct": 25.557,
     "top_pct": 19.219,
     "width_pct": 12.389,
     "height_pct": 18.036,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 55,
-    "left_pct": 38.913,
-    "top_pct": 18.33,
-    "width_pct": 11.039,
-    "height_pct": 19.814,
+    "detections": 56,
+    "left_pct": 38.892,
+    "top_pct": 18.299,
+    "width_pct": 11.082,
+    "height_pct": 19.876,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
