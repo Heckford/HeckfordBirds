@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32942,
+    "detections": 32943,
     "left_pct": 4.634,
     "top_pct": 26.43,
     "width_pct": 7.006,
@@ -103,7 +103,7 @@
     "common_name": "Spotted Towhee",
     "detections": 2930,
     "left_pct": 11.327,
-    "top_pct": 35.388,
+    "top_pct": 35.387,
     "width_pct": 4.646,
     "height_pct": 6.516,
     "site_name": "eBird",
@@ -152,7 +152,7 @@
   {
     "common_name": "Cedar Waxwing",
     "detections": 1029,
-    "left_pct": 21.284,
+    "left_pct": 21.283,
     "top_pct": 35.622,
     "width_pct": 4.351,
     "height_pct": 6.047,
