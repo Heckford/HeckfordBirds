@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 7095,
+    "detections": 7097,
     "left_pct": 11.968,
     "top_pct": 23.919,
     "width_pct": 9.623,
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 515,
+    "detections": 516,
     "left_pct": 20.557,
     "top_pct": 35.343,
     "width_pct": 5.306,
-    "height_pct": 7.215,
+    "height_pct": 7.216,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
