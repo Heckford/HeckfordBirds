@@ -90,24 +90,24 @@
     "target_url": "https://ebird.org/species/comrav"
   },
   {
-    "common_name": "Bald Eagle",
-    "detections": 4,
-    "left_pct": 54.025,
-    "top_pct": 17.978,
-    "width_pct": 8.782,
-    "height_pct": 14.23,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
-  },
-  {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 3,
     "left_pct": 34.073,
-    "top_pct": 61.962,
+    "top_pct": 62.322,
     "width_pct": 16.486,
-    "height_pct": 13.24,
+    "height_pct": 12.522,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ruckin"
+  },
+  {
+    "common_name": "Bald Eagle",
+    "detections": 3,
+    "left_pct": 54.025,
+    "top_pct": 17.978,
+    "width_pct": 8.782,
+    "height_pct": 16.262,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Steller's Jay",
@@ -133,7 +133,7 @@
     "common_name": "Myotis Bats",
     "detections": 1,
     "left_pct": 53.64,
-    "top_pct": 41.597,
+    "top_pct": 43.63,
     "width_pct": 9.553,
     "height_pct": 10.315,
     "site_name": "iNaturalist",
@@ -153,7 +153,7 @@
     "common_name": "Vesper Bats",
     "detections": 1,
     "left_pct": 53.64,
-    "top_pct": 53.414,
+    "top_pct": 55.447,
     "width_pct": 9.553,
     "height_pct": 10.315,
     "site_name": "iNaturalist",
