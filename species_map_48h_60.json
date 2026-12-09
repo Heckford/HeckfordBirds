@@ -13,7 +13,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 276,
     "left_pct": 57.387,
-    "top_pct": 50.844,
+    "top_pct": 48.971,
     "width_pct": 12.381,
     "height_pct": 16.381,
     "site_name": "eBird",
@@ -33,7 +33,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 107,
     "left_pct": 70.597,
-    "top_pct": 50.488,
+    "top_pct": 48.615,
     "width_pct": 11.104,
     "height_pct": 17.092,
     "site_name": "eBird",
@@ -92,8 +92,8 @@
   {
     "common_name": "Bald Eagle",
     "detections": 14,
-    "left_pct": 65.906,
-    "top_pct": 16.867,
+    "left_pct": 59.94,
+    "top_pct": 17.006,
     "width_pct": 7.275,
     "height_pct": 12.16,
     "site_name": "eBird",
@@ -123,7 +123,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 9,
     "left_pct": 63.673,
-    "top_pct": 68.824,
+    "top_pct": 66.952,
     "width_pct": 11.742,
     "height_pct": 13.787,
     "site_name": "eBird",
@@ -192,8 +192,8 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 3,
-    "left_pct": 63.992,
-    "top_pct": 30.272,
+    "left_pct": 68.044,
+    "top_pct": 16.867,
     "width_pct": 11.104,
     "height_pct": 12.439,
     "site_name": "eBird",
@@ -250,6 +250,16 @@
     "target_url": "https://ebird.org/species/amegfi"
   },
   {
+    "common_name": "Barred Owl",
+    "detections": 1,
+    "left_pct": 65.906,
+    "top_pct": 30.55,
+    "width_pct": 7.275,
+    "height_pct": 10.288,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
+  },
+  {
     "common_name": "Vesper Bats",
     "detections": 1,
     "left_pct": 86.073,
@@ -263,9 +273,9 @@
     "common_name": "Golden-crowned Sparrow",
     "detections": 1,
     "left_pct": 28.605,
-    "top_pct": 82.42,
+    "top_pct": 82.778,
     "width_pct": 14.933,
-    "height_pct": 11.206,
+    "height_pct": 10.489,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   }

@@ -221,11 +221,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 62,
+    "detections": 63,
     "left_pct": 17.547,
-    "top_pct": 47.534,
+    "top_pct": 47.531,
     "width_pct": 5.576,
-    "height_pct": 7.126,
+    "height_pct": 7.132,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
@@ -390,12 +390,22 @@
     "target_url": "https://ebird.org/species/grhowl"
   },
   {
+    "common_name": "Barred Owl",
+    "detections": 13,
+    "left_pct": 63.409,
+    "top_pct": 17.538,
+    "width_pct": 4.442,
+    "height_pct": 6.189,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
+  },
+  {
     "common_name": "Common Loon",
     "detections": 12,
     "left_pct": 83.375,
-    "top_pct": 25.547,
+    "top_pct": 26.313,
     "width_pct": 4.82,
-    "height_pct": 6.392,
+    "height_pct": 4.86,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
@@ -403,21 +413,11 @@
     "common_name": "Orange-crowned Warbler",
     "detections": 12,
     "left_pct": 29.652,
-    "top_pct": 56.782,
+    "top_pct": 56.89,
     "width_pct": 8.979,
-    "height_pct": 5.831,
+    "height_pct": 5.614,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/orcwar"
-  },
-  {
-    "common_name": "Barred Owl",
-    "detections": 12,
-    "left_pct": 63.409,
-    "top_pct": 17.547,
-    "width_pct": 4.442,
-    "height_pct": 6.171,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
   },
   {
     "common_name": "Northern Pygmy-Owl",

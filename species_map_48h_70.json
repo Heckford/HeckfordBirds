@@ -13,7 +13,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 174,
     "left_pct": 57.374,
-    "top_pct": 39.869,
+    "top_pct": 51.38,
     "width_pct": 12.359,
     "height_pct": 16.324,
     "site_name": "eBird",
@@ -33,7 +33,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 97,
     "left_pct": 70.561,
-    "top_pct": 39.051,
+    "top_pct": 50.562,
     "width_pct": 11.085,
     "height_pct": 17.96,
     "site_name": "eBird",
@@ -93,7 +93,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 9,
     "left_pct": 63.649,
-    "top_pct": 58.253,
+    "top_pct": 69.764,
     "width_pct": 11.722,
     "height_pct": 10.058,
     "site_name": "eBird",
@@ -228,6 +228,16 @@
     "height_pct": 11.768,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amegfi"
+  },
+  {
+    "common_name": "Barred Owl",
+    "detections": 1,
+    "left_pct": 65.878,
+    "top_pct": 32.529,
+    "width_pct": 7.262,
+    "height_pct": 10.27,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
   },
   {
     "common_name": "Vesper Bats",
