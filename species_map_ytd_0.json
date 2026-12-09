@@ -51,7 +51,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 7994,
+    "detections": 8000,
     "left_pct": 32.512,
     "top_pct": 26.208,
     "width_pct": 4.056,
@@ -71,7 +71,7 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5090,
+    "detections": 5092,
     "left_pct": 37.048,
     "top_pct": 26.474,
     "width_pct": 4.941,
