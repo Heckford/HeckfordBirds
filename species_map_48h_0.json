@@ -52,7 +52,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 58,
-    "left_pct": 3.565,
+    "left_pct": 3.546,
     "top_pct": 39.06,
     "width_pct": 7.847,
     "height_pct": 12.133,
@@ -62,7 +62,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 38,
-    "left_pct": 12.171,
+    "left_pct": 12.152,
     "top_pct": 38.472,
     "width_pct": 8.993,
     "height_pct": 13.309,
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 27,
-    "left_pct": 21.923,
-    "top_pct": 39.612,
-    "width_pct": 7.037,
-    "height_pct": 11.029,
+    "detections": 28,
+    "left_pct": 21.905,
+    "top_pct": 39.592,
+    "width_pct": 7.074,
+    "height_pct": 11.069,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -92,7 +92,7 @@
   {
     "common_name": "Common Raven",
     "detections": 22,
-    "left_pct": 29.72,
+    "left_pct": 29.738,
     "top_pct": 38.004,
     "width_pct": 7.825,
     "height_pct": 14.245,
@@ -102,7 +102,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 10,
-    "left_pct": 38.304,
+    "left_pct": 38.323,
     "top_pct": 39.995,
     "width_pct": 12.497,
     "height_pct": 10.262,
