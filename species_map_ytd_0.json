@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32952,
+    "detections": 32954,
     "left_pct": 4.634,
     "top_pct": 26.428,
     "width_pct": 7.006,
@@ -143,7 +143,7 @@
     "common_name": "Brown Creeper",
     "detections": 1485,
     "left_pct": 16.453,
-    "top_pct": 34.936,
+    "top_pct": 34.935,
     "width_pct": 4.351,
     "height_pct": 7.416,
     "site_name": "eBird",
@@ -942,7 +942,7 @@
   {
     "common_name": "MacGillivray's Warbler",
     "detections": 6,
-    "left_pct": 6.165,
+    "left_pct": 6.164,
     "top_pct": 67.985,
     "width_pct": 7.006,
     "height_pct": 4.479,
@@ -963,7 +963,7 @@
     "common_name": "American Pipit",
     "detections": 4,
     "left_pct": 13.65,
-    "top_pct": 67.872,
+    "top_pct": 67.871,
     "width_pct": 4.646,
     "height_pct": 4.707,
     "site_name": "eBird",
@@ -992,7 +992,7 @@
   {
     "common_name": "Townsend's Solitaire",
     "detections": 4,
-    "left_pct": 23.312,
+    "left_pct": 23.311,
     "top_pct": 67.79,
     "width_pct": 6.416,
     "height_pct": 4.87,
@@ -1335,7 +1335,7 @@
     "left_pct": 28.234,
     "top_pct": 79.498,
     "width_pct": 5.531,
-    "height_pct": 4.686,
+    "height_pct": 4.687,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amered"
   },
