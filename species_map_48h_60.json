@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 208,
+    "detections": 209,
     "left_pct": 57.742,
-    "top_pct": 50.959,
+    "top_pct": 51.198,
     "width_pct": 12.512,
-    "height_pct": 16.28,
+    "height_pct": 16.293,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 107,
+    "detections": 127,
     "left_pct": 71.092,
     "top_pct": 50.236,
     "width_pct": 11.222,
-    "height_pct": 17.727,
+    "height_pct": 18.218,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -183,7 +183,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 3,
     "left_pct": 64.094,
-    "top_pct": 69.221,
+    "top_pct": 69.711,
     "width_pct": 11.867,
     "height_pct": 12.759,
     "site_name": "eBird",

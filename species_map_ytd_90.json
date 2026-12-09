@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 797,
+    "detections": 812,
     "left_pct": 81.017,
-    "top_pct": 47.739,
+    "top_pct": 47.728,
     "width_pct": 7.68,
-    "height_pct": 10.519,
+    "height_pct": 10.54,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 180,
+    "detections": 181,
     "left_pct": 35.371,
-    "top_pct": 39.859,
+    "top_pct": 39.857,
     "width_pct": 6.382,
-    "height_pct": 8.702,
+    "height_pct": 8.706,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
