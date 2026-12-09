@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 26324,
+    "detections": 26326,
     "left_pct": 12.12,
     "top_pct": 25.852,
     "width_pct": 7.891,
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5085,
+    "detections": 5090,
     "left_pct": 37.048,
     "top_pct": 26.474,
     "width_pct": 4.941,
-    "height_pct": 6.93,
+    "height_pct": 6.931,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
