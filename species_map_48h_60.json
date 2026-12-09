@@ -13,7 +13,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 209,
     "left_pct": 57.832,
-    "top_pct": 49.552,
+    "top_pct": 51.248,
     "width_pct": 12.082,
     "height_pct": 15.844,
     "site_name": "eBird",
@@ -33,7 +33,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 127,
     "left_pct": 70.723,
-    "top_pct": 48.619,
+    "top_pct": 50.314,
     "width_pct": 10.837,
     "height_pct": 17.71,
     "site_name": "eBird",
@@ -60,12 +60,22 @@
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
+    "common_name": "Common Raven",
+    "detections": 37,
+    "left_pct": 25.341,
+    "top_pct": 36.327,
+    "width_pct": 8.345,
+    "height_pct": 15.573,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/comrav"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 25,
-    "left_pct": 25.341,
-    "top_pct": 37.049,
+    "left_pct": 34.496,
+    "top_pct": 36.472,
     "width_pct": 9.591,
-    "height_pct": 14.129,
+    "height_pct": 15.283,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -73,21 +83,11 @@
     "common_name": "Bald Eagle",
     "detections": 17,
     "left_pct": 60.323,
-    "top_pct": 17.106,
+    "top_pct": 16.737,
     "width_pct": 7.1,
-    "height_pct": 12.3,
+    "height_pct": 14.733,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
-  },
-  {
-    "common_name": "Common Raven",
-    "detections": 15,
-    "left_pct": 35.742,
-    "top_pct": 37.151,
-    "width_pct": 8.345,
-    "height_pct": 13.927,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/comrav"
   },
   {
     "common_name": "Bushtit",
@@ -120,24 +120,24 @@
     "target_url": "https://ebird.org/species/rebnut"
   },
   {
+    "common_name": "Belted Kingfisher",
+    "detections": 9,
+    "left_pct": 63.966,
+    "top_pct": 69.239,
+    "width_pct": 11.459,
+    "height_pct": 13.638,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/belkin1"
+  },
+  {
     "common_name": "Dark-eyed Junco",
     "detections": 7,
     "left_pct": 33.48,
-    "top_pct": 54.425,
+    "top_pct": 53.592,
     "width_pct": 10.214,
-    "height_pct": 10.843,
+    "height_pct": 12.508,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
-  },
-  {
-    "common_name": "Belted Kingfisher",
-    "detections": 7,
-    "left_pct": 63.966,
-    "top_pct": 67.544,
-    "width_pct": 11.459,
-    "height_pct": 9.523,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Savannah Sparrow",
@@ -183,7 +183,7 @@
     "common_name": "Great Horned Owl",
     "detections": 3,
     "left_pct": 68.232,
-    "top_pct": 16.737,
+    "top_pct": 17.585,
     "width_pct": 10.837,
     "height_pct": 13.037,
     "site_name": "eBird",
@@ -253,7 +253,7 @@
     "common_name": "Barred Owl",
     "detections": 1,
     "left_pct": 66.146,
-    "top_pct": 30.989,
+    "top_pct": 32.684,
     "width_pct": 7.1,
     "height_pct": 10.04,
     "site_name": "eBird",
