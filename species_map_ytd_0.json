@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32943,
+    "detections": 32944,
     "left_pct": 4.634,
     "top_pct": 26.428,
     "width_pct": 7.006,
@@ -25,7 +25,7 @@
     "left_pct": 20.491,
     "top_pct": 25.659,
     "width_pct": 4.351,
-    "height_pct": 8.558,
+    "height_pct": 8.557,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },

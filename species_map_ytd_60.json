@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 11328,
+    "detections": 11329,
     "left_pct": 2.865,
     "top_pct": 23.762,
     "width_pct": 8.739,
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 517,
+    "detections": 518,
     "left_pct": 20.988,
     "top_pct": 34.864,
     "width_pct": 5.428,
-    "height_pct": 7.38,
+    "height_pct": 7.381,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -303,7 +303,7 @@
     "common_name": "Bushtit",
     "detections": 52,
     "left_pct": 16.572,
-    "top_pct": 51.952,
+    "top_pct": 51.951,
     "width_pct": 3.22,
     "height_pct": 6.608,
     "site_name": "eBird",
@@ -373,7 +373,7 @@
     "common_name": "Orange-crowned Warbler",
     "detections": 24,
     "left_pct": 27.519,
-    "top_pct": 52.48,
+    "top_pct": 52.479,
     "width_pct": 8.739,
     "height_pct": 5.552,
     "site_name": "eBird",
