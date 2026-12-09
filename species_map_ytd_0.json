@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32954,
+    "detections": 32956,
     "left_pct": 4.634,
     "top_pct": 26.428,
     "width_pct": 7.006,
@@ -13,7 +13,7 @@
     "common_name": "Chestnut-backed Chickadee",
     "detections": 26334,
     "left_pct": 12.12,
-    "top_pct": 25.85,
+    "top_pct": 25.851,
     "width_pct": 7.891,
     "height_pct": 8.175,
     "site_name": "eBird",
@@ -55,13 +55,13 @@
     "left_pct": 32.512,
     "top_pct": 26.206,
     "width_pct": 4.056,
-    "height_pct": 7.465,
+    "height_pct": 7.464,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5974,
+    "detections": 5977,
     "left_pct": 81.409,
     "top_pct": 50.271,
     "width_pct": 5.826,
@@ -345,7 +345,7 @@
     "left_pct": 93.135,
     "top_pct": 15.201,
     "width_pct": 2.581,
-    "height_pct": 5.466,
+    "height_pct": 5.465,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mallar3"
   },
@@ -413,7 +413,7 @@
     "common_name": "House Finch",
     "detections": 111,
     "left_pct": 5.588,
-    "top_pct": 49.752,
+    "top_pct": 49.751,
     "width_pct": 3.761,
     "height_pct": 5.062,
     "site_name": "eBird",
@@ -432,7 +432,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 104,
-    "left_pct": 17.315,
+    "left_pct": 17.314,
     "top_pct": 49.452,
     "width_pct": 6.416,
     "height_pct": 5.661,
@@ -832,7 +832,7 @@
   {
     "common_name": "Marsh Wren",
     "detections": 12,
-    "left_pct": 18.131,
+    "left_pct": 18.13,
     "top_pct": 62.428,
     "width_pct": 3.466,
     "height_pct": 4.202,
@@ -1082,7 +1082,7 @@
   {
     "common_name": "Bewick's Wren",
     "detections": 3,
-    "left_pct": 19.606,
+    "left_pct": 19.605,
     "top_pct": 73.582,
     "width_pct": 4.351,
     "height_pct": 4.802,
@@ -1143,7 +1143,7 @@
     "common_name": "Wilson's Warbler",
     "detections": 2,
     "left_pct": 35.278,
-    "top_pct": 73.886,
+    "top_pct": 73.885,
     "width_pct": 5.236,
     "height_pct": 4.194,
     "site_name": "eBird",
