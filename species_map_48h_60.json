@@ -13,7 +13,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 276,
     "left_pct": 57.387,
-    "top_pct": 51.294,
+    "top_pct": 50.844,
     "width_pct": 12.381,
     "height_pct": 16.381,
     "site_name": "eBird",
@@ -33,7 +33,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 107,
     "left_pct": 70.597,
-    "top_pct": 50.939,
+    "top_pct": 50.488,
     "width_pct": 11.104,
     "height_pct": 17.092,
     "site_name": "eBird",
@@ -123,7 +123,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 9,
     "left_pct": 63.673,
-    "top_pct": 69.275,
+    "top_pct": 68.824,
     "width_pct": 11.742,
     "height_pct": 13.787,
     "site_name": "eBird",
@@ -190,24 +190,24 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
-    "common_name": "Dark-eyed Junco",
-    "detections": 3,
-    "left_pct": 29.882,
-    "top_pct": 68.168,
-    "width_pct": 10.466,
-    "height_pct": 11.849,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/daejun"
-  },
-  {
     "common_name": "Great Horned Owl",
-    "detections": 2,
+    "detections": 3,
     "left_pct": 63.992,
     "top_pct": 30.272,
     "width_pct": 11.104,
-    "height_pct": 12.889,
+    "height_pct": 12.439,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
+  },
+  {
+    "common_name": "Dark-eyed Junco",
+    "detections": 3,
+    "left_pct": 29.882,
+    "top_pct": 68.92,
+    "width_pct": 10.466,
+    "height_pct": 10.346,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Pine Siskin",
