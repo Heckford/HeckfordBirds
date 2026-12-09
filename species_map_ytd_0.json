@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32941,
+    "detections": 32942,
     "left_pct": 4.634,
     "top_pct": 26.43,
     "width_pct": 7.006,
@@ -253,7 +253,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 255,
     "left_pct": 80.966,
-    "top_pct": 59.287,
+    "top_pct": 59.286,
     "width_pct": 5.236,
     "height_pct": 5.101,
     "site_name": "eBird",
@@ -445,7 +445,7 @@
     "left_pct": 62.584,
     "top_pct": 14.601,
     "width_pct": 5.236,
-    "height_pct": 6.052,
+    "height_pct": 6.051,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
   },
@@ -482,7 +482,7 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 80,
-    "left_pct": 86.681,
+    "left_pct": 86.682,
     "top_pct": 59.461,
     "width_pct": 7.006,
     "height_pct": 4.751,
@@ -743,7 +743,7 @@
     "common_name": "Merlin",
     "detections": 24,
     "left_pct": 54.01,
-    "top_pct": 27.965,
+    "top_pct": 27.964,
     "width_pct": 2.286,
     "height_pct": 5.651,
     "site_name": "eBird",
