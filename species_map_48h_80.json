@@ -188,15 +188,5 @@
     "height_pct": 12.051,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
-  },
-  {
-    "common_name": "Vesper Bats",
-    "detections": 1,
-    "left_pct": 55.251,
-    "top_pct": 52.557,
-    "width_pct": 9.013,
-    "height_pct": 9.732,
-    "site_name": "iNaturalist",
-    "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
   }
 ]

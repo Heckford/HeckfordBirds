@@ -270,22 +270,12 @@
     "target_url": "https://ebird.org/species/brdowl"
   },
   {
-    "common_name": "Vesper Bats",
-    "detections": 1,
-    "left_pct": 84.654,
-    "top_pct": 57.247,
-    "width_pct": 7.895,
-    "height_pct": 8.525,
-    "site_name": "iNaturalist",
-    "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
-  },
-  {
     "common_name": "Golden-crowned Sparrow",
     "detections": 1,
     "left_pct": 35.563,
-    "top_pct": 82.628,
+    "top_pct": 82.986,
     "width_pct": 14.898,
-    "height_pct": 11.18,
+    "height_pct": 10.465,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   }

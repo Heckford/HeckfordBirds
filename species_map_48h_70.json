@@ -248,15 +248,5 @@
     "height_pct": 12.034,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
-  },
-  {
-    "common_name": "Vesper Bats",
-    "detections": 1,
-    "left_pct": 83.625,
-    "top_pct": 43.915,
-    "width_pct": 7.647,
-    "height_pct": 8.258,
-    "site_name": "iNaturalist",
-    "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
   }
 ]
