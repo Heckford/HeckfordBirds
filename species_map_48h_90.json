@@ -82,7 +82,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 6,
-    "left_pct": 27.793,
+    "left_pct": 21.454,
     "top_pct": 74.704,
     "width_pct": 10.694,
     "height_pct": 17.085,
@@ -90,12 +90,22 @@
     "target_url": "https://ebird.org/species/pinsis"
   },
   {
+    "common_name": "Song Sparrow",
+    "detections": 2,
+    "left_pct": 33.269,
+    "top_pct": 75.557,
+    "width_pct": 11.556,
+    "height_pct": 15.379,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 2,
-    "left_pct": 39.608,
-    "top_pct": 75.363,
+    "left_pct": 45.947,
+    "top_pct": 75.872,
     "width_pct": 13.281,
-    "height_pct": 15.768,
+    "height_pct": 14.75,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   }
