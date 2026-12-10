@@ -1,28 +1,28 @@
 [
   {
-    "common_name": "Anna's Hummingbird",
-    "detections": 66,
-    "left_pct": 59.786,
-    "top_pct": 42.368,
-    "width_pct": 13.708,
-    "height_pct": 22.993,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
-  },
-  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 66,
-    "left_pct": 21.449,
-    "top_pct": 17.781,
+    "left_pct": 21.42,
+    "top_pct": 18.781,
     "width_pct": 16.534,
-    "height_pct": 21.143,
+    "height_pct": 19.144,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 62,
+    "left_pct": 59.758,
+    "top_pct": 44.72,
+    "width_pct": 13.764,
+    "height_pct": 18.29,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Hairy Woodpecker",
     "detections": 52,
-    "left_pct": 74.413,
+    "left_pct": 74.441,
     "top_pct": 41.353,
     "width_pct": 12.295,
     "height_pct": 25.024,
@@ -32,7 +32,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 41,
-    "left_pct": 38.901,
+    "left_pct": 38.873,
     "top_pct": 17.442,
     "width_pct": 9.902,
     "height_pct": 21.822,
@@ -42,7 +42,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 29,
-    "left_pct": 15.413,
+    "left_pct": 15.384,
     "top_pct": 43.759,
     "width_pct": 18.654,
     "height_pct": 15.779,
@@ -52,7 +52,7 @@
   {
     "common_name": "Common Raven",
     "detections": 27,
-    "left_pct": 34.985,
+    "left_pct": 34.957,
     "top_pct": 40.642,
     "width_pct": 9.468,
     "height_pct": 22.012,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 27,
-    "left_pct": 45.372,
-    "top_pct": 41.768,
+    "detections": 24,
+    "left_pct": 45.344,
+    "top_pct": 41.977,
     "width_pct": 9.468,
-    "height_pct": 19.761,
+    "height_pct": 19.343,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -82,7 +82,7 @@
   {
     "common_name": "Red-breasted Nuthatch",
     "detections": 9,
-    "left_pct": 13.293,
+    "left_pct": 13.265,
     "top_pct": 65.34,
     "width_pct": 15.828,
     "height_pct": 13.026,
@@ -93,7 +93,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 8,
     "left_pct": 60.14,
-    "top_pct": 68.934,
+    "top_pct": 67.754,
     "width_pct": 13.001,
     "height_pct": 11.868,
     "site_name": "eBird",
@@ -102,7 +102,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 8,
-    "left_pct": 30.039,
+    "left_pct": 30.011,
     "top_pct": 64.032,
     "width_pct": 10.881,
     "height_pct": 15.64,
@@ -112,7 +112,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 4,
-    "left_pct": 41.839,
+    "left_pct": 41.811,
     "top_pct": 65.945,
     "width_pct": 15.121,
     "height_pct": 11.816,
@@ -122,7 +122,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 4,
-    "left_pct": 20.678,
+    "left_pct": 21.037,
     "top_pct": 81.05,
     "width_pct": 11.588,
     "height_pct": 12.47,
@@ -130,29 +130,29 @@
     "target_url": "https://ebird.org/species/daejun"
   },
   {
-    "common_name": "Bushtit",
-    "detections": 2,
-    "left_pct": 33.185,
-    "top_pct": 81.594,
-    "width_pct": 6.709,
-    "height_pct": 11.382,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/bushti"
-  },
-  {
     "common_name": "Downy Woodpecker",
     "detections": 1,
     "left_pct": 74.059,
-    "top_pct": 67.754,
+    "top_pct": 68.144,
     "width_pct": 12.295,
-    "height_pct": 14.228,
+    "height_pct": 11.088,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dowwoo"
   },
   {
+    "common_name": "Bushtit",
+    "detections": 1,
+    "left_pct": 33.544,
+    "top_pct": 81.323,
+    "width_pct": 5.935,
+    "height_pct": 11.924,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/bushti"
+  },
+  {
     "common_name": "Pine Siskin",
     "detections": 1,
-    "left_pct": 40.813,
+    "left_pct": 40.397,
     "top_pct": 81.327,
     "width_pct": 8.762,
     "height_pct": 11.916,
