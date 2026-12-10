@@ -260,12 +260,22 @@
     "target_url": "https://ebird.org/species/gnwtea"
   },
   {
+    "common_name": "Hermit Thrush",
+    "detections": 7,
+    "left_pct": 21.821,
+    "top_pct": 61.298,
+    "width_pct": 7.002,
+    "height_pct": 8.297,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/herthr"
+  },
+  {
     "common_name": "Downy Woodpecker",
     "detections": 7,
     "left_pct": 73.402,
     "top_pct": 78.374,
     "width_pct": 8.426,
-    "height_pct": 9.608,
+    "height_pct": 7.548,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dowwoo"
   },
@@ -273,21 +283,11 @@
     "common_name": "Cooper's Hawk",
     "detections": 6,
     "left_pct": 57.767,
-    "top_pct": 17.332,
+    "top_pct": 16.956,
     "width_pct": 7.002,
-    "height_pct": 8.574,
+    "height_pct": 9.325,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/coohaw"
-  },
-  {
-    "common_name": "Hermit Thrush",
-    "detections": 6,
-    "left_pct": 21.821,
-    "top_pct": 61.327,
-    "width_pct": 7.002,
-    "height_pct": 8.239,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/herthr"
   },
   {
     "common_name": "Herring Gull",
@@ -423,7 +423,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 2,
     "left_pct": 82.599,
-    "top_pct": 79.651,
+    "top_pct": 78.621,
     "width_pct": 11.274,
     "height_pct": 7.054,
     "site_name": "eBird",
