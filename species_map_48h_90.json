@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 26,
+    "detections": 23,
     "left_pct": 12.304,
-    "top_pct": 26.546,
+    "top_pct": 26.857,
     "width_pct": 18.59,
-    "height_pct": 20.952,
+    "height_pct": 20.331,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12,
+    "detections": 11,
     "left_pct": 72.284,
-    "top_pct": 50.676,
+    "top_pct": 50.821,
     "width_pct": 15.412,
-    "height_pct": 15.498,
+    "height_pct": 15.209,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
