@@ -61,21 +61,21 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 34,
+    "detections": 31,
     "left_pct": 16.492,
-    "top_pct": 36.927,
+    "top_pct": 37.018,
     "width_pct": 8.252,
-    "height_pct": 15.035,
+    "height_pct": 14.853,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 28,
+    "detections": 22,
     "left_pct": 25.545,
-    "top_pct": 36.753,
+    "top_pct": 36.986,
     "width_pct": 9.483,
-    "height_pct": 15.385,
+    "height_pct": 14.918,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
