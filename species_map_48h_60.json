@@ -52,7 +52,7 @@
   {
     "common_name": "Common Raven",
     "detections": 40,
-    "left_pct": 6.729,
+    "left_pct": 6.768,
     "top_pct": 36.565,
     "width_pct": 8.373,
     "height_pct": 17.499,
@@ -62,7 +62,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 31,
-    "left_pct": 15.914,
+    "left_pct": 15.954,
     "top_pct": 37.701,
     "width_pct": 8.373,
     "height_pct": 15.228,
@@ -72,7 +72,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 22,
-    "left_pct": 25.1,
+    "left_pct": 25.139,
     "top_pct": 37.675,
     "width_pct": 9.623,
     "height_pct": 15.278,
@@ -92,7 +92,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 12,
-    "left_pct": 35.535,
+    "left_pct": 35.575,
     "top_pct": 38.63,
     "width_pct": 10.248,
     "height_pct": 13.369,
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 12,
-    "left_pct": 46.596,
-    "top_pct": 38.834,
-    "width_pct": 6.354,
-    "height_pct": 12.961,
+    "detections": 11,
+    "left_pct": 46.635,
+    "top_pct": 38.895,
+    "width_pct": 6.275,
+    "height_pct": 12.84,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
