@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32956,
+    "detections": 32957,
     "left_pct": 4.634,
     "top_pct": 26.428,
     "width_pct": 7.006,
@@ -22,7 +22,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 12109,
-    "left_pct": 20.491,
+    "left_pct": 20.49,
     "top_pct": 25.659,
     "width_pct": 4.351,
     "height_pct": 8.557,
@@ -583,7 +583,7 @@
     "common_name": "Fox Sparrow",
     "detections": 53,
     "left_pct": 24.584,
-    "top_pct": 56.075,
+    "top_pct": 56.074,
     "width_pct": 3.761,
     "height_pct": 4.999,
     "site_name": "eBird",
@@ -833,7 +833,7 @@
     "common_name": "Marsh Wren",
     "detections": 12,
     "left_pct": 18.13,
-    "top_pct": 62.428,
+    "top_pct": 62.427,
     "width_pct": 3.466,
     "height_pct": 4.202,
     "site_name": "eBird",
