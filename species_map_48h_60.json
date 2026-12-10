@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 75,
+    "detections": 74,
     "left_pct": 34.673,
-    "top_pct": 19.229,
+    "top_pct": 19.241,
     "width_pct": 16.741,
-    "height_pct": 13.614,
+    "height_pct": 13.589,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
