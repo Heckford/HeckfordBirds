@@ -412,7 +412,7 @@
   {
     "common_name": "House Finch",
     "detections": 111,
-    "left_pct": 5.588,
+    "left_pct": 5.587,
     "top_pct": 49.751,
     "width_pct": 3.761,
     "height_pct": 5.062,
@@ -432,7 +432,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 104,
-    "left_pct": 17.314,
+    "left_pct": 17.313,
     "top_pct": 49.451,
     "width_pct": 6.416,
     "height_pct": 5.661,
@@ -451,11 +451,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 93,
-    "left_pct": 24.21,
-    "top_pct": 49.936,
-    "width_pct": 2.738,
-    "height_pct": 4.692,
+    "detections": 94,
+    "left_pct": 24.209,
+    "top_pct": 49.935,
+    "width_pct": 2.74,
+    "height_pct": 4.693,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -502,7 +502,7 @@
   {
     "common_name": "Red-eyed Vireo",
     "detections": 73,
-    "left_pct": 34.913,
+    "left_pct": 34.914,
     "top_pct": 49.721,
     "width_pct": 4.646,
     "height_pct": 5.122,
@@ -512,7 +512,7 @@
   {
     "common_name": "Swainson's Thrush",
     "detections": 67,
-    "left_pct": 40.039,
+    "left_pct": 40.04,
     "top_pct": 49.954,
     "width_pct": 5.531,
     "height_pct": 4.657,
