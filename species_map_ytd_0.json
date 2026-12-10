@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 32966,
+    "detections": 32967,
     "left_pct": 4.634,
     "top_pct": 26.428,
     "width_pct": 7.006,
@@ -75,7 +75,7 @@
     "left_pct": 37.047,
     "top_pct": 26.472,
     "width_pct": 4.941,
-    "height_pct": 6.932,
+    "height_pct": 6.931,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2510,
+    "detections": 2512,
     "left_pct": 87.714,
     "top_pct": 51.299,
     "width_pct": 5.531,
@@ -142,7 +142,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 1485,
-    "left_pct": 16.453,
+    "left_pct": 16.452,
     "top_pct": 34.935,
     "width_pct": 4.351,
     "height_pct": 7.416,
@@ -191,11 +191,11 @@
   },
   {
     "common_name": "Pine Siskin",
-    "detections": 465,
+    "detections": 474,
     "left_pct": 30.945,
-    "top_pct": 35.807,
+    "top_pct": 35.804,
     "width_pct": 3.761,
-    "height_pct": 5.672,
+    "height_pct": 5.678,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
   },
@@ -772,7 +772,7 @@
   {
     "common_name": "Marbled Murrelet",
     "detections": 17,
-    "left_pct": 64.983,
+    "left_pct": 64.984,
     "top_pct": 51.431,
     "width_pct": 5.236,
     "height_pct": 4.386,

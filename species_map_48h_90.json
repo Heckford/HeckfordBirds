@@ -3,7 +3,7 @@
     "common_name": "Pacific Wren",
     "detections": 19,
     "left_pct": 27.804,
-    "top_pct": 24.751,
+    "top_pct": 23.265,
     "width_pct": 13.468,
     "height_pct": 27.722,
     "site_name": "eBird",
@@ -13,7 +13,7 @@
     "common_name": "Common Raven",
     "detections": 17,
     "left_pct": 42.356,
-    "top_pct": 23.597,
+    "top_pct": 22.111,
     "width_pct": 11.169,
     "height_pct": 30.029,
     "site_name": "eBird",
@@ -22,7 +22,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 16,
-    "left_pct": 57.276,
+    "left_pct": 61.128,
     "top_pct": 46.155,
     "width_pct": 14.503,
     "height_pct": 29.448,
@@ -32,7 +32,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 8,
-    "left_pct": 56.859,
+    "left_pct": 60.711,
     "top_pct": 77.229,
     "width_pct": 15.337,
     "height_pct": 15.554,
@@ -42,8 +42,8 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 7,
-    "left_pct": 29.662,
-    "top_pct": 55.252,
+    "left_pct": 23.952,
+    "top_pct": 54.76,
     "width_pct": 22.005,
     "height_pct": 16.562,
     "site_name": "eBird",
@@ -52,7 +52,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 6,
-    "left_pct": 59.366,
+    "left_pct": 63.218,
     "top_pct": 18.509,
     "width_pct": 10.323,
     "height_pct": 17.487,
@@ -60,12 +60,22 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
+    "common_name": "Pine Siskin",
+    "detections": 6,
+    "left_pct": 47.041,
+    "top_pct": 53.765,
+    "width_pct": 10.336,
+    "height_pct": 18.551,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pinsis"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 2,
     "left_pct": 34.246,
-    "top_pct": 73.439,
+    "top_pct": 73.942,
     "width_pct": 12.836,
-    "height_pct": 14.256,
+    "height_pct": 15.24,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   }
