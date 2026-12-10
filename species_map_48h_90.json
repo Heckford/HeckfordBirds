@@ -2,101 +2,101 @@
   {
     "common_name": "Pacific Wren",
     "detections": 42,
-    "left_pct": 24.175,
+    "left_pct": 26.371,
     "top_pct": 18.468,
     "width_pct": 13.389,
     "height_pct": 27.559,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Pacific%20Wren"
+    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 34,
-    "left_pct": 38.641,
+    "left_pct": 40.837,
     "top_pct": 20.551,
     "width_pct": 14.23,
     "height_pct": 23.395,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Steller%27s%20Jay"
+    "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 31,
-    "left_pct": 53.949,
-    "top_pct": 22.231,
+    "left_pct": 23.691,
+    "top_pct": 50.809,
     "width_pct": 21.876,
     "height_pct": 20.035,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Chestnut-backed%20Chickadee"
+    "target_url": "https://ebird.org/species/chbchi"
   },
   {
     "common_name": "Common Raven",
     "detections": 22,
-    "left_pct": 28.538,
+    "left_pct": 46.644,
     "top_pct": 47.644,
     "width_pct": 11.104,
     "height_pct": 26.365,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Common%20Raven"
+    "target_url": "https://ebird.org/species/comrav"
   },
   {
     "common_name": "Belted Kingfisher",
     "detections": 18,
-    "left_pct": 40.719,
-    "top_pct": 48.895,
+    "left_pct": 66.324,
+    "top_pct": 44.873,
     "width_pct": 15.247,
     "height_pct": 23.864,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Belted%20Kingfisher"
+    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Hairy Woodpecker",
     "detections": 16,
-    "left_pct": 57.043,
-    "top_pct": 50.236,
+    "left_pct": 66.739,
+    "top_pct": 70.352,
     "width_pct": 14.418,
     "height_pct": 21.181,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Hairy%20Woodpecker"
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 12,
-    "left_pct": 22.448,
+    "left_pct": 18.429,
     "top_pct": 75.625,
     "width_pct": 19.39,
     "height_pct": 17.186,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Golden-crowned%20Kinglet"
+    "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Bald Eagle",
     "detections": 7,
-    "left_pct": 42.915,
-    "top_pct": 76.065,
+    "left_pct": 69.225,
+    "top_pct": 18.468,
     "width_pct": 9.447,
     "height_pct": 16.306,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Bald%20Eagle"
+    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Pine Siskin",
     "detections": 6,
-    "left_pct": 53.439,
+    "left_pct": 38.896,
     "top_pct": 75.844,
     "width_pct": 10.275,
     "height_pct": 16.749,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Pine%20Siskin"
+    "target_url": "https://ebird.org/species/pinsis"
   },
   {
     "common_name": "Spotted Towhee",
     "detections": 2,
-    "left_pct": 64.791,
+    "left_pct": 50.249,
     "top_pct": 76.643,
     "width_pct": 12.761,
     "height_pct": 15.15,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/explore?q=Spotted%20Towhee"
+    "target_url": "https://ebird.org/species/spotow"
   }
 ]
