@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 33336,
+    "detections": 33337,
     "left_pct": 4.887,
     "top_pct": 26.59,
     "width_pct": 6.967,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 26646,
+    "detections": 26648,
     "left_pct": 12.331,
     "top_pct": 26.016,
     "width_pct": 7.847,
-    "height_pct": 8.129,
+    "height_pct": 8.13,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -51,21 +51,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 8274,
+    "detections": 8280,
     "left_pct": 32.609,
     "top_pct": 26.362,
     "width_pct": 4.034,
-    "height_pct": 7.437,
+    "height_pct": 7.438,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6006,
+    "detections": 6020,
     "left_pct": 81.234,
     "top_pct": 50.045,
     "width_pct": 5.794,
-    "height_pct": 6.953,
+    "height_pct": 6.954,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -81,7 +81,7 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 3485,
+    "detections": 3487,
     "left_pct": 42.51,
     "top_pct": 26.648,
     "width_pct": 4.034,
@@ -903,7 +903,7 @@
     "common_name": "Solitary Sandpiper",
     "detections": 8,
     "left_pct": 58.938,
-    "top_pct": 57.638,
+    "top_pct": 57.637,
     "width_pct": 5.794,
     "height_pct": 4.614,
     "site_name": "eBird",

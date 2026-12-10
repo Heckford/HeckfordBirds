@@ -21,18 +21,18 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 94,
-    "left_pct": 4.592,
-    "top_pct": 46.91,
-    "width_pct": 13.76,
-    "height_pct": 24.473,
+    "detections": 103,
+    "left_pct": 4.456,
+    "top_pct": 46.714,
+    "width_pct": 14.032,
+    "height_pct": 24.866,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Pacific Wren",
     "detections": 52,
-    "left_pct": 19.475,
+    "left_pct": 19.611,
     "top_pct": 49.222,
     "width_pct": 13.309,
     "height_pct": 19.849,
@@ -42,7 +42,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 42,
-    "left_pct": 33.907,
+    "left_pct": 34.043,
     "top_pct": 46.168,
     "width_pct": 12.438,
     "height_pct": 25.958,
@@ -51,18 +51,18 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 28,
-    "left_pct": 47.468,
-    "top_pct": 47.127,
+    "detections": 29,
+    "left_pct": 47.604,
+    "top_pct": 47.063,
     "width_pct": 11.575,
-    "height_pct": 24.038,
+    "height_pct": 24.168,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
   {
     "common_name": "Hairy Woodpecker",
     "detections": 24,
-    "left_pct": 62.93,
+    "left_pct": 63.066,
     "top_pct": 47.595,
     "width_pct": 15.03,
     "height_pct": 23.461,
@@ -72,7 +72,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 21,
-    "left_pct": 73.531,
+    "left_pct": 73.667,
     "top_pct": 18.764,
     "width_pct": 10.844,
     "height_pct": 18.304,
@@ -82,7 +82,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 19,
-    "left_pct": 79.082,
+    "left_pct": 79.218,
     "top_pct": 48.525,
     "width_pct": 15.894,
     "height_pct": 21.601,
@@ -112,7 +112,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 7,
-    "left_pct": 62.498,
+    "left_pct": 62.634,
     "top_pct": 72.741,
     "width_pct": 16.757,
     "height_pct": 14.9,
@@ -132,7 +132,7 @@
   {
     "common_name": "Downy Woodpecker",
     "detections": 1,
-    "left_pct": 80.378,
+    "left_pct": 80.514,
     "top_pct": 73.413,
     "width_pct": 15.03,
     "height_pct": 13.555,
