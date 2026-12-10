@@ -132,7 +132,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 4,
-    "left_pct": 21.442,
+    "left_pct": 21.787,
     "top_pct": 79.689,
     "width_pct": 11.293,
     "height_pct": 13.936,
@@ -141,11 +141,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 4,
-    "left_pct": 33.63,
-    "top_pct": 79.896,
-    "width_pct": 6.506,
-    "height_pct": 13.523,
+    "detections": 2,
+    "left_pct": 33.975,
+    "top_pct": 80.424,
+    "width_pct": 5.816,
+    "height_pct": 12.466,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -162,7 +162,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 1,
-    "left_pct": 41.031,
+    "left_pct": 40.686,
     "top_pct": 80.949,
     "width_pct": 8.538,
     "height_pct": 11.417,
