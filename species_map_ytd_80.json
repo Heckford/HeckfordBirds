@@ -61,21 +61,21 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 1115,
+    "detections": 1120,
     "left_pct": 88.573,
-    "top_pct": 54.57,
+    "top_pct": 54.567,
     "width_pct": 7.372,
-    "height_pct": 11.447,
+    "height_pct": 11.452,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 1019,
+    "detections": 1020,
     "left_pct": 38.609,
     "top_pct": 24.516,
     "width_pct": 6.957,
-    "height_pct": 10.116,
+    "height_pct": 10.117,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 294,
+    "detections": 295,
     "left_pct": 19.696,
-    "top_pct": 36.54,
+    "top_pct": 36.539,
     "width_pct": 6.126,
-    "height_pct": 8.413,
+    "height_pct": 8.415,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
