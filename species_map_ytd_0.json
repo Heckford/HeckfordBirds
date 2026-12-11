@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 33399,
+    "detections": 33401,
     "left_pct": 5.644,
     "top_pct": 26.372,
     "width_pct": 7.029,
@@ -51,21 +51,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 8707,
+    "detections": 8766,
     "left_pct": 33.612,
-    "top_pct": 26.124,
+    "top_pct": 26.122,
     "width_pct": 4.069,
-    "height_pct": 7.539,
+    "height_pct": 7.544,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6262,
+    "detections": 6265,
     "left_pct": 80.353,
     "top_pct": 50.374,
     "width_pct": 5.845,
-    "height_pct": 7.039,
+    "height_pct": 7.04,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -155,7 +155,7 @@
     "left_pct": 22.347,
     "top_pct": 35.59,
     "width_pct": 4.365,
-    "height_pct": 6.064,
+    "height_pct": 6.063,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cedwax"
   },
@@ -221,11 +221,11 @@
   },
   {
     "common_name": "Canada Goose",
-    "detections": 335,
+    "detections": 336,
     "left_pct": 72.14,
     "top_pct": 15.048,
     "width_pct": 4.069,
-    "height_pct": 5.81,
+    "height_pct": 5.811,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
   },
@@ -942,7 +942,7 @@
   {
     "common_name": "MacGillivray's Warbler",
     "detections": 6,
-    "left_pct": 7.18,
+    "left_pct": 7.179,
     "top_pct": 67.99,
     "width_pct": 7.029,
     "height_pct": 4.493,
@@ -1092,7 +1092,7 @@
   {
     "common_name": "Eastern Kingbird",
     "detections": 3,
-    "left_pct": 25.511,
+    "left_pct": 25.51,
     "top_pct": 73.805,
     "width_pct": 5.253,
     "height_pct": 4.415,
@@ -1113,7 +1113,7 @@
     "common_name": "Common Redpoll",
     "detections": 2,
     "left_pct": 31.245,
-    "top_pct": 73.83,
+    "top_pct": 73.829,
     "width_pct": 4.661,
     "height_pct": 4.367,
     "site_name": "eBird",
