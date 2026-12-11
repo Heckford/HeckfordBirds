@@ -208,5 +208,15 @@
     "height_pct": 9.851,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bkbmag1"
+  },
+  {
+    "common_name": "Vesper Bats",
+    "detections": 1,
+    "left_pct": 83.986,
+    "top_pct": 36.697,
+    "width_pct": 8.242,
+    "height_pct": 8.9,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
   }
 ]

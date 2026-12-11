@@ -241,11 +241,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 46,
+    "detections": 47,
     "left_pct": 29.157,
-    "top_pct": 47.439,
+    "top_pct": 47.435,
     "width_pct": 5.512,
-    "height_pct": 6.956,
+    "height_pct": 6.964,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
@@ -321,11 +321,11 @@
   },
   {
     "common_name": "Vesper Bats",
-    "detections": 23,
+    "detections": 24,
     "left_pct": 59.073,
-    "top_pct": 81.408,
+    "top_pct": 81.404,
     "width_pct": 4.764,
-    "height_pct": 5.221,
+    "height_pct": 5.228,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
   },
