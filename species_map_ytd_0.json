@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 27047,
+    "detections": 27048,
     "left_pct": 13.153,
     "top_pct": 25.745,
     "width_pct": 7.917,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 8894,
+    "detections": 8944,
     "left_pct": 33.612,
-    "top_pct": 26.387,
+    "top_pct": 26.385,
     "width_pct": 4.07,
-    "height_pct": 6.927,
+    "height_pct": 6.93,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6481,
+    "detections": 6496,
     "left_pct": 80.354,
-    "top_pct": 50.367,
+    "top_pct": 50.366,
     "width_pct": 5.845,
-    "height_pct": 7.06,
+    "height_pct": 7.061,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
