@@ -140,24 +140,24 @@
     "target_url": "https://ebird.org/species/brncre"
   },
   {
-    "common_name": "Cedar Waxwing",
-    "detections": 4,
-    "left_pct": 27.957,
-    "top_pct": 55.97,
-    "width_pct": 7.596,
-    "height_pct": 9.767,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/cedwax"
-  },
-  {
     "common_name": "Savannah Sparrow",
-    "detections": 4,
-    "left_pct": 36.238,
-    "top_pct": 55.843,
+    "detections": 5,
+    "left_pct": 27.957,
+    "top_pct": 56.024,
     "width_pct": 9.178,
-    "height_pct": 10.021,
+    "height_pct": 9.659,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
+  },
+  {
+    "common_name": "Cedar Waxwing",
+    "detections": 4,
+    "left_pct": 37.82,
+    "top_pct": 55.972,
+    "width_pct": 7.596,
+    "height_pct": 9.762,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/cedwax"
   },
   {
     "common_name": "Bushtit",
