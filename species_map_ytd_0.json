@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 26805,
+    "detections": 26810,
     "left_pct": 13.154,
     "top_pct": 25.791,
     "width_pct": 7.917,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6142,
+    "detections": 6170,
     "left_pct": 80.353,
-    "top_pct": 50.381,
+    "top_pct": 50.379,
     "width_pct": 5.845,
-    "height_pct": 7.027,
+    "height_pct": 7.03,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3480,
+    "detections": 3481,
     "left_pct": 7.808,
     "top_pct": 35.729,
     "width_pct": 4.069,
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 2987,
+    "detections": 2994,
     "left_pct": 12.358,
-    "top_pct": 35.352,
+    "top_pct": 35.351,
     "width_pct": 4.661,
-    "height_pct": 6.541,
+    "height_pct": 6.542,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
