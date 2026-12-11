@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Red-breasted Nuthatch",
-    "detections": 1264,
+    "detections": 1265,
     "left_pct": 6.19,
     "top_pct": 35.306,
     "width_pct": 8.064,
-    "height_pct": 7.825,
+    "height_pct": 7.826,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
   },
