@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 378,
-    "left_pct": 6.068,
+    "left_pct": 6.072,
     "top_pct": 18.106,
     "width_pct": 17.323,
     "height_pct": 16.96,
@@ -12,7 +12,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 325,
-    "left_pct": 24.244,
+    "left_pct": 24.248,
     "top_pct": 17.018,
     "width_pct": 15.354,
     "height_pct": 19.136,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 246,
-    "left_pct": 40.451,
-    "top_pct": 17.184,
-    "width_pct": 10.6,
-    "height_pct": 18.804,
+    "detections": 245,
+    "left_pct": 40.455,
+    "top_pct": 17.19,
+    "width_pct": 10.592,
+    "height_pct": 18.792,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -42,7 +42,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 51,
-    "left_pct": 53.676,
+    "left_pct": 53.672,
     "top_pct": 50.215,
     "width_pct": 12.73,
     "height_pct": 15.775,
@@ -72,7 +72,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 23,
-    "left_pct": 62.764,
+    "left_pct": 62.76,
     "top_pct": 17.018,
     "width_pct": 7.48,
     "height_pct": 12.955,
@@ -102,7 +102,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 14,
-    "left_pct": 67.259,
+    "left_pct": 67.255,
     "top_pct": 50.79,
     "width_pct": 12.074,
     "height_pct": 14.625,
@@ -122,7 +122,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 12,
-    "left_pct": 54.66,
+    "left_pct": 54.656,
     "top_pct": 67.27,
     "width_pct": 11.417,
     "height_pct": 15.082,
@@ -152,7 +152,7 @@
   {
     "common_name": "Barred Owl",
     "detections": 2,
-    "left_pct": 62.764,
+    "left_pct": 62.76,
     "top_pct": 31.253,
     "width_pct": 7.48,
     "height_pct": 10.965,
@@ -162,7 +162,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 1,
-    "left_pct": 81.859,
+    "left_pct": 81.854,
     "top_pct": 17.018,
     "width_pct": 12.074,
     "height_pct": 10.094,
@@ -192,7 +192,7 @@
   {
     "common_name": "Downy Woodpecker",
     "detections": 1,
-    "left_pct": 66.931,
+    "left_pct": 66.926,
     "top_pct": 69.662,
     "width_pct": 11.417,
     "height_pct": 10.297,
@@ -222,7 +222,7 @@
   {
     "common_name": "Vesper Bats",
     "detections": 1,
-    "left_pct": 83.827,
+    "left_pct": 83.823,
     "top_pct": 35.109,
     "width_pct": 8.137,
     "height_pct": 8.786,
