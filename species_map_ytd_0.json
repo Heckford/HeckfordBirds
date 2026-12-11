@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 26798,
+    "detections": 26804,
     "left_pct": 13.154,
     "top_pct": 25.792,
     "width_pct": 7.917,
@@ -51,21 +51,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 8369,
+    "detections": 8389,
     "left_pct": 33.612,
     "top_pct": 26.139,
     "width_pct": 4.069,
-    "height_pct": 7.51,
+    "height_pct": 7.512,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6092,
+    "detections": 6137,
     "left_pct": 80.353,
-    "top_pct": 50.383,
+    "top_pct": 50.38,
     "width_pct": 5.845,
-    "height_pct": 7.022,
+    "height_pct": 7.027,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -91,17 +91,17 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3475,
+    "detections": 3480,
     "left_pct": 7.808,
     "top_pct": 35.73,
     "width_pct": 4.069,
-    "height_pct": 5.785,
+    "height_pct": 5.786,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 2958,
+    "detections": 2960,
     "left_pct": 12.358,
     "top_pct": 35.355,
     "width_pct": 4.661,
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2524,
+    "detections": 2528,
     "left_pct": 86.68,
     "top_pct": 51.417,
     "width_pct": 5.549,
-    "height_pct": 4.953,
+    "height_pct": 4.954,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
