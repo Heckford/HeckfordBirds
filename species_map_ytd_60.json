@@ -11,21 +11,21 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 7301,
+    "detections": 7303,
     "left_pct": 12.77,
     "top_pct": 23.579,
     "width_pct": 9.696,
-    "height_pct": 9.876,
+    "height_pct": 9.877,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3851,
+    "detections": 3854,
     "left_pct": 74.069,
     "top_pct": 60.147,
     "width_pct": 7.158,
-    "height_pct": 9.155,
+    "height_pct": 9.156,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 441,
+    "detections": 442,
     "left_pct": 21.423,
-    "top_pct": 35.218,
+    "top_pct": 35.217,
     "width_pct": 5.346,
-    "height_pct": 7.221,
+    "height_pct": 7.222,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -241,11 +241,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 78,
+    "detections": 79,
     "left_pct": 18.705,
-    "top_pct": 44.221,
+    "top_pct": 44.219,
     "width_pct": 5.346,
-    "height_pct": 6.83,
+    "height_pct": 6.834,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
