@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 33403,
+    "detections": 33404,
     "left_pct": 5.644,
     "top_pct": 26.372,
     "width_pct": 7.029,
@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6298,
+    "detections": 6302,
     "left_pct": 80.353,
     "top_pct": 50.372,
     "width_pct": 5.845,
@@ -71,7 +71,7 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5138,
+    "detections": 5141,
     "left_pct": 38.163,
     "top_pct": 26.418,
     "width_pct": 4.957,
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3482,
+    "detections": 3485,
     "left_pct": 7.808,
     "top_pct": 35.729,
     "width_pct": 4.069,
@@ -231,11 +231,11 @@
   },
   {
     "common_name": "Herring Gull",
-    "detections": 310,
+    "detections": 317,
     "left_pct": 59.932,
-    "top_pct": 44.978,
+    "top_pct": 44.975,
     "width_pct": 4.069,
-    "height_pct": 5.182,
+    "height_pct": 5.187,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },
@@ -283,7 +283,7 @@
     "common_name": "Ruby-crowned Kinglet",
     "detections": 216,
     "left_pct": 12.71,
-    "top_pct": 43.433,
+    "top_pct": 43.432,
     "width_pct": 6.437,
     "height_pct": 4.94,
     "site_name": "eBird",
@@ -412,7 +412,7 @@
   {
     "common_name": "House Finch",
     "detections": 111,
-    "left_pct": 6.6,
+    "left_pct": 6.599,
     "top_pct": 49.732,
     "width_pct": 3.773,
     "height_pct": 5.076,
@@ -422,7 +422,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 107,
-    "left_pct": 10.854,
+    "left_pct": 10.853,
     "top_pct": 49.464,
     "width_pct": 6.437,
     "height_pct": 5.611,
@@ -432,7 +432,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 17.772,
+    "left_pct": 17.771,
     "top_pct": 49.978,
     "width_pct": 7.029,
     "height_pct": 4.584,
@@ -451,11 +451,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 96,
-    "left_pct": 25.282,
-    "top_pct": 49.915,
-    "width_pct": 2.751,
-    "height_pct": 4.711,
+    "detections": 97,
+    "left_pct": 25.281,
+    "top_pct": 49.914,
+    "width_pct": 2.752,
+    "height_pct": 4.712,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -512,7 +512,7 @@
   {
     "common_name": "Swainson's Thrush",
     "detections": 67,
-    "left_pct": 41.166,
+    "left_pct": 41.167,
     "top_pct": 49.935,
     "width_pct": 5.549,
     "height_pct": 4.67,
@@ -543,7 +543,7 @@
     "common_name": "Yellow-rumped Warbler",
     "detections": 64,
     "left_pct": 6.68,
-    "top_pct": 55.986,
+    "top_pct": 55.985,
     "width_pct": 6.733,
     "height_pct": 5.125,
     "site_name": "eBird",
@@ -583,7 +583,7 @@
     "common_name": "Fox Sparrow",
     "detections": 53,
     "left_pct": 25.658,
-    "top_pct": 56.042,
+    "top_pct": 56.041,
     "width_pct": 3.773,
     "height_pct": 5.013,
     "site_name": "eBird",
