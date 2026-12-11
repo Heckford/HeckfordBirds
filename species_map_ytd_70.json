@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2600,
+    "detections": 2601,
     "left_pct": 80.746,
     "top_pct": 60.217,
     "width_pct": 7.38,
@@ -141,11 +141,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 186,
+    "detections": 189,
     "left_pct": 33.15,
-    "top_pct": 37.202,
+    "top_pct": 37.197,
     "width_pct": 5.512,
-    "height_pct": 8.891,
+    "height_pct": 8.901,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },

@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 33404,
+    "detections": 33405,
     "left_pct": 5.644,
     "top_pct": 26.33,
     "width_pct": 7.029,
@@ -15,7 +15,7 @@
     "left_pct": 13.154,
     "top_pct": 25.749,
     "width_pct": 7.917,
-    "height_pct": 8.207,
+    "height_pct": 8.206,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6354,
+    "detections": 6378,
     "left_pct": 80.353,
-    "top_pct": 50.37,
+    "top_pct": 50.368,
     "width_pct": 5.845,
-    "height_pct": 7.049,
+    "height_pct": 7.051,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3508,
+    "detections": 3524,
     "left_pct": 43.601,
-    "top_pct": 26.44,
+    "top_pct": 26.439,
     "width_pct": 4.069,
-    "height_pct": 6.824,
+    "height_pct": 6.827,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -141,11 +141,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 1494,
+    "detections": 1496,
     "left_pct": 17.501,
-    "top_pct": 34.904,
+    "top_pct": 34.903,
     "width_pct": 4.365,
-    "height_pct": 7.437,
+    "height_pct": 7.438,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
@@ -783,7 +783,7 @@
     "common_name": "Brewer's Blackbird",
     "detections": 17,
     "left_pct": 7.124,
-    "top_pct": 62.286,
+    "top_pct": 62.285,
     "width_pct": 5.845,
     "height_pct": 4.557,
     "site_name": "eBird",
@@ -1003,7 +1003,7 @@
     "common_name": "Mountain Chickadee",
     "detections": 4,
     "left_pct": 31.3,
-    "top_pct": 68.105,
+    "top_pct": 68.104,
     "width_pct": 5.845,
     "height_pct": 4.348,
     "site_name": "eBird",
