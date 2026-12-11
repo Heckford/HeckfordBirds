@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 738,
+    "detections": 739,
     "left_pct": 74.182,
-    "top_pct": 65.907,
+    "top_pct": 65.906,
     "width_pct": 9.411,
-    "height_pct": 11.601,
+    "height_pct": 11.603,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },

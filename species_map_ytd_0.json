@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6459,
+    "detections": 6481,
     "left_pct": 80.354,
-    "top_pct": 50.368,
+    "top_pct": 50.367,
     "width_pct": 5.845,
-    "height_pct": 7.058,
+    "height_pct": 7.06,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3015,
+    "detections": 3016,
     "left_pct": 12.357,
     "top_pct": 35.348,
     "width_pct": 4.662,
-    "height_pct": 6.544,
+    "height_pct": 6.545,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -422,7 +422,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 108,
-    "left_pct": 10.847,
+    "left_pct": 10.846,
     "top_pct": 49.504,
     "width_pct": 6.437,
     "height_pct": 5.613,
@@ -451,11 +451,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 103,
-    "left_pct": 25.276,
-    "top_pct": 49.949,
-    "width_pct": 2.762,
-    "height_pct": 4.723,
+    "detections": 104,
+    "left_pct": 25.275,
+    "top_pct": 49.948,
+    "width_pct": 2.763,
+    "height_pct": 4.724,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -472,7 +472,7 @@
   {
     "common_name": "White-throated Sparrow",
     "detections": 91,
-    "left_pct": 28.518,
+    "left_pct": 28.519,
     "top_pct": 49.929,
     "width_pct": 7.029,
     "height_pct": 4.762,
@@ -512,7 +512,7 @@
   {
     "common_name": "Swainson's Thrush",
     "detections": 67,
-    "left_pct": 41.171,
+    "left_pct": 41.172,
     "top_pct": 49.975,
     "width_pct": 5.549,
     "height_pct": 4.67,
