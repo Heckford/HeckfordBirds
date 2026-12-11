@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 26810,
+    "detections": 26832,
     "left_pct": 13.154,
-    "top_pct": 25.791,
+    "top_pct": 25.79,
     "width_pct": 7.917,
-    "height_pct": 8.205,
+    "height_pct": 8.206,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -51,21 +51,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 8526,
+    "detections": 8616,
     "left_pct": 33.612,
-    "top_pct": 26.132,
+    "top_pct": 26.128,
     "width_pct": 4.069,
-    "height_pct": 7.524,
+    "height_pct": 7.531,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6170,
+    "detections": 6201,
     "left_pct": 80.353,
-    "top_pct": 50.379,
+    "top_pct": 50.378,
     "width_pct": 5.845,
-    "height_pct": 7.03,
+    "height_pct": 7.033,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3481,
+    "detections": 3482,
     "left_pct": 7.808,
     "top_pct": 35.729,
     "width_pct": 4.069,
@@ -271,11 +271,11 @@
   },
   {
     "common_name": "Golden-crowned Sparrow",
-    "detections": 220,
+    "detections": 221,
     "left_pct": 5.2,
     "top_pct": 43.238,
     "width_pct": 7.029,
-    "height_pct": 5.328,
+    "height_pct": 5.33,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
@@ -412,7 +412,7 @@
   {
     "common_name": "House Finch",
     "detections": 111,
-    "left_pct": 6.6,
+    "left_pct": 6.599,
     "top_pct": 49.732,
     "width_pct": 3.774,
     "height_pct": 5.076,
@@ -432,7 +432,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 17.773,
+    "left_pct": 17.772,
     "top_pct": 49.978,
     "width_pct": 7.029,
     "height_pct": 4.584,
@@ -451,11 +451,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 95,
-    "left_pct": 25.283,
-    "top_pct": 49.916,
-    "width_pct": 2.749,
-    "height_pct": 4.709,
+    "detections": 96,
+    "left_pct": 25.282,
+    "top_pct": 49.915,
+    "width_pct": 2.751,
+    "height_pct": 4.711,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -512,7 +512,7 @@
   {
     "common_name": "Swainson's Thrush",
     "detections": 67,
-    "left_pct": 41.165,
+    "left_pct": 41.166,
     "top_pct": 49.935,
     "width_pct": 5.549,
     "height_pct": 4.67,
