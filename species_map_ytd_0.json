@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 33401,
+    "detections": 33403,
     "left_pct": 5.644,
     "top_pct": 26.372,
     "width_pct": 7.029,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6265,
+    "detections": 6298,
     "left_pct": 80.353,
-    "top_pct": 50.374,
+    "top_pct": 50.372,
     "width_pct": 5.845,
-    "height_pct": 7.04,
+    "height_pct": 7.043,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -101,7 +101,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3011,
+    "detections": 3012,
     "left_pct": 12.359,
     "top_pct": 35.35,
     "width_pct": 4.661,
@@ -312,7 +312,7 @@
   {
     "common_name": "European Starling",
     "detections": 172,
-    "left_pct": 25.363,
+    "left_pct": 25.362,
     "top_pct": 43.251,
     "width_pct": 5.549,
     "height_pct": 5.303,
@@ -423,7 +423,7 @@
     "common_name": "California Scrub-Jay",
     "detections": 107,
     "left_pct": 10.854,
-    "top_pct": 49.465,
+    "top_pct": 49.464,
     "width_pct": 6.437,
     "height_pct": 5.611,
     "site_name": "eBird",
@@ -465,7 +465,7 @@
     "left_pct": 64.482,
     "top_pct": 45.255,
     "width_pct": 6.141,
-    "height_pct": 4.628,
+    "height_pct": 4.627,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/blkoys"
   },
@@ -482,7 +482,7 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 80,
-    "left_pct": 85.643,
+    "left_pct": 85.644,
     "top_pct": 59.174,
     "width_pct": 7.029,
     "height_pct": 4.765,
@@ -743,7 +743,7 @@
     "common_name": "Black-capped Chickadee",
     "detections": 25,
     "left_pct": 34.759,
-    "top_pct": 56.222,
+    "top_pct": 56.221,
     "width_pct": 7.029,
     "height_pct": 4.654,
     "site_name": "eBird",
@@ -1172,7 +1172,7 @@
   {
     "common_name": "Iceland Gull",
     "detections": 2,
-    "left_pct": 66.527,
+    "left_pct": 66.528,
     "top_pct": 62.987,
     "width_pct": 4.069,
     "height_pct": 4.219,
