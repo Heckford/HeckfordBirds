@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 10441,
+    "detections": 10442,
     "left_pct": 3.531,
     "top_pct": 24.916,
     "width_pct": 8.419,
@@ -15,7 +15,7 @@
     "left_pct": 12.526,
     "top_pct": 24.322,
     "width_pct": 9.482,
-    "height_pct": 9.624,
+    "height_pct": 9.623,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -65,7 +65,7 @@
     "left_pct": 34.902,
     "top_pct": 25.099,
     "width_pct": 4.874,
-    "height_pct": 8.07,
+    "height_pct": 8.069,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -383,7 +383,7 @@
     "common_name": "Dunlin",
     "detections": 22,
     "left_pct": 50.472,
-    "top_pct": 62.814,
+    "top_pct": 62.813,
     "width_pct": 3.021,
     "height_pct": 5.825,
     "site_name": "eBird",
@@ -733,7 +733,7 @@
     "common_name": "Townsend's Solitaire",
     "detections": 3,
     "left_pct": 29.762,
-    "top_pct": 66.901,
+    "top_pct": 66.9,
     "width_pct": 7.71,
     "height_pct": 5.858,
     "site_name": "eBird",
@@ -793,7 +793,7 @@
     "common_name": "Rock Pigeon",
     "detections": 2,
     "left_pct": 92.658,
-    "top_pct": 79.013,
+    "top_pct": 79.012,
     "width_pct": 4.519,
     "height_pct": 5.291,
     "site_name": "eBird",
