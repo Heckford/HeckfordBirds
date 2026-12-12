@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 9223,
+    "detections": 9228,
     "left_pct": 26.327,
     "top_pct": 23.284,
     "width_pct": 4.061,
@@ -61,17 +61,17 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 7216,
+    "detections": 7265,
     "left_pct": 79.968,
-    "top_pct": 49.441,
+    "top_pct": 49.439,
     "width_pct": 5.833,
-    "height_pct": 7.111,
+    "height_pct": 7.116,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5149,
+    "detections": 5152,
     "left_pct": 38.066,
     "top_pct": 23.597,
     "width_pct": 4.947,
@@ -101,7 +101,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3100,
+    "detections": 3102,
     "left_pct": 12.317,
     "top_pct": 32.543,
     "width_pct": 4.652,
