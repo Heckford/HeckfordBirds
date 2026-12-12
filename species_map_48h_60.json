@@ -122,7 +122,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 18,
-    "left_pct": 4.076,
+    "left_pct": 3.77,
     "top_pct": 55.181,
     "width_pct": 8.943,
     "height_pct": 15.02,
@@ -140,24 +140,24 @@
     "target_url": "https://ebird.org/species/norfli"
   },
   {
-    "common_name": "Bushtit",
-    "detections": 10,
-    "left_pct": 13.826,
-    "top_pct": 56.784,
-    "width_pct": 5.618,
-    "height_pct": 11.814,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/bushti"
-  },
-  {
     "common_name": "California Scrub-Jay",
     "detections": 9,
-    "left_pct": 20.251,
-    "top_pct": 56.371,
+    "left_pct": 13.52,
+    "top_pct": 56.458,
     "width_pct": 13.29,
-    "height_pct": 12.641,
+    "height_pct": 12.466,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cowscj1"
+  },
+  {
+    "common_name": "Bushtit",
+    "detections": 9,
+    "left_pct": 27.617,
+    "top_pct": 57.508,
+    "width_pct": 6.23,
+    "height_pct": 10.367,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/bushti"
   },
   {
     "common_name": "Herring Gull",
@@ -172,7 +172,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 4,
-    "left_pct": 34.349,
+    "left_pct": 34.655,
     "top_pct": 57.113,
     "width_pct": 7.701,
     "height_pct": 11.156,
@@ -192,7 +192,7 @@
   {
     "common_name": "Cedar Waxwing",
     "detections": 2,
-    "left_pct": 42.857,
+    "left_pct": 43.163,
     "top_pct": 57.221,
     "width_pct": 8.943,
     "height_pct": 10.941,
