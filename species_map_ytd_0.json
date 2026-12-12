@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 9054,
+    "detections": 9056,
     "left_pct": 26.327,
     "top_pct": 23.257,
     "width_pct": 4.061,
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 7026,
+    "detections": 7035,
     "left_pct": 79.967,
-    "top_pct": 50.256,
+    "top_pct": 50.255,
     "width_pct": 5.833,
-    "height_pct": 7.094,
+    "height_pct": 7.095,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3040,
+    "detections": 3048,
     "left_pct": 12.317,
-    "top_pct": 32.511,
+    "top_pct": 32.51,
     "width_pct": 4.652,
-    "height_pct": 6.533,
+    "height_pct": 6.534,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
