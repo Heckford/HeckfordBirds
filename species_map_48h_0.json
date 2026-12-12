@@ -93,7 +93,7 @@
     "common_name": "Bald Eagle",
     "detections": 48,
     "left_pct": 55.001,
-    "top_pct": 17.023,
+    "top_pct": 17.346,
     "width_pct": 7.105,
     "height_pct": 12.306,
     "site_name": "eBird",
@@ -173,7 +173,7 @@
     "common_name": "Herring Gull",
     "detections": 7,
     "left_pct": 58.336,
-    "top_pct": 50.008,
+    "top_pct": 50.655,
     "width_pct": 8.335,
     "height_pct": 10.667,
     "site_name": "eBird",
@@ -200,6 +200,16 @@
     "target_url": "https://ebird.org/species/savspa"
   },
   {
+    "common_name": "Barred Owl",
+    "detections": 4,
+    "left_pct": 62.914,
+    "top_pct": 17.023,
+    "width_pct": 7.091,
+    "height_pct": 12.953,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
+  },
+  {
     "common_name": "Snow Goose",
     "detections": 3,
     "left_pct": 74.888,
@@ -208,16 +218,6 @@
     "height_pct": 9.597,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/snogoo"
-  },
-  {
-    "common_name": "Barred Owl",
-    "detections": 3,
-    "left_pct": 62.914,
-    "top_pct": 17.94,
-    "width_pct": 7.091,
-    "height_pct": 10.471,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
   },
   {
     "common_name": "Red-breasted Nuthatch",
@@ -253,7 +253,7 @@
     "common_name": "Cooper's Hawk",
     "detections": 1,
     "left_pct": 55.319,
-    "top_pct": 30.874,
+    "top_pct": 31.521,
     "width_pct": 8.957,
     "height_pct": 11.221,
     "site_name": "eBird",
@@ -303,7 +303,7 @@
     "common_name": "Merlin",
     "detections": 1,
     "left_pct": 65.085,
-    "top_pct": 30.541,
+    "top_pct": 31.188,
     "width_pct": 4.603,
     "height_pct": 11.885,
     "site_name": "eBird",
@@ -333,7 +333,7 @@
     "common_name": "Vesper Bats",
     "detections": 1,
     "left_pct": 58.647,
-    "top_pct": 68.256,
+    "top_pct": 68.903,
     "width_pct": 7.713,
     "height_pct": 8.329,
     "site_name": "iNaturalist",
