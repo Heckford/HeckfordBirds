@@ -100,24 +100,24 @@
     "target_url": "https://ebird.org/species/daejun"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 21,
-    "left_pct": 70.764,
-    "top_pct": 61.327,
-    "width_pct": 11.937,
-    "height_pct": 16.091,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Pine Siskin",
     "detections": 21,
     "left_pct": 3.442,
-    "top_pct": 63.581,
+    "top_pct": 63.714,
     "width_pct": 8.507,
-    "height_pct": 13.981,
+    "height_pct": 13.714,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
+  },
+  {
+    "common_name": "Hairy Woodpecker",
+    "detections": 16,
+    "left_pct": 70.764,
+    "top_pct": 61.63,
+    "width_pct": 11.937,
+    "height_pct": 13.802,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Common Raven",
@@ -133,7 +133,7 @@
     "common_name": "Northern Flicker",
     "detections": 13,
     "left_pct": 83.592,
-    "top_pct": 62.168,
+    "top_pct": 61.327,
     "width_pct": 11.937,
     "height_pct": 14.408,
     "site_name": "eBird",

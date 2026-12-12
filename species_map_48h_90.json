@@ -123,31 +123,31 @@
     "common_name": "Northern Flicker",
     "detections": 6,
     "left_pct": 51.618,
-    "top_pct": 61.076,
+    "top_pct": 61.18,
     "width_pct": 12.654,
     "height_pct": 14.65,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 4,
-    "left_pct": 65.218,
-    "top_pct": 61.689,
-    "width_pct": 12.654,
-    "height_pct": 13.425,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Dark-eyed Junco",
     "detections": 4,
     "left_pct": 26.818,
-    "top_pct": 80.05,
+    "top_pct": 79.174,
     "width_pct": 11.927,
-    "height_pct": 11.937,
+    "height_pct": 13.69,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
+  },
+  {
+    "common_name": "Hairy Woodpecker",
+    "detections": 3,
+    "left_pct": 65.218,
+    "top_pct": 61.076,
+    "width_pct": 12.654,
+    "height_pct": 14.858,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Herring Gull",
