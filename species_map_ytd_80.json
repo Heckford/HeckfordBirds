@@ -12,7 +12,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 3662,
-    "left_pct": 15.229,
+    "left_pct": 15.228,
     "top_pct": 23.763,
     "width_pct": 10.045,
     "height_pct": 10.816,
@@ -51,18 +51,18 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1371,
+    "detections": 1372,
     "left_pct": 32.886,
     "top_pct": 24.673,
     "width_pct": 5.864,
-    "height_pct": 8.995,
+    "height_pct": 8.996,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Song Sparrow",
     "detections": 1363,
-    "left_pct": 39.437,
+    "left_pct": 39.438,
     "top_pct": 24.181,
     "width_pct": 5.815,
     "height_pct": 9.979,
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 239,
+    "detections": 240,
     "left_pct": 23.447,
-    "top_pct": 36.086,
+    "top_pct": 36.084,
     "width_pct": 6.238,
-    "height_pct": 8.385,
+    "height_pct": 8.387,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
