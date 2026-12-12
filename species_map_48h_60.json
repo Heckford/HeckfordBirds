@@ -21,21 +21,21 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 496,
+    "detections": 521,
     "left_pct": 16.853,
-    "top_pct": 24.412,
+    "top_pct": 24.368,
     "width_pct": 14.842,
-    "height_pct": 13.028,
+    "height_pct": 13.116,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 278,
+    "detections": 297,
     "left_pct": 32.426,
-    "top_pct": 24.006,
+    "top_pct": 23.946,
     "width_pct": 13.156,
-    "height_pct": 13.84,
+    "height_pct": 13.96,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
