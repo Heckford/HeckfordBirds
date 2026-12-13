@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 3655,
+    "detections": 3656,
     "left_pct": 15.253,
     "top_pct": 23.666,
     "width_pct": 10.045,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2376,
+    "detections": 2379,
     "left_pct": 71.16,
-    "top_pct": 55.257,
+    "top_pct": 55.256,
     "width_pct": 8.353,
-    "height_pct": 11.074,
+    "height_pct": 11.076,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -111,21 +111,21 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 499,
+    "detections": 508,
     "left_pct": 70.103,
-    "top_pct": 68.432,
+    "top_pct": 68.428,
     "width_pct": 7.93,
-    "height_pct": 7.177,
+    "height_pct": 7.186,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 233,
+    "detections": 237,
     "left_pct": 23.236,
-    "top_pct": 37.244,
+    "top_pct": 37.239,
     "width_pct": 6.238,
-    "height_pct": 8.348,
+    "height_pct": 8.358,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
