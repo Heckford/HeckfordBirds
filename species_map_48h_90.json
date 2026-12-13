@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 251,
-    "left_pct": 5.583,
+    "left_pct": 5.592,
     "top_pct": 28.503,
     "width_pct": 18.655,
     "height_pct": 18.264,
@@ -11,21 +11,21 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 194,
+    "detections": 190,
     "left_pct": 50.512,
-    "top_pct": 56.39,
+    "top_pct": 56.42,
     "width_pct": 13.708,
-    "height_pct": 17.736,
+    "height_pct": 17.677,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 113,
-    "left_pct": 25.156,
-    "top_pct": 28.116,
-    "width_pct": 10.577,
-    "height_pct": 19.036,
+    "detections": 112,
+    "left_pct": 25.165,
+    "top_pct": 28.13,
+    "width_pct": 10.558,
+    "height_pct": 19.01,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -42,7 +42,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 60,
-    "left_pct": 36.651,
+    "left_pct": 36.642,
     "top_pct": 27.175,
     "width_pct": 10.175,
     "height_pct": 20.92,
