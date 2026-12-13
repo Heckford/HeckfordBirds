@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 304,
+    "detections": 305,
     "left_pct": 26.852,
-    "top_pct": 37.958,
+    "top_pct": 37.957,
     "width_pct": 5.555,
-    "height_pct": 7.525,
+    "height_pct": 7.527,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },

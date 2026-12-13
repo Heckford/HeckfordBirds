@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 9813,
+    "detections": 9814,
     "left_pct": 3.979,
     "top_pct": 24.234,
     "width_pct": 8.533,
@@ -25,7 +25,7 @@
     "left_pct": 73.14,
     "top_pct": 56.222,
     "width_pct": 7.096,
-    "height_pct": 9.428,
+    "height_pct": 9.427,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 372,
+    "detections": 373,
     "left_pct": 21.673,
     "top_pct": 35.076,
     "width_pct": 5.299,
-    "height_pct": 7.104,
+    "height_pct": 7.105,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -152,7 +152,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 211,
-    "left_pct": 33.44,
+    "left_pct": 33.439,
     "top_pct": 35.129,
     "width_pct": 4.581,
     "height_pct": 6.999,
@@ -202,7 +202,7 @@
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 107,
-    "left_pct": 55.602,
+    "left_pct": 55.603,
     "top_pct": 51.117,
     "width_pct": 7.814,
     "height_pct": 6.881,
@@ -222,7 +222,7 @@
   {
     "common_name": "Trumpeter Swan",
     "detections": 89,
-    "left_pct": 77.518,
+    "left_pct": 77.519,
     "top_pct": 15.277,
     "width_pct": 5.659,
     "height_pct": 7.557,
@@ -242,7 +242,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 82,
-    "left_pct": 18.823,
+    "left_pct": 18.822,
     "top_pct": 43.8,
     "width_pct": 7.814,
     "height_pct": 7.028,
@@ -502,7 +502,7 @@
   {
     "common_name": "Cackling Goose",
     "detections": 8,
-    "left_pct": 89.464,
+    "left_pct": 89.465,
     "top_pct": 24.554,
     "width_pct": 5.659,
     "height_pct": 5.32,
@@ -572,7 +572,7 @@
   {
     "common_name": "Canada Goose",
     "detections": 5,
-    "left_pct": 84.232,
+    "left_pct": 84.233,
     "top_pct": 31.595,
     "width_pct": 4.94,
     "height_pct": 5.788,
@@ -633,7 +633,7 @@
     "common_name": "Mourning Dove",
     "detections": 5,
     "left_pct": 79.315,
-    "top_pct": 75.966,
+    "top_pct": 75.965,
     "width_pct": 5.299,
     "height_pct": 5.765,
     "site_name": "eBird",
@@ -722,7 +722,7 @@
   {
     "common_name": "Townsend's Solitaire",
     "detections": 3,
-    "left_pct": 23.964,
+    "left_pct": 23.963,
     "top_pct": 67.064,
     "width_pct": 7.814,
     "height_pct": 5.258,
@@ -963,7 +963,7 @@
     "common_name": "American Tree Sparrow",
     "detections": 1,
     "left_pct": 21.92,
-    "top_pct": 81.25,
+    "top_pct": 81.249,
     "width_pct": 8.174,
     "height_pct": 5.302,
     "site_name": "eBird",
