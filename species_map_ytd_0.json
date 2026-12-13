@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 9544,
+    "detections": 9591,
     "left_pct": 26.523,
-    "top_pct": 26.474,
+    "top_pct": 26.472,
     "width_pct": 4.027,
-    "height_pct": 7.519,
+    "height_pct": 7.522,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2577,
+    "detections": 2588,
     "left_pct": 86.273,
-    "top_pct": 50.199,
+    "top_pct": 50.198,
     "width_pct": 5.492,
-    "height_pct": 4.905,
+    "height_pct": 4.906,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -271,11 +271,11 @@
   },
   {
     "common_name": "Golden-crowned Sparrow",
-    "detections": 221,
+    "detections": 222,
     "left_pct": 8.382,
     "top_pct": 43.521,
     "width_pct": 6.956,
-    "height_pct": 5.272,
+    "height_pct": 5.273,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
