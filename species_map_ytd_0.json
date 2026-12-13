@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 9370,
+    "detections": 9372,
     "left_pct": 26.308,
     "top_pct": 23.287,
     "width_pct": 4.064,
@@ -61,9 +61,9 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 7629,
+    "detections": 7637,
     "left_pct": 79.992,
-    "top_pct": 49.454,
+    "top_pct": 49.453,
     "width_pct": 5.838,
     "height_pct": 7.151,
     "site_name": "eBird",
