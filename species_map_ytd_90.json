@@ -22,7 +22,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 1563,
-    "left_pct": 72.159,
+    "left_pct": 71.722,
     "top_pct": 47.926,
     "width_pct": 7.746,
     "height_pct": 12.075,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1324,
+    "detections": 1325,
     "left_pct": 30.378,
-    "top_pct": 27.003,
+    "top_pct": 27.002,
     "width_pct": 10.365,
-    "height_pct": 10.472,
+    "height_pct": 10.473,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -50,24 +50,24 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 866,
-    "left_pct": 80.615,
-    "top_pct": 48.663,
-    "width_pct": 7.746,
-    "height_pct": 10.602,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Anna's Hummingbird",
-    "detections": 858,
-    "left_pct": 71.504,
-    "top_pct": 61.065,
+    "detections": 872,
+    "left_pct": 80.178,
+    "top_pct": 49.502,
     "width_pct": 8.619,
-    "height_pct": 10.774,
+    "height_pct": 8.924,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
+  },
+  {
+    "common_name": "Hairy Woodpecker",
+    "detections": 866,
+    "left_pct": 71.941,
+    "top_pct": 61.065,
+    "width_pct": 7.746,
+    "height_pct": 12.159,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Bald Eagle",
@@ -92,8 +92,8 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 444,
-    "left_pct": 80.833,
-    "top_pct": 62.655,
+    "left_pct": 80.396,
+    "top_pct": 63.347,
     "width_pct": 8.183,
     "height_pct": 7.594,
     "site_name": "eBird",
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 144,
+    "detections": 149,
     "left_pct": 38.615,
-    "top_pct": 39.505,
+    "top_pct": 39.494,
     "width_pct": 6.437,
-    "height_pct": 8.57,
+    "height_pct": 8.592,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -273,7 +273,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 7,
     "left_pct": 70.85,
-    "top_pct": 72.903,
+    "top_pct": 74.288,
     "width_pct": 7.746,
     "height_pct": 6.928,
     "site_name": "eBird",
@@ -403,7 +403,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 2,
     "left_pct": 79.305,
-    "top_pct": 73.126,
+    "top_pct": 74.511,
     "width_pct": 10.365,
     "height_pct": 6.482,
     "site_name": "eBird",
