@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 27471,
+    "detections": 27473,
     "left_pct": 13.081,
     "top_pct": 22.971,
     "width_pct": 7.907,
@@ -61,17 +61,17 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 7897,
+    "detections": 7969,
     "left_pct": 79.992,
-    "top_pct": 49.442,
+    "top_pct": 49.439,
     "width_pct": 5.838,
-    "height_pct": 7.173,
+    "height_pct": 7.18,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5152,
+    "detections": 5154,
     "left_pct": 38.057,
     "top_pct": 23.606,
     "width_pct": 4.951,
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3127,
+    "detections": 3146,
     "left_pct": 12.286,
-    "top_pct": 32.554,
+    "top_pct": 32.552,
     "width_pct": 4.655,
-    "height_pct": 6.55,
+    "height_pct": 6.553,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 1940,
+    "detections": 1953,
     "left_pct": 49.03,
-    "top_pct": 14.765,
+    "top_pct": 14.764,
     "width_pct": 3.473,
-    "height_pct": 5.775,
+    "height_pct": 5.777,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
