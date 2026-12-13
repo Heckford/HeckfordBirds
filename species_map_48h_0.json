@@ -170,24 +170,24 @@
     "target_url": "https://ebird.org/species/bushti"
   },
   {
-    "common_name": "Common Raven",
-    "detections": 6,
-    "left_pct": 28.64,
-    "top_pct": 55.607,
-    "width_pct": 7.383,
-    "height_pct": 11.384,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/comrav"
-  },
-  {
     "common_name": "Savannah Sparrow",
-    "detections": 6,
-    "left_pct": 36.739,
-    "top_pct": 56.363,
+    "detections": 7,
+    "left_pct": 28.64,
+    "top_pct": 56.058,
     "width_pct": 9.587,
-    "height_pct": 9.873,
+    "height_pct": 10.482,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
+  },
+  {
+    "common_name": "Common Raven",
+    "detections": 6,
+    "left_pct": 38.943,
+    "top_pct": 56.025,
+    "width_pct": 7.383,
+    "height_pct": 10.549,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/comrav"
   },
   {
     "common_name": "Pine Siskin",
