@@ -591,11 +591,11 @@
   },
   {
     "common_name": "Mourning Dove",
-    "detections": 42,
+    "detections": 43,
     "left_pct": 81.167,
-    "top_pct": 65.389,
+    "top_pct": 65.387,
     "width_pct": 4.338,
-    "height_pct": 4.937,
+    "height_pct": 4.94,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/moudov"
   },
