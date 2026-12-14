@@ -30,24 +30,24 @@
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
+    "common_name": "Hairy Woodpecker",
+    "detections": 147,
+    "left_pct": 71.055,
+    "top_pct": 56.687,
+    "width_pct": 11.702,
+    "height_pct": 17.27,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
+  },
+  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 102,
     "left_pct": 17.415,
-    "top_pct": 42.971,
+    "top_pct": 43.635,
     "width_pct": 15.738,
-    "height_pct": 15.527,
+    "height_pct": 14.2,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
-  },
-  {
-    "common_name": "Hairy Woodpecker",
-    "detections": 93,
-    "left_pct": 71.055,
-    "top_pct": 55.962,
-    "width_pct": 11.702,
-    "height_pct": 18.72,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Bald Eagle",
