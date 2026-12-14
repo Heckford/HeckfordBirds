@@ -3,7 +3,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 252,
     "left_pct": 54.496,
-    "top_pct": 47.23,
+    "top_pct": 44.203,
     "width_pct": 14.911,
     "height_pct": 25.01,
     "site_name": "eBird",
@@ -30,24 +30,24 @@
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
+    "common_name": "Bald Eagle",
+    "detections": 42,
+    "left_pct": 64.078,
+    "top_pct": 17.963,
+    "width_pct": 10.119,
+    "height_pct": 16.872,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/baleag"
+  },
+  {
     "common_name": "Hairy Woodpecker",
     "detections": 35,
     "left_pct": 70.406,
-    "top_pct": 50.701,
+    "top_pct": 46.333,
     "width_pct": 13.373,
-    "height_pct": 18.069,
+    "height_pct": 20.749,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
-    "common_name": "Bald Eagle",
-    "detections": 35,
-    "left_pct": 64.757,
-    "top_pct": 17.963,
-    "width_pct": 8.762,
-    "height_pct": 19.9,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Pacific Wren",
@@ -63,7 +63,7 @@
     "common_name": "Northern Flicker",
     "detections": 27,
     "left_pct": 54.881,
-    "top_pct": 73.739,
+    "top_pct": 70.712,
     "width_pct": 13.373,
     "height_pct": 18.63,
     "site_name": "eBird",
@@ -83,7 +83,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 14,
     "left_pct": 69.253,
-    "top_pct": 74.236,
+    "top_pct": 71.209,
     "width_pct": 14.142,
     "height_pct": 17.637,
     "site_name": "eBird",
