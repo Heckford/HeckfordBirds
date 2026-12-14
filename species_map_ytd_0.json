@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 9651,
+    "detections": 9671,
     "left_pct": 26.425,
-    "top_pct": 26.272,
+    "top_pct": 26.271,
     "width_pct": 4.044,
-    "height_pct": 7.554,
+    "height_pct": 7.556,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 1987,
+    "detections": 1989,
     "left_pct": 49.329,
     "top_pct": 14.745,
     "width_pct": 3.456,
-    "height_pct": 5.753,
+    "height_pct": 5.754,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -421,11 +421,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 113,
+    "detections": 114,
     "left_pct": 19.55,
-    "top_pct": 49.749,
+    "top_pct": 49.748,
     "width_pct": 2.573,
-    "height_pct": 5.277,
+    "height_pct": 5.279,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
