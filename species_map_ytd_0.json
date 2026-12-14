@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 8398,
+    "detections": 8399,
     "left_pct": 80.137,
     "top_pct": 49.232,
     "width_pct": 5.809,
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3630,
+    "detections": 3639,
     "left_pct": 43.52,
     "top_pct": 26.653,
     "width_pct": 4.044,
-    "height_pct": 6.791,
+    "height_pct": 6.793,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
