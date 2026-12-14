@@ -20,24 +20,24 @@
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 99,
-    "left_pct": 71.54,
-    "top_pct": 48.117,
-    "width_pct": 13.572,
-    "height_pct": 24.429,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Song Sparrow",
     "detections": 57,
     "left_pct": 39.158,
-    "top_pct": 27.241,
+    "top_pct": 28.127,
     "width_pct": 10.452,
-    "height_pct": 20.614,
+    "height_pct": 18.842,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
+    "common_name": "Hairy Woodpecker",
+    "detections": 42,
+    "left_pct": 71.54,
+    "top_pct": 50.996,
+    "width_pct": 13.572,
+    "height_pct": 18.671,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Bald Eagle",
