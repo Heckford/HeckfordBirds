@@ -2,7 +2,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 849,
-    "left_pct": 53.518,
+    "left_pct": 53.468,
     "top_pct": 54.595,
     "width_pct": 13.258,
     "height_pct": 22.239,
@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 288,
-    "left_pct": 5.237,
+    "left_pct": 5.288,
     "top_pct": 23.267,
     "width_pct": 18.042,
     "height_pct": 18.923,
@@ -21,18 +21,18 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 272,
-    "left_pct": 24.168,
-    "top_pct": 23.879,
-    "width_pct": 9.736,
-    "height_pct": 17.698,
+    "detections": 256,
+    "left_pct": 24.219,
+    "top_pct": 23.953,
+    "width_pct": 9.635,
+    "height_pct": 17.552,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Hairy Woodpecker",
     "detections": 186,
-    "left_pct": 67.665,
+    "left_pct": 67.615,
     "top_pct": 57.023,
     "width_pct": 11.892,
     "height_pct": 17.385,
@@ -42,7 +42,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 157,
-    "left_pct": 34.793,
+    "left_pct": 34.742,
     "top_pct": 25.401,
     "width_pct": 15.992,
     "height_pct": 14.655,
@@ -52,7 +52,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 66,
-    "left_pct": 62.415,
+    "left_pct": 62.364,
     "top_pct": 17.247,
     "width_pct": 8.245,
     "height_pct": 14.066,
@@ -82,7 +82,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 38,
-    "left_pct": 53.86,
+    "left_pct": 53.809,
     "top_pct": 78.167,
     "width_pct": 11.892,
     "height_pct": 15.487,
@@ -92,7 +92,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 22,
-    "left_pct": 66.64,
+    "left_pct": 66.589,
     "top_pct": 80.547,
     "width_pct": 12.575,
     "height_pct": 10.727,
@@ -152,7 +152,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 2,
-    "left_pct": 82.188,
+    "left_pct": 82.137,
     "top_pct": 17.247,
     "width_pct": 12.575,
     "height_pct": 12.171,
@@ -162,7 +162,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 2,
-    "left_pct": 60.592,
+    "left_pct": 60.541,
     "top_pct": 32.646,
     "width_pct": 11.892,
     "height_pct": 13.62,
