@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 247,
-    "left_pct": 17.778,
+    "left_pct": 17.749,
     "top_pct": 24.459,
     "width_pct": 17.231,
     "height_pct": 18.508,
@@ -21,21 +21,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 198,
-    "left_pct": 35.857,
-    "top_pct": 25.267,
-    "width_pct": 9.292,
-    "height_pct": 16.893,
+    "detections": 205,
+    "left_pct": 35.829,
+    "top_pct": 25.225,
+    "width_pct": 9.35,
+    "height_pct": 16.976,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 67,
+    "detections": 68,
     "left_pct": 71.412,
-    "top_pct": 58.698,
+    "top_pct": 58.685,
     "width_pct": 11.357,
-    "height_pct": 15.185,
+    "height_pct": 15.211,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -52,7 +52,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 53,
-    "left_pct": 45.998,
+    "left_pct": 46.027,
     "top_pct": 27.251,
     "width_pct": 8.746,
     "height_pct": 12.925,
