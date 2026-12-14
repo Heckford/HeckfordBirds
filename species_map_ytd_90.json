@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1337,
+    "detections": 1338,
     "left_pct": 32.459,
     "top_pct": 27.097,
     "width_pct": 10.321,
-    "height_pct": 10.37,
+    "height_pct": 10.371,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 137,
+    "detections": 138,
     "left_pct": 40.724,
-    "top_pct": 39.269,
+    "top_pct": 39.266,
     "width_pct": 6.41,
-    "height_pct": 8.468,
+    "height_pct": 8.473,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -300,12 +300,22 @@
     "target_url": "https://ebird.org/species/gnwtea"
   },
   {
+    "common_name": "Hermit Thrush",
+    "detections": 6,
+    "left_pct": 32.305,
+    "top_pct": 68.717,
+    "width_pct": 6.41,
+    "height_pct": 7.522,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/herthr"
+  },
+  {
     "common_name": "Downy Woodpecker",
     "detections": 5,
     "left_pct": 68.247,
     "top_pct": 73.853,
     "width_pct": 7.714,
-    "height_pct": 8.628,
+    "height_pct": 6.8,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dowwoo"
   },
@@ -313,21 +323,11 @@
     "common_name": "Common Loon",
     "detections": 5,
     "left_pct": 79.275,
-    "top_pct": 26.309,
+    "top_pct": 27.162,
     "width_pct": 5.541,
-    "height_pct": 7.222,
+    "height_pct": 5.516,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
-  },
-  {
-    "common_name": "Hermit Thrush",
-    "detections": 4,
-    "left_pct": 32.305,
-    "top_pct": 68.779,
-    "width_pct": 6.41,
-    "height_pct": 7.397,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/herthr"
   },
   {
     "common_name": "Barred Owl",
@@ -383,7 +383,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 2,
     "left_pct": 76.667,
-    "top_pct": 74.941,
+    "top_pct": 74.027,
     "width_pct": 10.321,
     "height_pct": 6.452,
     "site_name": "eBird",
