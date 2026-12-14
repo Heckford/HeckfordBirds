@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 9616,
+    "detections": 9632,
     "left_pct": 26.427,
-    "top_pct": 26.272,
+    "top_pct": 26.271,
     "width_pct": 4.044,
-    "height_pct": 7.554,
+    "height_pct": 7.555,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5154,
+    "detections": 5156,
     "left_pct": 38.117,
     "top_pct": 26.598,
     "width_pct": 4.926,
-    "height_pct": 6.901,
+    "height_pct": 6.902,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
