@@ -80,24 +80,24 @@
     "target_url": "https://ebird.org/species/norfli"
   },
   {
+    "common_name": "Belted Kingfisher",
+    "detections": 22,
+    "left_pct": 69.403,
+    "top_pct": 78.306,
+    "width_pct": 12.082,
+    "height_pct": 15.147,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/belkin1"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 20,
     "left_pct": 44.058,
-    "top_pct": 44.209,
+    "top_pct": 43.663,
     "width_pct": 10.112,
-    "height_pct": 13.857,
+    "height_pct": 14.948,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
-  },
-  {
-    "common_name": "Belted Kingfisher",
-    "detections": 19,
-    "left_pct": 69.403,
-    "top_pct": 80.605,
-    "width_pct": 12.082,
-    "height_pct": 10.551,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Steller's Jay",

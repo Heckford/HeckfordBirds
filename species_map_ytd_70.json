@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 6007,
+    "detections": 6008,
     "left_pct": 15.271,
     "top_pct": 24.765,
     "width_pct": 10.304,
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 522,
+    "detections": 525,
     "left_pct": 72.619,
-    "top_pct": 71.294,
+    "top_pct": 71.293,
     "width_pct": 7.223,
-    "height_pct": 6.409,
+    "height_pct": 6.412,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -251,11 +251,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 44,
+    "detections": 45,
     "left_pct": 36.626,
-    "top_pct": 47.387,
+    "top_pct": 47.383,
     "width_pct": 5.682,
-    "height_pct": 6.973,
+    "height_pct": 6.981,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
