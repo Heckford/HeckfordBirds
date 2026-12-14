@@ -32,10 +32,10 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 65,
-    "left_pct": 63.974,
-    "top_pct": 58.509,
-    "width_pct": 11.429,
-    "height_pct": 15.643,
+    "left_pct": 71.473,
+    "top_pct": 58.158,
+    "width_pct": 11.532,
+    "height_pct": 15.783,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 34,
+    "detections": 33,
     "left_pct": 45.816,
-    "top_pct": 31.835,
+    "top_pct": 31.86,
     "width_pct": 8.881,
-    "height_pct": 15.172,
+    "height_pct": 15.122,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },

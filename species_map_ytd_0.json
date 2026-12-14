@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 33847,
+    "detections": 33848,
     "left_pct": 5.803,
     "top_pct": 26.55,
     "width_pct": 6.985,
@@ -522,7 +522,7 @@
   {
     "common_name": "Common Loon",
     "detections": 65,
-    "left_pct": 83.278,
+    "left_pct": 83.279,
     "top_pct": 22.616,
     "width_pct": 3.75,
     "height_pct": 3.861,
@@ -1013,7 +1013,7 @@
     "common_name": "Mountain Chickadee",
     "detections": 4,
     "left_pct": 41.756,
-    "top_pct": 68.111,
+    "top_pct": 68.11,
     "width_pct": 5.808,
     "height_pct": 4.973,
     "site_name": "eBird",
@@ -1353,7 +1353,7 @@
     "common_name": "Pygmy Nuthatch",
     "detections": 1,
     "left_pct": 42.491,
-    "top_pct": 79.499,
+    "top_pct": 79.498,
     "width_pct": 4.632,
     "height_pct": 4.75,
     "site_name": "eBird",
