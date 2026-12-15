@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 91,
+    "detections": 71,
     "left_pct": 40.736,
-    "top_pct": 24.309,
+    "top_pct": 24.704,
     "width_pct": 8.931,
-    "height_pct": 19.786,
+    "height_pct": 18.997,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 21,
+    "detections": 17,
     "left_pct": 39.736,
-    "top_pct": 46.79,
+    "top_pct": 46.949,
     "width_pct": 8.931,
-    "height_pct": 13.169,
+    "height_pct": 12.851,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
