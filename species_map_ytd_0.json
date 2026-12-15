@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34394,
+    "detections": 34395,
     "left_pct": 6.048,
     "top_pct": 26.628,
     "width_pct": 6.965,
@@ -40,24 +40,24 @@
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 9030,
+    "left_pct": 74.247,
+    "top_pct": 49.09,
+    "width_pct": 5.792,
+    "height_pct": 7.196,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Red-breasted Nuthatch",
     "detections": 9021,
     "left_pct": 31.124,
-    "top_pct": 27.213,
+    "top_pct": 26.63,
     "width_pct": 6.672,
-    "height_pct": 5.808,
+    "height_pct": 6.974,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
-  },
-  {
-    "common_name": "Anna's Hummingbird",
-    "detections": 8936,
-    "left_pct": 74.247,
-    "top_pct": 49.714,
-    "width_pct": 5.792,
-    "height_pct": 5.95,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Northern Flicker",
@@ -342,7 +342,7 @@
   {
     "common_name": "Mallard",
     "detections": 147,
-    "left_pct": 91.587,
+    "left_pct": 91.588,
     "top_pct": 15.179,
     "width_pct": 2.566,
     "height_pct": 5.427,
@@ -972,7 +972,7 @@
   {
     "common_name": "White-crowned Sparrow",
     "detections": 5,
-    "left_pct": 18.293,
+    "left_pct": 18.292,
     "top_pct": 68.286,
     "width_pct": 6.672,
     "height_pct": 4.519,
