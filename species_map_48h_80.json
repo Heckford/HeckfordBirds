@@ -30,24 +30,24 @@
     "target_url": "https://ebird.org/species/gockin"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 68,
-    "left_pct": 51.334,
-    "top_pct": 44.747,
-    "width_pct": 13.457,
-    "height_pct": 20.454,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Anna's Hummingbird",
-    "detections": 63,
-    "left_pct": 65.796,
-    "top_pct": 44.682,
+    "detections": 71,
+    "left_pct": 51.334,
+    "top_pct": 47.944,
     "width_pct": 15.003,
-    "height_pct": 20.584,
+    "height_pct": 17.114,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
+  },
+  {
+    "common_name": "Hairy Woodpecker",
+    "detections": 68,
+    "left_pct": 67.343,
+    "top_pct": 44.682,
+    "width_pct": 13.457,
+    "height_pct": 23.639,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Pacific Wren",
@@ -73,7 +73,7 @@
     "common_name": "Northern Flicker",
     "detections": 6,
     "left_pct": 51.721,
-    "top_pct": 66.774,
+    "top_pct": 69.829,
     "width_pct": 13.457,
     "height_pct": 16.069,
     "site_name": "eBird",
@@ -93,7 +93,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 3,
     "left_pct": 66.183,
-    "top_pct": 69.212,
+    "top_pct": 72.267,
     "width_pct": 14.23,
     "height_pct": 11.193,
     "site_name": "eBird",

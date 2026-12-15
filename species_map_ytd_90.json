@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 3069,
+    "detections": 3070,
     "left_pct": 13.244,
     "top_pct": 31.282,
     "width_pct": 11.557,
@@ -13,9 +13,9 @@
     "common_name": "Steller's Jay",
     "detections": 1671,
     "left_pct": 25.503,
-    "top_pct": 30.988,
+    "top_pct": 30.989,
     "width_pct": 6.373,
-    "height_pct": 10.431,
+    "height_pct": 10.43,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -23,15 +23,15 @@
     "common_name": "Northern Flicker",
     "detections": 1403,
     "left_pct": 68.989,
-    "top_pct": 47.506,
+    "top_pct": 47.507,
     "width_pct": 7.669,
-    "height_pct": 11.67,
+    "height_pct": 11.669,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1344,
+    "detections": 1345,
     "left_pct": 32.578,
     "top_pct": 31.068,
     "width_pct": 10.261,
@@ -82,10 +82,10 @@
   {
     "common_name": "Song Sparrow",
     "detections": 600,
-    "left_pct": 15.667,
+    "left_pct": 15.666,
     "top_pct": 42.472,
     "width_pct": 5.941,
-    "height_pct": 9.713,
+    "height_pct": 9.712,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 131,
+    "detections": 133,
     "left_pct": 40.779,
-    "top_pct": 43.143,
+    "top_pct": 43.139,
     "width_pct": 6.373,
-    "height_pct": 8.37,
+    "height_pct": 8.379,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -134,7 +134,7 @@
     "detections": 106,
     "left_pct": 56.135,
     "top_pct": 80.654,
-    "width_pct": 5.508,
+    "width_pct": 5.509,
     "height_pct": 6.659,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
@@ -164,7 +164,7 @@
     "detections": 61,
     "left_pct": 31.544,
     "top_pct": 53.695,
-    "width_pct": 5.508,
+    "width_pct": 5.509,
     "height_pct": 8.094,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
@@ -193,7 +193,7 @@
     "common_name": "Evening Grosbeak",
     "detections": 20,
     "left_pct": 37.754,
-    "top_pct": 53.717,
+    "top_pct": 53.716,
     "width_pct": 7.669,
     "height_pct": 8.051,
     "site_name": "eBird",
@@ -204,7 +204,7 @@
     "detections": 20,
     "left_pct": 54.063,
     "top_pct": 88.367,
-    "width_pct": 5.508,
+    "width_pct": 5.509,
     "height_pct": 6.121,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
@@ -212,7 +212,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 19,
-    "left_pct": 15.883,
+    "left_pct": 15.882,
     "top_pct": 63.944,
     "width_pct": 9.397,
     "height_pct": 6.628,
@@ -304,7 +304,7 @@
     "detections": 6,
     "left_pct": 79.087,
     "top_pct": 27.039,
-    "width_pct": 5.508,
+    "width_pct": 5.509,
     "height_pct": 5.511,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
@@ -362,7 +362,7 @@
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 3,
-    "left_pct": 57.513,
+    "left_pct": 57.512,
     "top_pct": 26.452,
     "width_pct": 8.533,
     "height_pct": 8.059,
@@ -372,7 +372,7 @@
   {
     "common_name": "Merlin",
     "detections": 2,
-    "left_pct": 57.216,
+    "left_pct": 57.215,
     "top_pct": 35.653,
     "width_pct": 3.348,
     "height_pct": 7.458,
@@ -383,7 +383,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 2,
     "left_pct": 76.495,
-    "top_pct": 73.477,
+    "top_pct": 73.476,
     "width_pct": 10.261,
     "height_pct": 6.413,
     "site_name": "eBird",
@@ -403,7 +403,7 @@
     "common_name": "Killdeer",
     "detections": 1,
     "left_pct": 56.783,
-    "top_pct": 67.112,
+    "top_pct": 67.111,
     "width_pct": 4.212,
     "height_pct": 6.961,
     "site_name": "eBird",
@@ -422,7 +422,7 @@
   {
     "common_name": "White-winged Crossbill",
     "detections": 1,
-    "left_pct": 38.835,
+    "left_pct": 38.834,
     "top_pct": 72.856,
     "width_pct": 10.261,
     "height_pct": 6.099,
