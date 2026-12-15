@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 12281,
+    "detections": 12282,
     "left_pct": 21.608,
     "top_pct": 25.931,
     "width_pct": 4.338,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 9825,
+    "detections": 9937,
     "left_pct": 26.424,
-    "top_pct": 26.405,
+    "top_pct": 26.401,
     "width_pct": 4.044,
-    "height_pct": 7.565,
+    "height_pct": 7.574,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 8457,
+    "detections": 8476,
     "left_pct": 80.139,
-    "top_pct": 49.229,
+    "top_pct": 49.228,
     "width_pct": 5.809,
-    "height_pct": 7.178,
+    "height_pct": 7.179,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -101,7 +101,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3185,
+    "detections": 3186,
     "left_pct": 12.471,
     "top_pct": 35.632,
     "width_pct": 4.633,
@@ -243,7 +243,7 @@
     "common_name": "Hermit Thrush",
     "detections": 257,
     "left_pct": 41.075,
-    "top_pct": 36.082,
+    "top_pct": 36.083,
     "width_pct": 4.338,
     "height_pct": 5.623,
     "site_name": "eBird",
@@ -362,7 +362,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 130,
-    "left_pct": 6.975,
+    "left_pct": 6.879,
     "top_pct": 49.437,
     "width_pct": 6.397,
     "height_pct": 5.62,
@@ -390,6 +390,16 @@
     "target_url": "https://ebird.org/species/nopowl"
   },
   {
+    "common_name": "Bushtit",
+    "detections": 119,
+    "left_pct": 13.754,
+    "top_pct": 49.888,
+    "width_pct": 2.766,
+    "height_pct": 4.717,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/bushti"
+  },
+  {
     "common_name": "Snow Goose",
     "detections": 118,
     "left_pct": 79.348,
@@ -398,16 +408,6 @@
     "height_pct": 4.638,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/snogoo"
-  },
-  {
-    "common_name": "Bushtit",
-    "detections": 118,
-    "left_pct": 13.85,
-    "top_pct": 49.603,
-    "width_pct": 2.574,
-    "height_pct": 5.287,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/bushti"
   },
   {
     "common_name": "Vesper Bats",
@@ -422,7 +422,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 115,
-    "left_pct": 16.901,
+    "left_pct": 16.998,
     "top_pct": 49.449,
     "width_pct": 5.221,
     "height_pct": 5.595,
@@ -432,7 +432,7 @@
   {
     "common_name": "House Finch",
     "detections": 112,
-    "left_pct": 22.6,
+    "left_pct": 22.696,
     "top_pct": 49.725,
     "width_pct": 3.75,
     "height_pct": 5.043,
@@ -452,7 +452,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 26.828,
+    "left_pct": 26.924,
     "top_pct": 49.97,
     "width_pct": 6.986,
     "height_pct": 4.553,
@@ -472,7 +472,7 @@
   {
     "common_name": "White-throated Sparrow",
     "detections": 91,
-    "left_pct": 34.292,
+    "left_pct": 34.388,
     "top_pct": 49.881,
     "width_pct": 6.986,
     "height_pct": 4.73,
@@ -502,7 +502,7 @@
   {
     "common_name": "Red-eyed Vireo",
     "detections": 73,
-    "left_pct": 41.755,
+    "left_pct": 41.851,
     "top_pct": 49.695,
     "width_pct": 4.633,
     "height_pct": 5.102,
@@ -1163,7 +1163,7 @@
     "common_name": "Northern Shrike",
     "detections": 2,
     "left_pct": 42.932,
-    "top_pct": 74.03,
+    "top_pct": 74.031,
     "width_pct": 4.927,
     "height_pct": 4.192,
     "site_name": "eBird",
@@ -1293,7 +1293,7 @@
     "common_name": "Western Wood-Pewee",
     "detections": 1,
     "left_pct": 25.689,
-    "top_pct": 79.453,
+    "top_pct": 79.454,
     "width_pct": 5.809,
     "height_pct": 4.556,
     "site_name": "eBird",
