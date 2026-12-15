@@ -11,21 +11,21 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 3689,
+    "detections": 3690,
     "left_pct": 18.642,
     "top_pct": 26.776,
     "width_pct": 10.001,
-    "height_pct": 10.681,
+    "height_pct": 10.682,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2485,
+    "detections": 2486,
     "left_pct": 69.594,
     "top_pct": 54.694,
     "width_pct": 8.316,
-    "height_pct": 11.032,
+    "height_pct": 11.033,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 205,
+    "detections": 210,
     "left_pct": 29.827,
-    "top_pct": 39.796,
+    "top_pct": 39.789,
     "width_pct": 6.211,
-    "height_pct": 8.213,
+    "height_pct": 8.227,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -171,11 +171,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 75,
+    "detections": 76,
     "left_pct": 17.669,
-    "top_pct": 50.733,
+    "top_pct": 50.73,
     "width_pct": 6.211,
-    "height_pct": 7.655,
+    "height_pct": 7.661,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },

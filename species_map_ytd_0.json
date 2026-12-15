@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 8612,
+    "detections": 8643,
     "left_pct": 80.139,
-    "top_pct": 49.223,
+    "top_pct": 49.222,
     "width_pct": 5.809,
-    "height_pct": 7.19,
+    "height_pct": 7.192,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -521,11 +521,11 @@
   },
   {
     "common_name": "Common Loon",
-    "detections": 65,
+    "detections": 67,
     "left_pct": 83.283,
-    "top_pct": 22.614,
+    "top_pct": 22.613,
     "width_pct": 3.75,
-    "height_pct": 3.861,
+    "height_pct": 3.864,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
