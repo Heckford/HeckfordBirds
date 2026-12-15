@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34267,
+    "detections": 34268,
     "left_pct": 6.05,
     "top_pct": 26.772,
     "width_pct": 6.965,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 10004,
+    "detections": 10015,
     "left_pct": 26.615,
     "top_pct": 26.484,
     "width_pct": 4.032,
-    "height_pct": 7.553,
+    "height_pct": 7.554,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 8710,
+    "detections": 8719,
     "left_pct": 79.928,
     "top_pct": 49.106,
     "width_pct": 5.792,
-    "height_pct": 7.174,
+    "height_pct": 7.175,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -92,7 +92,7 @@
   {
     "common_name": "Common Raven",
     "detections": 3505,
-    "left_pct": 8.195,
+    "left_pct": 8.194,
     "top_pct": 35.219,
     "width_pct": 4.032,
     "height_pct": 7.44,
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 1997,
+    "detections": 2003,
     "left_pct": 52.172,
-    "top_pct": 14.723,
+    "top_pct": 14.722,
     "width_pct": 3.446,
-    "height_pct": 5.736,
+    "height_pct": 5.737,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -893,7 +893,7 @@
     "common_name": "Pine Grosbeak",
     "detections": 8,
     "left_pct": 6.05,
-    "top_pct": 68.05,
+    "top_pct": 68.049,
     "width_pct": 4.326,
     "height_pct": 4.709,
     "site_name": "eBird",
