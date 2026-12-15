@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34005,
+    "detections": 34007,
     "left_pct": 5.8,
     "top_pct": 26.55,
     "width_pct": 6.985,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 27712,
+    "detections": 27744,
     "left_pct": 13.263,
     "top_pct": 25.965,
     "width_pct": 7.868,
-    "height_pct": 8.168,
+    "height_pct": 8.169,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 9704,
+    "detections": 9706,
     "left_pct": 26.425,
     "top_pct": 26.27,
     "width_pct": 4.044,
@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 8399,
+    "detections": 8402,
     "left_pct": 80.137,
     "top_pct": 49.232,
     "width_pct": 5.809,
@@ -85,7 +85,7 @@
     "left_pct": 43.52,
     "top_pct": 26.653,
     "width_pct": 4.044,
-    "height_pct": 6.793,
+    "height_pct": 6.792,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -192,7 +192,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 493,
-    "left_pct": 32.032,
+    "left_pct": 32.031,
     "top_pct": 35.924,
     "width_pct": 3.75,
     "height_pct": 5.665,
@@ -362,7 +362,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 129,
-    "left_pct": 6.977,
+    "left_pct": 6.882,
     "top_pct": 49.578,
     "width_pct": 6.397,
     "height_pct": 5.618,
@@ -410,29 +410,29 @@
     "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
   },
   {
-    "common_name": "Evening Grosbeak",
-    "detections": 115,
-    "left_pct": 13.852,
-    "top_pct": 49.633,
-    "width_pct": 5.221,
-    "height_pct": 5.509,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/evegro"
-  },
-  {
     "common_name": "Bushtit",
-    "detections": 115,
-    "left_pct": 19.55,
-    "top_pct": 49.747,
-    "width_pct": 2.573,
-    "height_pct": 5.281,
+    "detections": 116,
+    "left_pct": 13.757,
+    "top_pct": 50.031,
+    "width_pct": 2.762,
+    "height_pct": 4.712,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
   {
+    "common_name": "Evening Grosbeak",
+    "detections": 115,
+    "left_pct": 16.997,
+    "top_pct": 49.59,
+    "width_pct": 5.221,
+    "height_pct": 5.595,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/evegro"
+  },
+  {
     "common_name": "House Finch",
     "detections": 111,
-    "left_pct": 22.601,
+    "left_pct": 22.696,
     "top_pct": 49.867,
     "width_pct": 3.75,
     "height_pct": 5.042,
@@ -442,7 +442,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 107,
-    "left_pct": 59.549,
+    "left_pct": 59.55,
     "top_pct": 14.604,
     "width_pct": 5.221,
     "height_pct": 6.035,
@@ -452,7 +452,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 26.829,
+    "left_pct": 26.924,
     "top_pct": 50.111,
     "width_pct": 6.985,
     "height_pct": 4.553,
@@ -472,7 +472,7 @@
   {
     "common_name": "White-throated Sparrow",
     "detections": 91,
-    "left_pct": 34.293,
+    "left_pct": 34.387,
     "top_pct": 50.022,
     "width_pct": 6.985,
     "height_pct": 4.731,
@@ -493,7 +493,7 @@
     "common_name": "Pileated Woodpecker",
     "detections": 76,
     "left_pct": 74.586,
-    "top_pct": 65.195,
+    "top_pct": 65.194,
     "width_pct": 6.103,
     "height_pct": 5.324,
     "site_name": "eBird",
@@ -502,7 +502,7 @@
   {
     "common_name": "Red-eyed Vireo",
     "detections": 73,
-    "left_pct": 41.756,
+    "left_pct": 41.85,
     "top_pct": 49.836,
     "width_pct": 4.632,
     "height_pct": 5.103,
@@ -593,7 +593,7 @@
     "common_name": "Mourning Dove",
     "detections": 43,
     "left_pct": 81.167,
-    "top_pct": 65.387,
+    "top_pct": 65.386,
     "width_pct": 4.338,
     "height_pct": 4.94,
     "site_name": "eBird",
@@ -953,7 +953,7 @@
     "common_name": "Western Gull",
     "detections": 5,
     "left_pct": 66.277,
-    "top_pct": 56.614,
+    "top_pct": 56.613,
     "width_pct": 4.044,
     "height_pct": 5.104,
     "site_name": "eBird",
@@ -982,7 +982,7 @@
   {
     "common_name": "American Pipit",
     "detections": 4,
-    "left_pct": 25.249,
+    "left_pct": 25.248,
     "top_pct": 68.248,
     "width_pct": 4.632,
     "height_pct": 4.691,
@@ -1065,7 +1065,7 @@
     "left_pct": 14.44,
     "top_pct": 73.797,
     "width_pct": 6.691,
-    "height_pct": 4.938,
+    "height_pct": 4.939,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bkhgro"
   },
@@ -1073,7 +1073,7 @@
     "common_name": "Virginia Rail",
     "detections": 3,
     "left_pct": 88.685,
-    "top_pct": 71.623,
+    "top_pct": 71.622,
     "width_pct": 4.338,
     "height_pct": 4.862,
     "site_name": "eBird",
@@ -1303,7 +1303,7 @@
     "common_name": "American Kestrel",
     "detections": 1,
     "left_pct": 60.138,
-    "top_pct": 34.017,
+    "top_pct": 34.016,
     "width_pct": 5.221,
     "height_pct": 5.341,
     "site_name": "eBird",
@@ -1312,7 +1312,7 @@
   {
     "common_name": "Long-billed Dowitcher",
     "detections": 1,
-    "left_pct": 59.549,
+    "left_pct": 59.55,
     "top_pct": 68.3,
     "width_pct": 6.691,
     "height_pct": 4.152,
