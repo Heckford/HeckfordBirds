@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Northern Flicker",
-    "detections": 13,
+    "detections": 14,
     "left_pct": 73.285,
-    "top_pct": 51.147,
+    "top_pct": 51.034,
     "width_pct": 14.367,
-    "height_pct": 20.153,
+    "height_pct": 20.381,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
