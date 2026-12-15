@@ -11,21 +11,21 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 69,
+    "detections": 71,
     "left_pct": 47.852,
-    "top_pct": 45.472,
+    "top_pct": 45.435,
     "width_pct": 15.019,
-    "height_pct": 17.253,
+    "height_pct": 17.325,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 54,
+    "detections": 57,
     "left_pct": 12.666,
-    "top_pct": 41.21,
+    "top_pct": 41.143,
     "width_pct": 18.116,
-    "height_pct": 17.187,
+    "height_pct": 17.319,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -70,12 +70,22 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
+    "common_name": "Brown Creeper",
+    "detections": 3,
+    "left_pct": 21.452,
+    "top_pct": 63.28,
+    "width_pct": 11.148,
+    "height_pct": 13.579,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brncre"
+  },
+  {
     "common_name": "Northern Flicker",
     "detections": 3,
     "left_pct": 48.239,
-    "top_pct": 66.907,
+    "top_pct": 66.746,
     "width_pct": 13.471,
-    "height_pct": 15.136,
+    "height_pct": 15.124,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
@@ -83,31 +93,21 @@
     "common_name": "Belted Kingfisher",
     "detections": 3,
     "left_pct": 62.716,
-    "top_pct": 66.746,
+    "top_pct": 68.694,
     "width_pct": 14.245,
-    "height_pct": 15.459,
+    "height_pct": 11.228,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 2,
-    "left_pct": 21.452,
-    "top_pct": 63.529,
+    "left_pct": 33.607,
+    "top_pct": 62.18,
     "width_pct": 11.148,
-    "height_pct": 13.081,
+    "height_pct": 15.779,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
-  },
-  {
-    "common_name": "Brown Creeper",
-    "detections": 1,
-    "left_pct": 33.607,
-    "top_pct": 62.267,
-    "width_pct": 11.148,
-    "height_pct": 15.605,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brncre"
   },
   {
     "common_name": "Common Loon",
