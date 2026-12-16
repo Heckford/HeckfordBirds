@@ -3,7 +3,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 543,
     "left_pct": 53.639,
-    "top_pct": 40.414,
+    "top_pct": 43.597,
     "width_pct": 13.91,
     "height_pct": 23.332,
     "site_name": "eBird",
@@ -40,24 +40,24 @@
     "target_url": "https://ebird.org/species/gockin"
   },
   {
-    "common_name": "Brown Creeper",
-    "detections": 30,
-    "left_pct": 26.07,
-    "top_pct": 43.123,
-    "width_pct": 10.325,
-    "height_pct": 18.732,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brncre"
-  },
-  {
     "common_name": "Bald Eagle",
-    "detections": 30,
+    "detections": 37,
     "left_pct": 63.211,
     "top_pct": 17.53,
     "width_pct": 8.174,
-    "height_pct": 14.145,
+    "height_pct": 17.329,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
+  },
+  {
+    "common_name": "Brown Creeper",
+    "detections": 30,
+    "left_pct": 26.07,
+    "top_pct": 45.189,
+    "width_pct": 10.325,
+    "height_pct": 14.6,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brncre"
   },
   {
     "common_name": "Pacific Wren",
@@ -83,7 +83,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 6,
     "left_pct": 68.481,
-    "top_pct": 44.455,
+    "top_pct": 47.638,
     "width_pct": 12.476,
     "height_pct": 15.25,
     "site_name": "eBird",
@@ -152,8 +152,8 @@
   {
     "common_name": "Northern Flicker",
     "detections": 1,
-    "left_pct": 61.06,
-    "top_pct": 65.144,
+    "left_pct": 55.431,
+    "top_pct": 68.328,
     "width_pct": 12.476,
     "height_pct": 12.888,
     "site_name": "eBird",
@@ -188,5 +188,15 @@
     "height_pct": 9.601,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
+  },
+  {
+    "common_name": "Virginia Rail",
+    "detections": 1,
+    "left_pct": 68.839,
+    "top_pct": 68.571,
+    "width_pct": 10.325,
+    "height_pct": 12.401,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/virrai"
   }
 ]
