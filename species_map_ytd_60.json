@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 9860,
+    "detections": 9861,
     "left_pct": 5.283,
     "top_pct": 24.339,
     "width_pct": 8.606,
@@ -35,7 +35,7 @@
     "left_pct": 24.76,
     "top_pct": 23.896,
     "width_pct": 4.982,
-    "height_pct": 9.509,
+    "height_pct": 9.508,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -163,7 +163,7 @@
     "common_name": "Common Raven",
     "detections": 170,
     "left_pct": 3.403,
-    "top_pct": 43.805,
+    "top_pct": 43.804,
     "width_pct": 4.982,
     "height_pct": 7.367,
     "site_name": "eBird",
@@ -292,7 +292,7 @@
   {
     "common_name": "Hermit Thrush",
     "detections": 44,
-    "left_pct": 10.968,
+    "left_pct": 10.967,
     "top_pct": 52.255,
     "width_pct": 5.345,
     "height_pct": 6.469,
@@ -322,7 +322,7 @@
   {
     "common_name": "Mallard",
     "detections": 32,
-    "left_pct": 91.795,
+    "left_pct": 91.796,
     "top_pct": 15.857,
     "width_pct": 3.171,
     "height_pct": 6.52,
@@ -342,7 +342,7 @@
   {
     "common_name": "Great Blue Heron",
     "detections": 24,
-    "left_pct": 72.726,
+    "left_pct": 72.727,
     "top_pct": 23.807,
     "width_pct": 6.432,
     "height_pct": 7.595,
@@ -585,7 +585,7 @@
     "left_pct": 33.479,
     "top_pct": 60.29,
     "width_pct": 5.345,
-    "height_pct": 5.465,
+    "height_pct": 5.466,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/redcro"
   },
