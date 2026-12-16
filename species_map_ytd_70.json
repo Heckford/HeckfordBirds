@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 523,
+    "detections": 524,
     "left_pct": 71.387,
     "top_pct": 70.637,
     "width_pct": 7.262,
@@ -141,11 +141,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 165,
+    "detections": 166,
     "left_pct": 33.648,
-    "top_pct": 37.562,
+    "top_pct": 37.561,
     "width_pct": 5.713,
-    "height_pct": 7.301,
+    "height_pct": 7.304,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
