@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 3735,
+    "detections": 3738,
     "left_pct": 19.324,
     "top_pct": 26.447,
     "width_pct": 10.123,
-    "height_pct": 10.816,
+    "height_pct": 10.817,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 122,
+    "detections": 123,
     "left_pct": 38.052,
-    "top_pct": 39.748,
+    "top_pct": 39.746,
     "width_pct": 6.287,
-    "height_pct": 8.14,
+    "height_pct": 8.144,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -171,11 +171,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 88,
+    "detections": 89,
     "left_pct": 19.19,
-    "top_pct": 50.689,
+    "top_pct": 50.686,
     "width_pct": 6.287,
-    "height_pct": 7.821,
+    "height_pct": 7.827,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
@@ -320,12 +320,22 @@
     "target_url": "https://ebird.org/species/dunlin"
   },
   {
+    "common_name": "Hermit Thrush",
+    "detections": 9,
+    "left_pct": 38.052,
+    "top_pct": 60.345,
+    "width_pct": 6.287,
+    "height_pct": 7.436,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/herthr"
+  },
+  {
     "common_name": "Common Loon",
     "detections": 9,
     "left_pct": 72.604,
-    "top_pct": 25.965,
+    "top_pct": 25.105,
     "width_pct": 5.435,
-    "height_pct": 5.471,
+    "height_pct": 7.192,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
@@ -333,21 +343,11 @@
     "common_name": "Cooper's Hawk",
     "detections": 8,
     "left_pct": 53.663,
-    "top_pct": 17.581,
+    "top_pct": 17.244,
     "width_pct": 6.287,
-    "height_pct": 7.702,
+    "height_pct": 8.377,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/coohaw"
-  },
-  {
-    "common_name": "Hermit Thrush",
-    "detections": 8,
-    "left_pct": 38.052,
-    "top_pct": 60.363,
-    "width_pct": 6.287,
-    "height_pct": 7.401,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/herthr"
   },
   {
     "common_name": "Barred Owl",
