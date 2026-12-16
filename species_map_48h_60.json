@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 84,
+    "detections": 76,
     "left_pct": 68.447,
-    "top_pct": 44.236,
+    "top_pct": 44.366,
     "width_pct": 12.453,
-    "height_pct": 19.905,
+    "height_pct": 19.646,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 10,
+    "detections": 8,
     "left_pct": 4.607,
-    "top_pct": 64.17,
+    "top_pct": 64.289,
     "width_pct": 11.022,
-    "height_pct": 14.039,
+    "height_pct": 13.802,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
