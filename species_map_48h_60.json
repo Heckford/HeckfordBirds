@@ -102,7 +102,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 4,
-    "left_pct": 5.787,
+    "left_pct": 5.487,
     "top_pct": 61.669,
     "width_pct": 10.281,
     "height_pct": 14.933,
@@ -110,22 +110,12 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
-    "common_name": "California Scrub-Jay",
-    "detections": 3,
-    "left_pct": 16.997,
-    "top_pct": 62.297,
-    "width_pct": 15.279,
-    "height_pct": 13.678,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/cowscj1"
-  },
-  {
     "common_name": "Common Raven",
     "detections": 3,
-    "left_pct": 33.204,
-    "top_pct": 62.414,
+    "left_pct": 16.697,
+    "top_pct": 61.888,
     "width_pct": 9.567,
-    "height_pct": 13.443,
+    "height_pct": 14.497,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
@@ -133,21 +123,31 @@
     "common_name": "Belted Kingfisher",
     "detections": 3,
     "left_pct": 55.184,
-    "top_pct": 71.897,
+    "top_pct": 70.548,
     "width_pct": 13.137,
-    "height_pct": 10.137,
+    "height_pct": 13.874,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Bushtit",
     "detections": 3,
-    "left_pct": 43.699,
-    "top_pct": 62.773,
-    "width_pct": 5.997,
-    "height_pct": 12.726,
+    "left_pct": 27.192,
+    "top_pct": 63.484,
+    "width_pct": 6.597,
+    "height_pct": 11.304,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
+  },
+  {
+    "common_name": "California Scrub-Jay",
+    "detections": 2,
+    "left_pct": 34.717,
+    "top_pct": 62.541,
+    "width_pct": 15.279,
+    "height_pct": 13.189,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/cowscj1"
   },
   {
     "common_name": "Cedar Waxwing",
@@ -173,7 +173,7 @@
     "common_name": "Northern Flicker",
     "detections": 1,
     "left_pct": 69.249,
-    "top_pct": 70.548,
+    "top_pct": 71.069,
     "width_pct": 12.423,
     "height_pct": 12.834,
     "site_name": "eBird",
