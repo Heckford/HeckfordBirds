@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34591,
+    "detections": 34592,
     "left_pct": 6.045,
     "top_pct": 26.585,
     "width_pct": 6.966,
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 10406,
+    "detections": 10417,
     "left_pct": 26.613,
     "top_pct": 26.286,
     "width_pct": 4.033,
@@ -1273,7 +1273,7 @@
     "common_name": "Sooty Shearwater",
     "detections": 1,
     "left_pct": 80.518,
-    "top_pct": 39.815,
+    "top_pct": 39.814,
     "width_pct": 5.206,
     "height_pct": 4.141,
     "site_name": "eBird",
@@ -1333,7 +1333,7 @@
     "common_name": "Red-necked Grebe",
     "detections": 1,
     "left_pct": 86.201,
-    "top_pct": 39.815,
+    "top_pct": 39.814,
     "width_pct": 5.206,
     "height_pct": 4.141,
     "site_name": "eBird",
