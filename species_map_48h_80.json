@@ -3,7 +3,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 275,
     "left_pct": 56.73,
-    "top_pct": 43.796,
+    "top_pct": 41.024,
     "width_pct": 14.386,
     "height_pct": 24.131,
     "site_name": "eBird",
@@ -40,22 +40,12 @@
     "target_url": "https://ebird.org/species/gockin"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 53,
-    "left_pct": 57.471,
-    "top_pct": 69.374,
-    "width_pct": 12.903,
-    "height_pct": 21.008,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Brown Creeper",
     "detections": 15,
     "left_pct": 32.184,
-    "top_pct": 45.946,
+    "top_pct": 43.874,
     "width_pct": 10.679,
-    "height_pct": 14.806,
+    "height_pct": 18.95,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
@@ -65,7 +55,7 @@
     "left_pct": 59.696,
     "top_pct": 17.736,
     "width_pct": 8.454,
-    "height_pct": 17.022,
+    "height_pct": 14.25,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -73,11 +63,21 @@
     "common_name": "Pacific Wren",
     "detections": 13,
     "left_pct": 43.826,
-    "top_pct": 46.57,
+    "top_pct": 45.369,
     "width_pct": 9.937,
-    "height_pct": 13.558,
+    "height_pct": 15.96,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
+  },
+  {
+    "common_name": "Hairy Woodpecker",
+    "detections": 5,
+    "left_pct": 57.471,
+    "top_pct": 66.602,
+    "width_pct": 12.903,
+    "height_pct": 14.102,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Steller's Jay",

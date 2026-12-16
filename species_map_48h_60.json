@@ -3,7 +3,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 545,
     "left_pct": 53.632,
-    "top_pct": 42.544,
+    "top_pct": 39.899,
     "width_pct": 13.884,
     "height_pct": 23.289,
     "site_name": "eBird",
@@ -40,22 +40,12 @@
     "target_url": "https://ebird.org/species/gockin"
   },
   {
-    "common_name": "Hairy Woodpecker",
-    "detections": 76,
-    "left_pct": 68.447,
-    "top_pct": 44.366,
-    "width_pct": 12.453,
-    "height_pct": 19.646,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
     "common_name": "Brown Creeper",
     "detections": 30,
     "left_pct": 26.114,
-    "top_pct": 45.295,
+    "top_pct": 43.234,
     "width_pct": 10.306,
-    "height_pct": 14.57,
+    "height_pct": 18.692,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
@@ -65,7 +55,7 @@
     "left_pct": 63.187,
     "top_pct": 17.519,
     "width_pct": 8.159,
-    "height_pct": 16.303,
+    "height_pct": 13.658,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -73,9 +63,9 @@
     "common_name": "Pacific Wren",
     "detections": 21,
     "left_pct": 37.35,
-    "top_pct": 46.035,
+    "top_pct": 44.875,
     "width_pct": 9.59,
-    "height_pct": 13.09,
+    "height_pct": 15.409,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -83,11 +73,21 @@
     "common_name": "Spotted Towhee",
     "detections": 8,
     "left_pct": 4.607,
-    "top_pct": 64.289,
+    "top_pct": 63.773,
     "width_pct": 11.022,
-    "height_pct": 13.802,
+    "height_pct": 14.834,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
+  },
+  {
+    "common_name": "Hairy Woodpecker",
+    "detections": 6,
+    "left_pct": 68.447,
+    "top_pct": 43.934,
+    "width_pct": 12.453,
+    "height_pct": 15.22,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/haiwoo"
   },
   {
     "common_name": "Savannah Sparrow",
@@ -153,7 +153,7 @@
     "common_name": "Northern Flicker",
     "detections": 1,
     "left_pct": 61.04,
-    "top_pct": 67.229,
+    "top_pct": 64.584,
     "width_pct": 12.453,
     "height_pct": 12.864,
     "site_name": "eBird",
