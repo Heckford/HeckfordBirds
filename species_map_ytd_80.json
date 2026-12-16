@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 3803,
+    "detections": 3802,
     "left_pct": 19.197,
     "top_pct": 26.387,
     "width_pct": 10.165,
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 827,
+    "detections": 825,
     "left_pct": 12.269,
-    "top_pct": 38.763,
+    "top_pct": 38.764,
     "width_pct": 7.169,
-    "height_pct": 10.017,
+    "height_pct": 10.015,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 128,
+    "detections": 119,
     "left_pct": 38.003,
-    "top_pct": 39.682,
+    "top_pct": 39.701,
     "width_pct": 6.313,
-    "height_pct": 8.18,
+    "height_pct": 8.141,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -320,12 +320,22 @@
     "target_url": "https://ebird.org/species/dunlin"
   },
   {
+    "common_name": "Hermit Thrush",
+    "detections": 9,
+    "left_pct": 38.089,
+    "top_pct": 60.32,
+    "width_pct": 6.313,
+    "height_pct": 7.46,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/herthr"
+  },
+  {
     "common_name": "Common Loon",
     "detections": 9,
     "left_pct": 72.785,
-    "top_pct": 26.01,
+    "top_pct": 25.148,
     "width_pct": 5.457,
-    "height_pct": 5.49,
+    "height_pct": 7.215,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
@@ -333,21 +343,11 @@
     "common_name": "Cooper's Hawk",
     "detections": 8,
     "left_pct": 53.765,
-    "top_pct": 17.588,
+    "top_pct": 17.25,
     "width_pct": 6.313,
-    "height_pct": 7.727,
+    "height_pct": 8.404,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/coohaw"
-  },
-  {
-    "common_name": "Hermit Thrush",
-    "detections": 8,
-    "left_pct": 38.089,
-    "top_pct": 60.338,
-    "width_pct": 6.313,
-    "height_pct": 7.425,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/herthr"
   },
   {
     "common_name": "Barred Owl",
