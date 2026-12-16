@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 10366,
+    "detections": 10372,
     "left_pct": 26.614,
     "top_pct": 26.286,
     "width_pct": 4.033,
@@ -431,11 +431,11 @@
   },
   {
     "common_name": "House Finch",
-    "detections": 112,
+    "detections": 113,
     "left_pct": 22.801,
-    "top_pct": 49.834,
+    "top_pct": 49.833,
     "width_pct": 3.739,
-    "height_pct": 5.027,
+    "height_pct": 5.029,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/houfin"
   },
