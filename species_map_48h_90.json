@@ -72,7 +72,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 7,
-    "left_pct": 8,
+    "left_pct": 7.944,
     "top_pct": 70.924,
     "width_pct": 12.324,
     "height_pct": 16.187,
@@ -102,7 +102,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 2,
-    "left_pct": 21.437,
+    "left_pct": 21.38,
     "top_pct": 70.297,
     "width_pct": 12.324,
     "height_pct": 17.44,
@@ -120,12 +120,22 @@
     "target_url": "https://ebird.org/species/comloo"
   },
   {
+    "common_name": "Myotis Bats",
+    "detections": 1,
+    "left_pct": 82.309,
+    "top_pct": 43.435,
+    "width_pct": 10.612,
+    "height_pct": 11.459,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
+  },
+  {
     "common_name": "Bushtit",
     "detections": 1,
-    "left_pct": 34.873,
-    "top_pct": 71.796,
-    "width_pct": 7.189,
-    "height_pct": 14.442,
+    "left_pct": 34.817,
+    "top_pct": 72.572,
+    "width_pct": 7.302,
+    "height_pct": 12.891,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   }

@@ -198,5 +198,15 @@
     "height_pct": 12.751,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
+  },
+  {
+    "common_name": "Myotis Bats",
+    "detections": 1,
+    "left_pct": 87.314,
+    "top_pct": 41.389,
+    "width_pct": 9.118,
+    "height_pct": 9.846,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
   }
 ]

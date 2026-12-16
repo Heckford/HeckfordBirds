@@ -248,5 +248,15 @@
     "height_pct": 10.743,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/moudov"
+  },
+  {
+    "common_name": "Myotis Bats",
+    "detections": 1,
+    "left_pct": 82.768,
+    "top_pct": 58.794,
+    "width_pct": 7.818,
+    "height_pct": 8.442,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
   }
 ]
