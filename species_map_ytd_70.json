@@ -321,11 +321,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 19,
+    "detections": 20,
     "left_pct": 29.125,
-    "top_pct": 55.32,
+    "top_pct": 55.312,
     "width_pct": 5.712,
-    "height_pct": 6.922,
+    "height_pct": 6.938,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },

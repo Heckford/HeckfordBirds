@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 9846,
+    "detections": 9847,
     "left_pct": 5.285,
     "top_pct": 24.389,
     "width_pct": 8.606,
@@ -33,16 +33,16 @@
     "common_name": "Song Sparrow",
     "detections": 3596,
     "left_pct": 24.761,
-    "top_pct": 23.945,
+    "top_pct": 23.946,
     "width_pct": 4.982,
-    "height_pct": 9.51,
+    "height_pct": 9.509,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Northern Flicker",
     "detections": 2342,
-    "left_pct": 81.444,
+    "left_pct": 81.445,
     "top_pct": 57.104,
     "width_pct": 6.432,
     "height_pct": 9.182,
@@ -155,7 +155,7 @@
     "left_pct": 37.058,
     "top_pct": 35.375,
     "width_pct": 5.345,
-    "height_pct": 6.822,
+    "height_pct": 6.821,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -202,7 +202,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 102,
-    "left_pct": 73.631,
+    "left_pct": 73.632,
     "top_pct": 15.785,
     "width_pct": 3.895,
     "height_pct": 6.663,
@@ -222,7 +222,7 @@
   {
     "common_name": "Trumpeter Swan",
     "detections": 88,
-    "left_pct": 78.115,
+    "left_pct": 78.116,
     "top_pct": 15.309,
     "width_pct": 5.707,
     "height_pct": 7.615,
@@ -311,11 +311,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 36,
+    "detections": 37,
     "left_pct": 23.923,
-    "top_pct": 52.29,
+    "top_pct": 52.286,
     "width_pct": 5.345,
-    "height_pct": 6.411,
+    "height_pct": 6.419,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
@@ -403,7 +403,7 @@
     "common_name": "Northern Pygmy-Owl",
     "detections": 17,
     "left_pct": 47.181,
-    "top_pct": 23.727,
+    "top_pct": 23.726,
     "width_pct": 7.156,
     "height_pct": 7.105,
     "site_name": "eBird",
@@ -553,7 +553,7 @@
     "common_name": "Marsh Wren",
     "detections": 5,
     "left_pct": 28.633,
-    "top_pct": 60.416,
+    "top_pct": 60.415,
     "width_pct": 4.258,
     "height_pct": 5.119,
     "site_name": "eBird",
@@ -752,8 +752,8 @@
   {
     "common_name": "Rock Pigeon",
     "detections": 2,
-    "left_pct": 78.115,
-    "top_pct": 83.925,
+    "left_pct": 78.116,
+    "top_pct": 83.924,
     "width_pct": 4.62,
     "height_pct": 5.41,
     "site_name": "eBird",
@@ -872,7 +872,7 @@
   {
     "common_name": "Black-billed Magpie",
     "detections": 1,
-    "left_pct": 20.413,
+    "left_pct": 20.412,
     "top_pct": 74.874,
     "width_pct": 7.519,
     "height_pct": 5.115,
