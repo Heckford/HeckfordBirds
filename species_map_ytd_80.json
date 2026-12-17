@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 3509,
+    "detections": 3510,
     "left_pct": 18.723,
     "top_pct": 26.358,
     "width_pct": 10.042,
-    "height_pct": 10.636,
+    "height_pct": 10.637,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 111,
+    "detections": 114,
     "left_pct": 37.513,
-    "top_pct": 39.411,
+    "top_pct": 39.402,
     "width_pct": 5.814,
-    "height_pct": 9.37,
+    "height_pct": 9.387,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
