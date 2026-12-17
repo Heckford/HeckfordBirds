@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34648,
+    "detections": 34650,
     "left_pct": 6.044,
     "top_pct": 26.585,
     "width_pct": 6.966,
@@ -102,7 +102,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 3217,
-    "left_pct": 12.699,
+    "left_pct": 12.698,
     "top_pct": 35.495,
     "width_pct": 4.62,
     "height_pct": 6.503,
@@ -312,7 +312,7 @@
   {
     "common_name": "European Starling",
     "detections": 172,
-    "left_pct": 28.428,
+    "left_pct": 28.427,
     "top_pct": 43.378,
     "width_pct": 5.5,
     "height_pct": 5.249,
@@ -692,7 +692,7 @@
   {
     "common_name": "Cooper's Hawk",
     "detections": 27,
-    "left_pct": 65.646,
+    "left_pct": 65.647,
     "top_pct": 21.564,
     "width_pct": 4.326,
     "height_pct": 5.33,
@@ -752,7 +752,7 @@
   {
     "common_name": "House Sparrow",
     "detections": 24,
-    "left_pct": 7.511,
+    "left_pct": 7.51,
     "top_pct": 62.192,
     "width_pct": 4.326,
     "height_pct": 5.111,
