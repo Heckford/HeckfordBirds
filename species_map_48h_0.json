@@ -52,7 +52,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 37,
-    "left_pct": 5.152,
+    "left_pct": 5.51,
     "top_pct": 40.307,
     "width_pct": 9.404,
     "height_pct": 13.165,
@@ -62,7 +62,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 30,
-    "left_pct": 15.405,
+    "left_pct": 15.763,
     "top_pct": 40.026,
     "width_pct": 10.057,
     "height_pct": 13.727,
@@ -72,7 +72,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 16,
-    "left_pct": 26.31,
+    "left_pct": 26.668,
     "top_pct": 41.171,
     "width_pct": 8.751,
     "height_pct": 11.435,
@@ -92,7 +92,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 13,
-    "left_pct": 35.91,
+    "left_pct": 36.268,
     "top_pct": 40.879,
     "width_pct": 9.404,
     "height_pct": 12.02,
@@ -103,31 +103,31 @@
     "common_name": "Northern Flicker",
     "detections": 11,
     "left_pct": 57.559,
-    "top_pct": 63.719,
+    "top_pct": 63.615,
     "width_pct": 11.363,
     "height_pct": 13.359,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
   {
-    "common_name": "Bushtit",
-    "detections": 11,
-    "left_pct": 46.162,
-    "top_pct": 41.378,
-    "width_pct": 6.664,
-    "height_pct": 11.023,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/bushti"
-  },
-  {
     "common_name": "Belted Kingfisher",
-    "detections": 10,
+    "detections": 11,
     "left_pct": 69.77,
-    "top_pct": 63.615,
+    "top_pct": 65.382,
     "width_pct": 12.016,
-    "height_pct": 13.568,
+    "height_pct": 9.825,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
+  },
+  {
+    "common_name": "Bushtit",
+    "detections": 11,
+    "left_pct": 46.52,
+    "top_pct": 40.647,
+    "width_pct": 5.947,
+    "height_pct": 12.484,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/bushti"
   },
   {
     "common_name": "Savannah Sparrow",
@@ -233,7 +233,7 @@
     "common_name": "Virginia Rail",
     "detections": 1,
     "left_pct": 64.971,
-    "top_pct": 78.456,
+    "top_pct": 78.247,
     "width_pct": 9.404,
     "height_pct": 11.294,
     "site_name": "eBird",
