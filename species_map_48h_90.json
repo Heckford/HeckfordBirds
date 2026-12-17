@@ -22,7 +22,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 19,
-    "left_pct": 62.257,
+    "left_pct": 65.332,
     "top_pct": 18.215,
     "width_pct": 9.103,
     "height_pct": 19.705,
@@ -42,7 +42,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 5,
-    "left_pct": 28.639,
+    "left_pct": 22.77,
     "top_pct": 67.55,
     "width_pct": 11.499,
     "height_pct": 17.748,
@@ -52,7 +52,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 4,
-    "left_pct": 59.463,
+    "left_pct": 62.537,
     "top_pct": 47.653,
     "width_pct": 14.693,
     "height_pct": 11.838,
@@ -62,7 +62,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 3,
-    "left_pct": 59.862,
+    "left_pct": 62.936,
     "top_pct": 61.048,
     "width_pct": 13.894,
     "height_pct": 15.621,
@@ -72,7 +72,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 3,
-    "left_pct": 59.862,
+    "left_pct": 62.936,
     "top_pct": 78.226,
     "width_pct": 13.894,
     "height_pct": 14.76,
@@ -82,11 +82,21 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 1,
-    "left_pct": 41.176,
+    "left_pct": 35.307,
     "top_pct": 69.596,
     "width_pct": 12.297,
     "height_pct": 13.657,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 1,
+    "left_pct": 48.642,
+    "top_pct": 70.348,
+    "width_pct": 10.7,
+    "height_pct": 12.152,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
   }
 ]
