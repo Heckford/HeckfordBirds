@@ -31,17 +31,17 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 10512,
+    "detections": 10520,
     "left_pct": 26.613,
     "top_pct": 26.282,
     "width_pct": 4.033,
-    "height_pct": 7.584,
+    "height_pct": 7.585,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 9087,
+    "detections": 9088,
     "left_pct": 74.249,
     "top_pct": 49.887,
     "width_pct": 5.793,
@@ -51,7 +51,7 @@
   },
   {
     "common_name": "Red-breasted Nuthatch",
-    "detections": 9021,
+    "detections": 9022,
     "left_pct": 31.123,
     "top_pct": 26.589,
     "width_pct": 6.673,
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3203,
+    "detections": 3211,
     "left_pct": 12.699,
-    "top_pct": 35.496,
+    "top_pct": 35.495,
     "width_pct": 4.62,
-    "height_pct": 6.501,
+    "height_pct": 6.502,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
