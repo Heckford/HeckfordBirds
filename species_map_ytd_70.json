@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 6347,
+    "detections": 6348,
     "left_pct": 4.692,
     "top_pct": 22.221,
     "width_pct": 10.675,
@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 6206,
+    "detections": 6207,
     "left_pct": 16.016,
     "top_pct": 21.574,
     "width_pct": 9.478,
@@ -32,7 +32,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 2710,
-    "left_pct": 26.143,
+    "left_pct": 26.142,
     "top_pct": 21.45,
     "width_pct": 5.487,
     "height_pct": 10.634,
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 1449,
+    "detections": 1450,
     "left_pct": 88.499,
     "top_pct": 60.238,
     "width_pct": 7.084,
-    "height_pct": 9.435,
+    "height_pct": 9.436,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -94,8 +94,8 @@
     "detections": 1174,
     "left_pct": 49.395,
     "top_pct": 15.695,
-    "width_pct": 5.026,
-    "height_pct": 8.465,
+    "width_pct": 5.025,
+    "height_pct": 8.464,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -112,7 +112,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 471,
-    "left_pct": 71.238,
+    "left_pct": 71.239,
     "top_pct": 71.273,
     "width_pct": 7.483,
     "height_pct": 6.604,
@@ -124,7 +124,7 @@
     "detections": 422,
     "left_pct": 20.481,
     "top_pct": 33.057,
-    "width_pct": 6.285,
+    "width_pct": 6.286,
     "height_pct": 8.513,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
@@ -142,7 +142,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 149,
-    "left_pct": 33.95,
+    "left_pct": 33.949,
     "top_pct": 33.495,
     "width_pct": 5.088,
     "height_pct": 7.638,
@@ -174,7 +174,7 @@
     "detections": 71,
     "left_pct": 72.161,
     "top_pct": 15.695,
-    "width_pct": 6.285,
+    "width_pct": 6.286,
     "height_pct": 7.287,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/truswa"
@@ -192,7 +192,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 68,
-    "left_pct": 11.257,
+    "left_pct": 11.256,
     "top_pct": 43.445,
     "width_pct": 8.68,
     "height_pct": 6.357,
@@ -215,7 +215,7 @@
     "left_pct": 55.149,
     "top_pct": 54.551,
     "width_pct": 8.68,
-    "height_pct": 7.273,
+    "height_pct": 7.272,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/glwgul"
   },
@@ -443,7 +443,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 5,
     "left_pct": 87.102,
-    "top_pct": 71.55,
+    "top_pct": 71.549,
     "width_pct": 9.478,
     "height_pct": 6.052,
     "site_name": "eBird",
@@ -504,7 +504,7 @@
     "detections": 3,
     "left_pct": 77.3,
     "top_pct": 33.191,
-    "width_pct": 6.285,
+    "width_pct": 6.286,
     "height_pct": 5.778,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cacgoo1"
@@ -562,7 +562,7 @@
   {
     "common_name": "Tundra Swan",
     "detections": 2,
-    "left_pct": 90.768,
+    "left_pct": 90.769,
     "top_pct": 33.22,
     "width_pct": 5.088,
     "height_pct": 5.72,
@@ -684,7 +684,7 @@
     "detections": 1,
     "left_pct": 29.684,
     "top_pct": 68.13,
-    "width_pct": 6.285,
+    "width_pct": 6.286,
     "height_pct": 5.836,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/redpol1"
@@ -694,7 +694,7 @@
     "detections": 1,
     "left_pct": 89.496,
     "top_pct": 78.894,
-    "width_pct": 6.285,
+    "width_pct": 6.286,
     "height_pct": 6.505,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sancra"
@@ -792,7 +792,7 @@
   {
     "common_name": "Black-billed Magpie",
     "detections": 1,
-    "left_pct": 14.021,
+    "left_pct": 14.02,
     "top_pct": 76.144,
     "width_pct": 8.281,
     "height_pct": 5.634,
@@ -852,7 +852,7 @@
   {
     "common_name": "Mourning Dove",
     "detections": 1,
-    "left_pct": 83.834,
+    "left_pct": 83.835,
     "top_pct": 86.604,
     "width_pct": 5.886,
     "height_pct": 6.162,
