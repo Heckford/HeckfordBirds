@@ -383,9 +383,9 @@
     "common_name": "Great Horned Owl",
     "detections": 5,
     "left_pct": 54.779,
-    "top_pct": 27.821,
+    "top_pct": 28.712,
     "width_pct": 7.505,
-    "height_pct": 8.009,
+    "height_pct": 6.228,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
   },
@@ -503,9 +503,9 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 2,
     "left_pct": 68.284,
-    "top_pct": 75.529,
+    "top_pct": 75.625,
     "width_pct": 10.042,
-    "height_pct": 6.262,
+    "height_pct": 6.068,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
   },

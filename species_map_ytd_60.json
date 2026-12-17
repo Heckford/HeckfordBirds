@@ -513,9 +513,9 @@
     "common_name": "Orange-crowned Warbler",
     "detections": 6,
     "left_pct": 35.531,
-    "top_pct": 56.113,
+    "top_pct": 56.078,
     "width_pct": 8.544,
-    "height_pct": 5.218,
+    "height_pct": 5.287,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/orcwar"
   },
@@ -573,9 +573,9 @@
     "common_name": "White-throated Sparrow",
     "detections": 5,
     "left_pct": 16.42,
-    "top_pct": 63.416,
+    "top_pct": 63.552,
     "width_pct": 8.544,
-    "height_pct": 5.407,
+    "height_pct": 5.135,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whtspa"
   },
