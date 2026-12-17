@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34645,
+    "detections": 34646,
     "left_pct": 6.044,
     "top_pct": 26.585,
     "width_pct": 6.966,
@@ -11,9 +11,9 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 28428,
+    "detections": 28434,
     "left_pct": 13.487,
-    "top_pct": 25.999,
+    "top_pct": 25.998,
     "width_pct": 7.846,
     "height_pct": 8.152,
     "site_name": "eBird",
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 10522,
+    "detections": 10524,
     "left_pct": 26.613,
     "top_pct": 26.283,
     "width_pct": 4.033,
@@ -272,7 +272,7 @@
   {
     "common_name": "Savannah Sparrow",
     "detections": 227,
-    "left_pct": 8.446,
+    "left_pct": 8.445,
     "top_pct": 43.179,
     "width_pct": 5.206,
     "height_pct": 5.648,
@@ -344,7 +344,7 @@
     "detections": 147,
     "left_pct": 91.591,
     "top_pct": 15.179,
-    "width_pct": 2.566,
+    "width_pct": 2.567,
     "height_pct": 5.427,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mallar3"
@@ -1184,7 +1184,7 @@
     "detections": 2,
     "left_pct": 89.776,
     "top_pct": 34.443,
-    "width_pct": 2.566,
+    "width_pct": 2.567,
     "height_pct": 4.531,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gadwal"

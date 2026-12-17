@@ -60,22 +60,32 @@
     "target_url": "https://ebird.org/species/belkin1"
   },
   {
+    "common_name": "Spotted Towhee",
+    "detections": 9,
+    "left_pct": 15.409,
+    "top_pct": 43.799,
+    "width_pct": 11.429,
+    "height_pct": 14.965,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/spotow"
+  },
+  {
     "common_name": "Anna's Hummingbird",
     "detections": 8,
     "left_pct": 53.11,
-    "top_pct": 63.151,
+    "top_pct": 63.35,
     "width_pct": 14.398,
-    "height_pct": 14.956,
+    "height_pct": 12.558,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 8,
-    "left_pct": 15.409,
-    "top_pct": 44.348,
+    "left_pct": 27.803,
+    "top_pct": 42.814,
     "width_pct": 10.687,
-    "height_pct": 13.866,
+    "height_pct": 16.934,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -85,19 +95,9 @@
     "left_pct": 68.473,
     "top_pct": 62.268,
     "width_pct": 12.914,
-    "height_pct": 16.722,
+    "height_pct": 14.722,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
-  },
-  {
-    "common_name": "Spotted Towhee",
-    "detections": 8,
-    "left_pct": 27.06,
-    "top_pct": 43.317,
-    "width_pct": 11.429,
-    "height_pct": 15.928,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/spotow"
   },
   {
     "common_name": "Hermit Thrush",
