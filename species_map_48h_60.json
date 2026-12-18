@@ -70,24 +70,24 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Steller's Jay",
-    "detections": 9,
-    "left_pct": 28.433,
-    "top_pct": 44.301,
-    "width_pct": 10.705,
-    "height_pct": 13.948,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/stejay"
-  },
-  {
     "common_name": "Hairy Woodpecker",
     "detections": 9,
     "left_pct": 68.46,
     "top_pct": 38.025,
     "width_pct": 12.935,
-    "height_pct": 16.83,
+    "height_pct": 14.812,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
+  },
+  {
+    "common_name": "Steller's Jay",
+    "detections": 8,
+    "left_pct": 28.433,
+    "top_pct": 42.851,
+    "width_pct": 10.705,
+    "height_pct": 16.848,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Common Raven",
@@ -143,7 +143,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 1,
     "left_pct": 82.362,
-    "top_pct": 39.624,
+    "top_pct": 38.615,
     "width_pct": 13.679,
     "height_pct": 13.632,
     "site_name": "eBird",
