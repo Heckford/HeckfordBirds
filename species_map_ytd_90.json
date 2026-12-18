@@ -20,24 +20,24 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 1238,
+    "left_pct": 66.679,
+    "top_pct": 45.296,
+    "width_pct": 8.028,
+    "height_pct": 10.263,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 1237,
     "left_pct": 36.777,
-    "top_pct": 32.484,
+    "top_pct": 32.084,
     "width_pct": 9.654,
-    "height_pct": 8.724,
+    "height_pct": 9.523,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
-  },
-  {
-    "common_name": "Anna's Hummingbird",
-    "detections": 1235,
-    "left_pct": 66.679,
-    "top_pct": 46.194,
-    "width_pct": 8.028,
-    "height_pct": 8.467,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Northern Flicker",
