@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34733,
+    "detections": 34735,
     "left_pct": 8.227,
     "top_pct": 27.976,
     "width_pct": 6.62,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 10571,
+    "detections": 10594,
     "left_pct": 27.774,
-    "top_pct": 27.688,
+    "top_pct": 27.687,
     "width_pct": 3.833,
-    "height_pct": 7.209,
+    "height_pct": 7.21,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -135,7 +135,7 @@
     "left_pct": 52.064,
     "top_pct": 14.559,
     "width_pct": 3.275,
-    "height_pct": 5.457,
+    "height_pct": 5.456,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -212,7 +212,7 @@
   {
     "common_name": "Killdeer",
     "detections": 396,
-    "left_pct": 55.997,
+    "left_pct": 55.998,
     "top_pct": 42.797,
     "width_pct": 2.761,
     "height_pct": 4.886,
@@ -292,7 +292,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 218,
-    "left_pct": 22.984,
+    "left_pct": 22.983,
     "top_pct": 44.221,
     "width_pct": 6.063,
     "height_pct": 4.412,
@@ -372,7 +372,7 @@
   {
     "common_name": "Bushtit",
     "detections": 126,
-    "left_pct": 15.764,
+    "left_pct": 15.763,
     "top_pct": 50.215,
     "width_pct": 2.628,
     "height_pct": 4.477,
@@ -412,7 +412,7 @@
   {
     "common_name": "Vesper Bats",
     "detections": 118,
-    "left_pct": 58.202,
+    "left_pct": 58.203,
     "top_pct": 74.154,
     "width_pct": 3.554,
     "height_pct": 3.967,
@@ -433,7 +433,7 @@
     "common_name": "House Finch",
     "detections": 114,
     "left_pct": 24.245,
-    "top_pct": 50.064,
+    "top_pct": 50.063,
     "width_pct": 3.554,
     "height_pct": 4.78,
     "site_name": "eBird",
@@ -512,7 +512,7 @@
   {
     "common_name": "Swainson's Thrush",
     "detections": 67,
-    "left_pct": 8.646,
+    "left_pct": 8.645,
     "top_pct": 56.267,
     "width_pct": 5.226,
     "height_pct": 4.394,
@@ -605,7 +605,7 @@
     "left_pct": 49.782,
     "top_pct": 20.933,
     "width_pct": 4.948,
-    "height_pct": 5.328,
+    "height_pct": 5.327,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/perfal"
   },
@@ -643,7 +643,7 @@
     "common_name": "Rufous Hummingbird",
     "detections": 34,
     "left_pct": 83.985,
-    "top_pct": 63.347,
+    "top_pct": 63.346,
     "width_pct": 5.505,
     "height_pct": 4.681,
     "site_name": "eBird",
@@ -723,7 +723,7 @@
     "common_name": "Sandhill Crane",
     "detections": 26,
     "left_pct": 72.016,
-    "top_pct": 68.89,
+    "top_pct": 68.889,
     "width_pct": 4.39,
     "height_pct": 5.338,
     "site_name": "eBird",
@@ -1182,7 +1182,7 @@
   {
     "common_name": "Gadwall",
     "detections": 2,
-    "left_pct": 87.8,
+    "left_pct": 87.801,
     "top_pct": 33.302,
     "width_pct": 2.439,
     "height_pct": 4.306,
@@ -1192,7 +1192,7 @@
   {
     "common_name": "Lincoln's Sparrow",
     "detections": 2,
-    "left_pct": 8.646,
+    "left_pct": 8.645,
     "top_pct": 78.182,
     "width_pct": 5.226,
     "height_pct": 4.584,
