@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2671,
+    "detections": 2678,
     "left_pct": 68.242,
-    "top_pct": 54.807,
+    "top_pct": 54.805,
     "width_pct": 7.964,
-    "height_pct": 10.626,
+    "height_pct": 10.629,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -72,7 +72,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 1427,
-    "left_pct": 7.848,
+    "left_pct": 7.646,
     "top_pct": 39.724,
     "width_pct": 5.55,
     "height_pct": 8.531,
@@ -92,7 +92,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 699,
-    "left_pct": 14.053,
+    "left_pct": 13.852,
     "top_pct": 39.33,
     "width_pct": 6.754,
     "height_pct": 9.317,
@@ -102,7 +102,7 @@
   {
     "common_name": "Red-breasted Nuthatch",
     "detections": 520,
-    "left_pct": 21.462,
+    "left_pct": 21.261,
     "top_pct": 40.307,
     "width_pct": 9.173,
     "height_pct": 7.365,
@@ -122,7 +122,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 202,
-    "left_pct": 31.291,
+    "left_pct": 31.089,
     "top_pct": 39.85,
     "width_pct": 6.351,
     "height_pct": 8.278,
@@ -130,29 +130,29 @@
     "target_url": "https://ebird.org/species/spotow"
   },
   {
-    "common_name": "Common Raven",
-    "detections": 109,
-    "left_pct": 38.297,
-    "top_pct": 39.526,
-    "width_pct": 5.544,
-    "height_pct": 8.925,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/comrav"
-  },
-  {
     "common_name": "Varied Thrush",
-    "detections": 108,
-    "left_pct": 8.052,
-    "top_pct": 50.509,
+    "detections": 113,
+    "left_pct": 38.095,
+    "top_pct": 40.161,
     "width_pct": 5.948,
-    "height_pct": 7.521,
+    "height_pct": 7.657,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
   {
+    "common_name": "Common Raven",
+    "detections": 109,
+    "left_pct": 8.254,
+    "top_pct": 50.137,
+    "width_pct": 5.544,
+    "height_pct": 8.265,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/comrav"
+  },
+  {
     "common_name": "Pine Siskin",
     "detections": 104,
-    "left_pct": 14.655,
+    "left_pct": 14.453,
     "top_pct": 50.377,
     "width_pct": 5.141,
     "height_pct": 7.786,
@@ -162,7 +162,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 87,
-    "left_pct": 20.451,
+    "left_pct": 20.25,
     "top_pct": 49.631,
     "width_pct": 5.948,
     "height_pct": 9.279,
@@ -202,7 +202,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 42,
-    "left_pct": 27.054,
+    "left_pct": 26.852,
     "top_pct": 50.935,
     "width_pct": 8.77,
     "height_pct": 6.67,
@@ -232,7 +232,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 29,
-    "left_pct": 36.479,
+    "left_pct": 36.278,
     "top_pct": 50.495,
     "width_pct": 7.157,
     "height_pct": 7.549,
