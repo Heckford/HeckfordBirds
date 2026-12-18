@@ -121,21 +121,21 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 201,
+    "detections": 202,
     "left_pct": 31.156,
-    "top_pct": 39.77,
+    "top_pct": 39.769,
     "width_pct": 6.328,
-    "height_pct": 8.246,
+    "height_pct": 8.249,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 119,
+    "detections": 120,
     "left_pct": 38.137,
-    "top_pct": 40.065,
+    "top_pct": 40.063,
     "width_pct": 5.927,
-    "height_pct": 7.656,
+    "height_pct": 7.66,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
