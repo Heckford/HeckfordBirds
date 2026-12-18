@@ -120,22 +120,12 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Belted Kingfisher",
-    "detections": 2,
-    "left_pct": 82.362,
-    "top_pct": 39.249,
-    "width_pct": 13.679,
-    "height_pct": 14.228,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/belkin1"
-  },
-  {
     "common_name": "Hermit Thrush",
     "detections": 1,
     "left_pct": 21.738,
-    "top_pct": 62.98,
+    "top_pct": 62.803,
     "width_pct": 10.705,
-    "height_pct": 12.514,
+    "height_pct": 12.866,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
@@ -148,6 +138,16 @@
     "height_pct": 9.954,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Eptesicus%20fuscus"
+  },
+  {
+    "common_name": "Belted Kingfisher",
+    "detections": 1,
+    "left_pct": 82.362,
+    "top_pct": 39.547,
+    "width_pct": 13.679,
+    "height_pct": 13.632,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "California Bat",
