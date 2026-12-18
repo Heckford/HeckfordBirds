@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 6,
+    "detections": 5,
     "left_pct": 66.61,
-    "top_pct": 40.023,
+    "top_pct": 40.101,
     "width_pct": 14.003,
-    "height_pct": 11.531,
+    "height_pct": 11.376,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3,
+    "detections": 2,
     "left_pct": 37.956,
-    "top_pct": 44.36,
+    "top_pct": 44.569,
     "width_pct": 11.72,
-    "height_pct": 14.036,
+    "height_pct": 13.617,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
