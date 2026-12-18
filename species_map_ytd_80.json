@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 2663,
+    "detections": 2665,
     "left_pct": 68.243,
     "top_pct": 54.81,
     "width_pct": 7.964,
-    "height_pct": 10.623,
+    "height_pct": 10.624,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 115,
+    "detections": 119,
     "left_pct": 38.095,
-    "top_pct": 40.156,
+    "top_pct": 40.147,
     "width_pct": 5.948,
-    "height_pct": 7.666,
+    "height_pct": 7.683,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
