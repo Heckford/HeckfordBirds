@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 100,
-    "left_pct": 6.128,
+    "left_pct": 5.598,
     "top_pct": 20.417,
     "width_pct": 27.993,
     "height_pct": 27.407,
@@ -10,9 +10,29 @@
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
+    "common_name": "Northern Flicker",
+    "detections": 14,
+    "left_pct": 74.891,
+    "top_pct": 20.417,
+    "width_pct": 18.45,
+    "height_pct": 25.898,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/norfli"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 9,
+    "left_pct": 34.97,
+    "top_pct": 22.291,
+    "width_pct": 14.209,
+    "height_pct": 23.659,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
+  },
+  {
     "common_name": "Bald Eagle",
     "detections": 5,
-    "left_pct": 56.07,
+    "left_pct": 55.54,
     "top_pct": 20.417,
     "width_pct": 12.088,
     "height_pct": 19.502,
@@ -22,27 +42,27 @@
   {
     "common_name": "Song Sparrow",
     "detections": 4,
-    "left_pct": 35.5,
-    "top_pct": 24.077,
+    "left_pct": 12.49,
+    "top_pct": 49.908,
     "width_pct": 14.209,
     "height_pct": 20.086,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
-    "common_name": "Northern Flicker",
-    "detections": 3,
-    "left_pct": 74.891,
-    "top_pct": 20.417,
-    "width_pct": 18.45,
-    "height_pct": 21.231,
+    "common_name": "Anna's Hummingbird",
+    "detections": 2,
+    "left_pct": 73.831,
+    "top_pct": 48.382,
+    "width_pct": 20.571,
+    "height_pct": 16.547,
     "site_name": "eBird",
-    "target_url": "https://ebird.org/species/norfli"
+    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Common Raven",
     "detections": 2,
-    "left_pct": 7.719,
+    "left_pct": 28.077,
     "top_pct": 49.891,
     "width_pct": 14.209,
     "height_pct": 20.119,
@@ -52,8 +72,8 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 2,
-    "left_pct": 23.306,
-    "top_pct": 50.808,
+    "left_pct": 6.128,
+    "top_pct": 72.629,
     "width_pct": 24.812,
     "height_pct": 18.286,
     "site_name": "eBird",
@@ -62,7 +82,7 @@
   {
     "common_name": "Big Brown Bat",
     "detections": 1,
-    "left_pct": 54.48,
+    "left_pct": 53.95,
     "top_pct": 52.842,
     "width_pct": 15.269,
     "height_pct": 14.198,
@@ -73,7 +93,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 1,
     "left_pct": 74.361,
-    "top_pct": 43.715,
+    "top_pct": 66.997,
     "width_pct": 19.51,
     "height_pct": 14.396,
     "site_name": "eBird",
@@ -82,7 +102,7 @@
   {
     "common_name": "California Bat",
     "detections": 1,
-    "left_pct": 53.95,
+    "left_pct": 53.42,
     "top_pct": 69.107,
     "width_pct": 16.329,
     "height_pct": 14.198,
@@ -92,21 +112,11 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 1,
-    "left_pct": 11.96,
+    "left_pct": 32.319,
     "top_pct": 72.079,
     "width_pct": 16.329,
     "height_pct": 19.387,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
-  },
-  {
-    "common_name": "Pacific Wren",
-    "detections": 1,
-    "left_pct": 29.668,
-    "top_pct": 72.467,
-    "width_pct": 14.209,
-    "height_pct": 18.61,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/pacwre1"
   }
 ]
