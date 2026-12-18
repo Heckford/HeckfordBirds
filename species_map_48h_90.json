@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 45,
-    "left_pct": 8.843,
+    "left_pct": 8.315,
     "top_pct": 26.709,
     "width_pct": 21.211,
     "height_pct": 22.319,
@@ -20,24 +20,24 @@
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
-    "common_name": "Pacific Wren",
-    "detections": 32,
-    "left_pct": 31.099,
-    "top_pct": 27.182,
-    "width_pct": 10.766,
-    "height_pct": 21.372,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/pacwre1"
-  },
-  {
     "common_name": "Anna's Hummingbird",
-    "detections": 31,
+    "detections": 32,
     "left_pct": 80.672,
-    "top_pct": 33.124,
+    "top_pct": 31.188,
     "width_pct": 15.587,
-    "height_pct": 17.071,
+    "height_pct": 20.943,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 32,
+    "left_pct": 30.571,
+    "top_pct": 28.948,
+    "width_pct": 11.822,
+    "height_pct": 17.84,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Northern Flicker",
