@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 9038,
+    "detections": 9039,
     "left_pct": 5.316,
     "top_pct": 29.445,
     "width_pct": 8.095,
@@ -25,7 +25,7 @@
     "left_pct": 72.635,
     "top_pct": 53.602,
     "width_pct": 6.732,
-    "height_pct": 9.074,
+    "height_pct": 9.073,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -33,7 +33,7 @@
     "common_name": "Song Sparrow",
     "detections": 3641,
     "left_pct": 23.637,
-    "top_pct": 28.982,
+    "top_pct": 28.983,
     "width_pct": 4.687,
     "height_pct": 9.036,
     "site_name": "eBird",
@@ -104,7 +104,7 @@
     "detections": 797,
     "left_pct": 7.872,
     "top_pct": 39.966,
-    "width_pct": 7.754,
+    "width_pct": 7.755,
     "height_pct": 6.161,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
@@ -114,7 +114,7 @@
     "detections": 665,
     "left_pct": 16.181,
     "top_pct": 39.086,
-    "width_pct": 5.368,
+    "width_pct": 5.369,
     "height_pct": 7.922,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
@@ -204,7 +204,7 @@
     "detections": 86,
     "left_pct": 76.789,
     "top_pct": 15.083,
-    "width_pct": 5.368,
+    "width_pct": 5.369,
     "height_pct": 7.181,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/truswa"
@@ -224,7 +224,7 @@
     "detections": 73,
     "left_pct": 13.454,
     "top_pct": 48.054,
-    "width_pct": 2.982,
+    "width_pct": 2.983,
     "height_pct": 6.274,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
@@ -235,7 +235,7 @@
     "left_pct": 16.99,
     "top_pct": 47.839,
     "width_pct": 7.414,
-    "height_pct": 6.705,
+    "height_pct": 6.704,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cowscj1"
   },
@@ -324,7 +324,7 @@
     "detections": 29,
     "left_pct": 89.657,
     "top_pct": 15.613,
-    "width_pct": 2.982,
+    "width_pct": 2.983,
     "height_pct": 6.121,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mallar3"
@@ -342,7 +342,7 @@
   {
     "common_name": "Barred Owl",
     "detections": 24,
-    "left_pct": 55.072,
+    "left_pct": 55.071,
     "top_pct": 15.204,
     "width_pct": 4.005,
     "height_pct": 6.872,
@@ -413,7 +413,7 @@
     "common_name": "Common Loon",
     "detections": 12,
     "left_pct": 81.284,
-    "top_pct": 23.51,
+    "top_pct": 23.509,
     "width_pct": 4.346,
     "height_pct": 5.744,
     "site_name": "eBird",
@@ -464,7 +464,7 @@
     "detections": 7,
     "left_pct": 60.556,
     "top_pct": 23.048,
-    "width_pct": 7.754,
+    "width_pct": 7.755,
     "height_pct": 6.12,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nswowl"
@@ -494,7 +494,7 @@
     "detections": 6,
     "left_pct": 82.477,
     "top_pct": 30.741,
-    "width_pct": 5.368,
+    "width_pct": 5.369,
     "height_pct": 5.011,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cacgoo1"
@@ -524,7 +524,7 @@
     "detections": 6,
     "left_pct": 5.316,
     "top_pct": 62.765,
-    "width_pct": 7.754,
+    "width_pct": 7.755,
     "height_pct": 5.59,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/yerwar"
@@ -682,9 +682,9 @@
   {
     "common_name": "American Robin",
     "detections": 3,
-    "left_pct": 5.998,
-    "top_pct": 69.611,
-    "width_pct": 5.368,
+    "left_pct": 5.997,
+    "top_pct": 69.61,
+    "width_pct": 5.369,
     "height_pct": 5.694,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amerob"
@@ -704,7 +704,7 @@
     "detections": 2,
     "left_pct": 11.92,
     "top_pct": 69.929,
-    "width_pct": 5.368,
+    "width_pct": 5.369,
     "height_pct": 5.057,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/redpol1"
@@ -714,7 +714,7 @@
     "detections": 2,
     "left_pct": 89.316,
     "top_pct": 72.046,
-    "width_pct": 5.368,
+    "width_pct": 5.369,
     "height_pct": 5.645,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sancra"
@@ -803,7 +803,7 @@
     "common_name": "European Starling",
     "detections": 2,
     "left_pct": 32.073,
-    "top_pct": 69.682,
+    "top_pct": 69.681,
     "width_pct": 6.391,
     "height_pct": 5.552,
     "site_name": "eBird",
@@ -862,9 +862,9 @@
   {
     "common_name": "Gadwall",
     "detections": 1,
-    "left_pct": 78.493,
+    "left_pct": 78.494,
     "top_pct": 43.198,
-    "width_pct": 2.982,
+    "width_pct": 2.983,
     "height_pct": 5.211,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gadwal"
@@ -874,7 +874,7 @@
     "detections": 1,
     "left_pct": 55.315,
     "top_pct": 90.753,
-    "width_pct": 5.368,
+    "width_pct": 5.369,
     "height_pct": 4.397,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis%20californicus"
@@ -944,7 +944,7 @@
     "detections": 1,
     "left_pct": 35.886,
     "top_pct": 76.407,
-    "width_pct": 7.754,
+    "width_pct": 7.755,
     "height_pct": 5.03,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amtspa"
