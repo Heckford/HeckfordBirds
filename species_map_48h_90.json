@@ -70,24 +70,24 @@
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
-    "common_name": "Belted Kingfisher",
-    "detections": 7,
-    "left_pct": 81.074,
-    "top_pct": 61.461,
-    "width_pct": 14.784,
-    "height_pct": 12.8,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/belkin1"
-  },
-  {
     "common_name": "Bald Eagle",
-    "detections": 5,
+    "detections": 7,
     "left_pct": 51.788,
     "top_pct": 26.709,
     "width_pct": 9.159,
-    "height_pct": 17.447,
+    "height_pct": 15.245,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
+  },
+  {
+    "common_name": "Belted Kingfisher",
+    "detections": 7,
+    "left_pct": 81.074,
+    "top_pct": 58.83,
+    "width_pct": 14.784,
+    "height_pct": 18.062,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/belkin1"
   },
   {
     "common_name": "Golden-crowned Kinglet",
@@ -123,7 +123,7 @@
     "common_name": "Big Brown Bat",
     "detections": 1,
     "left_pct": 50.583,
-    "top_pct": 53.948,
+    "top_pct": 51.746,
     "width_pct": 11.57,
     "height_pct": 10.758,
     "site_name": "iNaturalist",
@@ -133,7 +133,7 @@
     "common_name": "California Bat",
     "detections": 1,
     "left_pct": 50.181,
-    "top_pct": 66.273,
+    "top_pct": 64.071,
     "width_pct": 12.373,
     "height_pct": 10.758,
     "site_name": "iNaturalist",
