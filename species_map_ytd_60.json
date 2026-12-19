@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 7630,
+    "detections": 7632,
     "left_pct": 13.906,
     "top_pct": 25.447,
     "width_pct": 9.133,
@@ -181,11 +181,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 94,
+    "detections": 95,
     "left_pct": 37.805,
-    "top_pct": 36.72,
+    "top_pct": 36.718,
     "width_pct": 5.036,
-    "height_pct": 6.142,
+    "height_pct": 6.146,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -303,7 +303,7 @@
     "common_name": "Hermit Thrush",
     "detections": 33,
     "left_pct": 13.052,
-    "top_pct": 52.25,
+    "top_pct": 52.251,
     "width_pct": 5.036,
     "height_pct": 6.203,
     "site_name": "eBird",
@@ -340,24 +340,24 @@
     "target_url": "https://ebird.org/species/dowwoo"
   },
   {
-    "common_name": "Barred Owl",
+    "common_name": "Great Horned Owl",
     "detections": 24,
     "left_pct": 55.081,
-    "top_pct": 15.21,
-    "width_pct": 4.012,
-    "height_pct": 6.885,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
-  },
-  {
-    "common_name": "Great Horned Owl",
-    "detections": 23,
-    "left_pct": 59.647,
-    "top_pct": 15.452,
+    "top_pct": 15.242,
     "width_pct": 6.06,
-    "height_pct": 6.403,
+    "height_pct": 6.821,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
+  },
+  {
+    "common_name": "Barred Owl",
+    "detections": 24,
+    "left_pct": 61.696,
+    "top_pct": 15.801,
+    "width_pct": 4.012,
+    "height_pct": 5.703,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
   },
   {
     "common_name": "Dunlin",
@@ -663,7 +663,7 @@
     "common_name": "House Sparrow",
     "detections": 3,
     "left_pct": 5.413,
-    "top_pct": 66.615,
+    "top_pct": 66.616,
     "width_pct": 5.036,
     "height_pct": 5.331,
     "site_name": "eBird",
@@ -933,7 +933,7 @@
     "common_name": "American Tree Sparrow",
     "detections": 1,
     "left_pct": 35.18,
-    "top_pct": 73.188,
+    "top_pct": 73.189,
     "width_pct": 7.767,
     "height_pct": 5.213,
     "site_name": "eBird",
