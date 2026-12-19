@@ -11,17 +11,17 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 5998,
+    "detections": 5999,
     "left_pct": 18.248,
     "top_pct": 27.866,
     "width_pct": 8.554,
-    "height_pct": 9.345,
+    "height_pct": 9.346,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 4242,
+    "detections": 4243,
     "left_pct": 72.23,
     "top_pct": 56.123,
     "width_pct": 7.114,
@@ -170,24 +170,24 @@
     "target_url": "https://ebird.org/species/truswa"
   },
   {
-    "common_name": "Ruby-crowned Kinglet",
-    "detections": 68,
-    "left_pct": 8.234,
-    "top_pct": 48.448,
-    "width_pct": 7.834,
-    "height_pct": 5.739,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/ruckin"
-  },
-  {
     "common_name": "Varied Thrush",
-    "detections": 68,
-    "left_pct": 16.653,
-    "top_pct": 48.089,
+    "detections": 69,
+    "left_pct": 8.234,
+    "top_pct": 48.039,
     "width_pct": 5.313,
-    "height_pct": 6.458,
+    "height_pct": 6.558,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
+  },
+  {
+    "common_name": "Ruby-crowned Kinglet",
+    "detections": 68,
+    "left_pct": 14.132,
+    "top_pct": 48.294,
+    "width_pct": 7.834,
+    "height_pct": 6.047,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/ruckin"
   },
   {
     "common_name": "Glaucous-winged Gull",
@@ -683,7 +683,7 @@
     "common_name": "Sandhill Crane",
     "detections": 1,
     "left_pct": 87.808,
-    "top_pct": 75.867,
+    "top_pct": 75.868,
     "width_pct": 5.673,
     "height_pct": 6.39,
     "site_name": "eBird",
