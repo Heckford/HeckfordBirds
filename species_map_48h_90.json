@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 63,
+    "detections": 66,
     "left_pct": 74.83,
-    "top_pct": 18.814,
+    "top_pct": 18.724,
     "width_pct": 14.618,
-    "height_pct": 21.785,
+    "height_pct": 21.964,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -50,6 +50,26 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
+    "common_name": "Spotted Towhee",
+    "detections": 15,
+    "left_pct": 26.999,
+    "top_pct": 40.882,
+    "width_pct": 11.604,
+    "height_pct": 18.597,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/spotow"
+  },
+  {
+    "common_name": "Golden-crowned Kinglet",
+    "detections": 12,
+    "left_pct": 12.532,
+    "top_pct": 63.596,
+    "width_pct": 17.632,
+    "height_pct": 14.414,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/gockin"
+  },
+  {
     "common_name": "Northern Flicker",
     "detections": 11,
     "left_pct": 61.116,
@@ -58,26 +78,6 @@
     "height_pct": 17.465,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
-  },
-  {
-    "common_name": "Spotted Towhee",
-    "detections": 10,
-    "left_pct": 26.999,
-    "top_pct": 42.038,
-    "width_pct": 11.604,
-    "height_pct": 16.286,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/spotow"
-  },
-  {
-    "common_name": "Golden-crowned Kinglet",
-    "detections": 10,
-    "left_pct": 12.532,
-    "top_pct": 63.138,
-    "width_pct": 17.632,
-    "height_pct": 15.331,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Song Sparrow",
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 5,
+    "detections": 6,
     "left_pct": 47.741,
     "top_pct": 17.837,
     "width_pct": 8.59,
-    "height_pct": 16.294,
+    "height_pct": 16.651,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -113,7 +113,7 @@
     "common_name": "Big Brown Bat",
     "detections": 1,
     "left_pct": 46.611,
-    "top_pct": 43.314,
+    "top_pct": 43.671,
     "width_pct": 10.851,
     "height_pct": 10.09,
     "site_name": "iNaturalist",
@@ -123,7 +123,7 @@
     "common_name": "California Bat",
     "detections": 1,
     "left_pct": 46.234,
-    "top_pct": 54.873,
+    "top_pct": 55.23,
     "width_pct": 11.604,
     "height_pct": 10.09,
     "site_name": "iNaturalist",
