@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34852,
+    "detections": 34853,
     "left_pct": 7.986,
     "top_pct": 27.931,
     "width_pct": 6.64,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 28648,
+    "detections": 28685,
     "left_pct": 15.08,
-    "top_pct": 27.372,
+    "top_pct": 27.371,
     "width_pct": 7.478,
-    "height_pct": 7.772,
+    "height_pct": 7.773,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10162,
+    "detections": 10188,
     "left_pct": 73.23,
-    "top_pct": 48.048,
+    "top_pct": 48.047,
     "width_pct": 5.521,
-    "height_pct": 6.929,
+    "height_pct": 6.931,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3768,
+    "detections": 3773,
     "left_pct": 43.841,
     "top_pct": 28.026,
     "width_pct": 3.844,
-    "height_pct": 6.463,
+    "height_pct": 6.464,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2062,
+    "detections": 2065,
     "left_pct": 49.362,
-    "top_pct": 14.577,
+    "top_pct": 14.576,
     "width_pct": 3.285,
-    "height_pct": 5.474,
+    "height_pct": 5.475,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
