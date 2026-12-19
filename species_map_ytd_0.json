@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10362,
+    "detections": 10363,
     "left_pct": 73.23,
     "top_pct": 48.041,
     "width_pct": 5.521,
@@ -162,7 +162,7 @@
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 909,
-    "left_pct": 49.481,
+    "left_pct": 49.48,
     "top_pct": 42.232,
     "width_pct": 6.08,
     "height_pct": 5.713,
@@ -211,18 +211,18 @@
   },
   {
     "common_name": "Killdeer",
-    "detections": 396,
+    "detections": 398,
     "left_pct": 56.015,
-    "top_pct": 42.639,
-    "width_pct": 2.769,
-    "height_pct": 4.899,
+    "top_pct": 42.638,
+    "width_pct": 2.77,
+    "height_pct": 4.9,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/killde"
   },
   {
     "common_name": "Herring Gull",
     "detections": 340,
-    "left_pct": 59.238,
+    "left_pct": 59.239,
     "top_pct": 42.525,
     "width_pct": 3.844,
     "height_pct": 5.127,
@@ -462,7 +462,7 @@
   {
     "common_name": "Black Oystercatcher",
     "detections": 93,
-    "left_pct": 63.536,
+    "left_pct": 63.537,
     "top_pct": 42.905,
     "width_pct": 5.801,
     "height_pct": 4.368,
