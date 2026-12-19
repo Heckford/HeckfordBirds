@@ -72,7 +72,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 30,
-    "left_pct": 5.683,
+    "left_pct": 11.492,
     "top_pct": 68.241,
     "width_pct": 12.171,
     "height_pct": 20.727,
@@ -110,22 +110,12 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Common Raven",
-    "detections": 3,
-    "left_pct": 18.882,
-    "top_pct": 70.322,
-    "width_pct": 10.59,
-    "height_pct": 16.566,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/comrav"
-  },
-  {
     "common_name": "Great Horned Owl",
     "detections": 1,
     "left_pct": 49.388,
     "top_pct": 40.84,
     "width_pct": 13.751,
-    "height_pct": 15.277,
+    "height_pct": 14.355,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
   },
@@ -135,7 +125,7 @@
     "left_pct": 73.176,
     "top_pct": 69.625,
     "width_pct": 16.122,
-    "height_pct": 13.673,
+    "height_pct": 14.433,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pilwoo"
   },
@@ -143,7 +133,7 @@
     "common_name": "Big Brown Bat",
     "detections": 1,
     "left_pct": 50.573,
-    "top_pct": 65.749,
+    "top_pct": 64.827,
     "width_pct": 11.38,
     "height_pct": 10.582,
     "site_name": "iNaturalist",
@@ -153,7 +143,7 @@
     "common_name": "California Bat",
     "detections": 1,
     "left_pct": 50.178,
-    "top_pct": 77.872,
+    "top_pct": 76.95,
     "width_pct": 12.171,
     "height_pct": 10.582,
     "site_name": "iNaturalist",
@@ -162,10 +152,10 @@
   {
     "common_name": "Savannah Sparrow",
     "detections": 1,
-    "left_pct": 30.499,
-    "top_pct": 72.004,
+    "left_pct": 24.69,
+    "top_pct": 71.671,
     "width_pct": 13.751,
-    "height_pct": 13.201,
+    "height_pct": 13.866,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
   }
