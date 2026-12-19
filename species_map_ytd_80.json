@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 4777,
+    "detections": 4778,
     "left_pct": 9.965,
     "top_pct": 28.839,
     "width_pct": 10.62,
@@ -93,7 +93,7 @@
     "common_name": "Dark-eyed Junco",
     "detections": 657,
     "left_pct": 15.005,
-    "top_pct": 39.514,
+    "top_pct": 39.513,
     "width_pct": 6.65,
     "height_pct": 9.127,
     "site_name": "eBird",
@@ -152,7 +152,7 @@
   {
     "common_name": "Pine Siskin",
     "detections": 83,
-    "left_pct": 15.598,
+    "left_pct": 15.597,
     "top_pct": 50.398,
     "width_pct": 5.062,
     "height_pct": 7.56,
@@ -182,7 +182,7 @@
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 50,
-    "left_pct": 48.459,
+    "left_pct": 48.458,
     "top_pct": 47.514,
     "width_pct": 8.635,
     "height_pct": 7.505,
@@ -192,7 +192,7 @@
   {
     "common_name": "Myotis Bats",
     "detections": 48,
-    "left_pct": 50.444,
+    "left_pct": 50.443,
     "top_pct": 76.669,
     "width_pct": 5.062,
     "height_pct": 5.771,
@@ -330,24 +330,24 @@
     "target_url": "https://ebird.org/species/comloo"
   },
   {
+    "common_name": "Hermit Thrush",
+    "detections": 8,
+    "left_pct": 38.757,
+    "top_pct": 60.11,
+    "width_pct": 5.856,
+    "height_pct": 6.711,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/herthr"
+  },
+  {
     "common_name": "Barred Owl",
     "detections": 8,
     "left_pct": 51.907,
-    "top_pct": 17.521,
+    "top_pct": 16.871,
     "width_pct": 4.665,
-    "height_pct": 6.438,
+    "height_pct": 7.738,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
-  },
-  {
-    "common_name": "Hermit Thrush",
-    "detections": 7,
-    "left_pct": 38.757,
-    "top_pct": 60.038,
-    "width_pct": 5.856,
-    "height_pct": 6.856,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/herthr"
   },
   {
     "common_name": "Northern Pygmy-Owl",
@@ -363,7 +363,7 @@
     "common_name": "Savannah Sparrow",
     "detections": 7,
     "left_pct": 12.149,
-    "top_pct": 68.215,
+    "top_pct": 68.214,
     "width_pct": 7.047,
     "height_pct": 6.627,
     "site_name": "eBird",
@@ -402,7 +402,7 @@
   {
     "common_name": "Mallard",
     "detections": 4,
-    "left_pct": 73.593,
+    "left_pct": 73.594,
     "top_pct": 24.099,
     "width_pct": 3.474,
     "height_pct": 6.682,
@@ -432,7 +432,7 @@
   {
     "common_name": "Cedar Waxwing",
     "detections": 2,
-    "left_pct": 19.841,
+    "left_pct": 19.84,
     "top_pct": 68.277,
     "width_pct": 5.856,
     "height_pct": 6.503,
@@ -565,7 +565,7 @@
     "left_pct": 31.651,
     "top_pct": 68.726,
     "width_pct": 9.429,
-    "height_pct": 5.604,
+    "height_pct": 5.605,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whwcro"
   },
@@ -592,10 +592,10 @@
   {
     "common_name": "Whimbrel",
     "detections": 1,
-    "left_pct": 49.65,
+    "left_pct": 49.649,
     "top_pct": 64.214,
     "width_pct": 3.871,
-    "height_pct": 5.604,
+    "height_pct": 5.605,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whimbr5"
   },
@@ -605,7 +605,7 @@
     "left_pct": 23.488,
     "top_pct": 76.236,
     "width_pct": 5.459,
-    "height_pct": 5.604,
+    "height_pct": 5.605,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/snobun"
   },

@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 6234,
+    "detections": 6235,
     "left_pct": 8.023,
     "top_pct": 28.481,
     "width_pct": 9.636,
@@ -12,10 +12,10 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 5983,
-    "left_pct": 18.245,
+    "left_pct": 18.244,
     "top_pct": 27.907,
     "width_pct": 8.555,
-    "height_pct": 9.356,
+    "height_pct": 9.355,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -75,7 +75,7 @@
     "left_pct": 86.911,
     "top_pct": 55.665,
     "width_pct": 6.394,
-    "height_pct": 8.633,
+    "height_pct": 8.632,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -162,7 +162,7 @@
   {
     "common_name": "Varied Thrush",
     "detections": 74,
-    "left_pct": 8.229,
+    "left_pct": 8.228,
     "top_pct": 47.823,
     "width_pct": 5.313,
     "height_pct": 6.492,
@@ -212,8 +212,8 @@
   {
     "common_name": "Wood Duck",
     "detections": 59,
-    "left_pct": 78.423,
-    "top_pct": 15.476,
+    "left_pct": 78.424,
+    "top_pct": 15.477,
     "width_pct": 3.872,
     "height_pct": 6.288,
     "site_name": "eBird",
@@ -233,7 +233,7 @@
     "common_name": "Bushtit",
     "detections": 48,
     "left_pct": 22.547,
-    "top_pct": 48.141,
+    "top_pct": 48.14,
     "width_pct": 3.462,
     "height_pct": 5.857,
     "site_name": "eBird",
@@ -242,7 +242,7 @@
   {
     "common_name": "Golden-crowned Sparrow",
     "detections": 40,
-    "left_pct": 26.595,
+    "left_pct": 26.594,
     "top_pct": 47.678,
     "width_pct": 8.555,
     "height_pct": 6.782,
@@ -272,7 +272,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 34,
-    "left_pct": 5.795,
+    "left_pct": 5.794,
     "top_pct": 55.387,
     "width_pct": 6.394,
     "height_pct": 6.741,
@@ -311,11 +311,11 @@
   },
   {
     "common_name": "Hermit Thrush",
-    "detections": 17,
-    "left_pct": 25.652,
-    "top_pct": 55.635,
+    "detections": 18,
+    "left_pct": 25.651,
+    "top_pct": 55.627,
     "width_pct": 5.313,
-    "height_pct": 6.245,
+    "height_pct": 6.26,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
   },
@@ -382,7 +382,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 11,
-    "left_pct": 60.322,
+    "left_pct": 60.323,
     "top_pct": 16.363,
     "width_pct": 6.394,
     "height_pct": 7.014,
@@ -502,7 +502,7 @@
   {
     "common_name": "Cackling Goose",
     "detections": 3,
-    "left_pct": 76.802,
+    "left_pct": 76.803,
     "top_pct": 31.075,
     "width_pct": 5.673,
     "height_pct": 5.216,
@@ -565,7 +565,7 @@
     "left_pct": 22.702,
     "top_pct": 63.077,
     "width_pct": 4.233,
-    "height_pct": 6.18,
+    "height_pct": 6.181,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eamwre1"
   },
