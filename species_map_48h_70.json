@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Savannah Sparrow",
-    "detections": 2,
+    "detections": 3,
     "left_pct": 34.139,
-    "top_pct": 61.626,
+    "top_pct": 61.479,
     "width_pct": 10.346,
-    "height_pct": 10.355,
+    "height_pct": 10.65,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
   },
