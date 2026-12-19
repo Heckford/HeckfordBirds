@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 3220,
+    "detections": 3221,
     "left_pct": 18.581,
     "top_pct": 32.21,
     "width_pct": 10.875,
@@ -13,9 +13,9 @@
     "common_name": "Steller's Jay",
     "detections": 1257,
     "left_pct": 30.117,
-    "top_pct": 32.104,
+    "top_pct": 32.105,
     "width_pct": 5.997,
-    "height_pct": 9.475,
+    "height_pct": 9.474,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 1180,
+    "detections": 1183,
     "left_pct": 66.681,
-    "top_pct": 46.421,
+    "top_pct": 46.42,
     "width_pct": 8.029,
-    "height_pct": 8.44,
+    "height_pct": 8.442,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -43,7 +43,7 @@
     "common_name": "Northern Flicker",
     "detections": 1065,
     "left_pct": 75.371,
-    "top_pct": 45.342,
+    "top_pct": 45.343,
     "width_pct": 7.216,
     "height_pct": 10.598,
     "site_name": "eBird",
@@ -62,7 +62,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 1039,
-    "left_pct": 66.884,
+    "left_pct": 66.885,
     "top_pct": 56.931,
     "width_pct": 7.216,
     "height_pct": 11.374,
@@ -122,7 +122,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 93,
-    "left_pct": 16.6,
+    "left_pct": 16.599,
     "top_pct": 53.17,
     "width_pct": 6.403,
     "height_pct": 8.079,
@@ -144,7 +144,7 @@
     "detections": 45,
     "left_pct": 51.664,
     "top_pct": 76.147,
-    "width_pct": 5.183,
+    "width_pct": 5.184,
     "height_pct": 5.97,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
@@ -154,18 +154,18 @@
     "detections": 44,
     "left_pct": 29.914,
     "top_pct": 53.42,
-    "width_pct": 5.183,
+    "width_pct": 5.184,
     "height_pct": 7.578,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 40,
+    "detections": 41,
     "left_pct": 35.758,
-    "top_pct": 53.575,
+    "top_pct": 53.57,
     "width_pct": 5.997,
-    "height_pct": 7.268,
+    "height_pct": 7.279,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },
@@ -202,7 +202,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 19,
-    "left_pct": 17.286,
+    "left_pct": 17.285,
     "top_pct": 62.684,
     "width_pct": 7.216,
     "height_pct": 7.66,
@@ -234,7 +234,7 @@
     "detections": 12,
     "left_pct": 57.508,
     "top_pct": 76.313,
-    "width_pct": 5.183,
+    "width_pct": 5.184,
     "height_pct": 5.637,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
@@ -242,7 +242,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 11,
-    "left_pct": 34.666,
+    "left_pct": 34.665,
     "top_pct": 62.793,
     "width_pct": 8.842,
     "height_pct": 7.442,
@@ -284,7 +284,7 @@
     "detections": 6,
     "left_pct": 76.184,
     "top_pct": 26.087,
-    "width_pct": 5.183,
+    "width_pct": 5.184,
     "height_pct": 5.183,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
@@ -323,7 +323,7 @@
     "common_name": "Golden-crowned Sparrow",
     "detections": 4,
     "left_pct": 20.411,
-    "top_pct": 71.335,
+    "top_pct": 71.334,
     "width_pct": 9.656,
     "height_pct": 7.007,
     "site_name": "eBird",
@@ -433,7 +433,7 @@
     "common_name": "Savannah Sparrow",
     "detections": 1,
     "left_pct": 37.384,
-    "top_pct": 71.497,
+    "top_pct": 71.496,
     "width_pct": 7.216,
     "height_pct": 6.684,
     "site_name": "eBird",
