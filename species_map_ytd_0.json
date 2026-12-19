@@ -31,21 +31,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 10687,
+    "detections": 10760,
     "left_pct": 27.777,
-    "top_pct": 27.682,
+    "top_pct": 27.68,
     "width_pct": 3.832,
-    "height_pct": 7.213,
+    "height_pct": 7.218,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 9860,
+    "detections": 9928,
     "left_pct": 73.041,
-    "top_pct": 47.946,
+    "top_pct": 47.944,
     "width_pct": 5.505,
-    "height_pct": 6.888,
+    "height_pct": 6.892,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3434,
+    "detections": 3440,
     "left_pct": 14.556,
     "top_pct": 36.422,
     "width_pct": 4.39,
-    "height_pct": 6.208,
+    "height_pct": 6.209,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -461,11 +461,11 @@
   },
   {
     "common_name": "Black Oystercatcher",
-    "detections": 92,
+    "detections": 93,
     "left_pct": 63.495,
-    "top_pct": 43.072,
+    "top_pct": 43.071,
     "width_pct": 5.783,
-    "height_pct": 4.353,
+    "height_pct": 4.355,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/blkoys"
   },
