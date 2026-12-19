@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 6071,
+    "detections": 6072,
     "left_pct": 18.418,
     "top_pct": 27.027,
     "width_pct": 8.808,
@@ -81,9 +81,9 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 1177,
+    "detections": 1178,
     "left_pct": 6.712,
-    "top_pct": 38.517,
+    "top_pct": 38.516,
     "width_pct": 6.212,
     "height_pct": 7.541,
     "site_name": "eBird",
@@ -290,24 +290,24 @@
     "target_url": "https://ebird.org/species/amecro"
   },
   {
+    "common_name": "Savannah Sparrow",
+    "detections": 24,
+    "left_pct": 18.858,
+    "top_pct": 56.023,
+    "width_pct": 6.583,
+    "height_pct": 6.797,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/savspa"
+  },
+  {
     "common_name": "Downy Woodpecker",
     "detections": 23,
     "left_pct": 78.407,
-    "top_pct": 68.279,
+    "top_pct": 67.427,
     "width_pct": 6.583,
-    "height_pct": 6.074,
+    "height_pct": 7.777,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dowwoo"
-  },
-  {
-    "common_name": "Savannah Sparrow",
-    "detections": 23,
-    "left_pct": 18.858,
-    "top_pct": 56.191,
-    "width_pct": 6.583,
-    "height_pct": 6.461,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/savspa"
   },
   {
     "common_name": "Hermit Thrush",

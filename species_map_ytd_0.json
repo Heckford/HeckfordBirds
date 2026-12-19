@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34785,
+    "detections": 34786,
     "left_pct": 8.23,
     "top_pct": 27.973,
     "width_pct": 6.62,
@@ -62,7 +62,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 8935,
-    "left_pct": 79,
+    "left_pct": 79.001,
     "top_pct": 47.819,
     "width_pct": 4.947,
     "height_pct": 7.15,
@@ -1052,7 +1052,7 @@
   {
     "common_name": "Common Goldeneye",
     "detections": 3,
-    "left_pct": 82.397,
+    "left_pct": 82.398,
     "top_pct": 33.253,
     "width_pct": 4.947,
     "height_pct": 4.399,
@@ -1272,7 +1272,7 @@
   {
     "common_name": "Sooty Shearwater",
     "detections": 1,
-    "left_pct": 79,
+    "left_pct": 79.001,
     "top_pct": 39.163,
     "width_pct": 4.947,
     "height_pct": 3.935,
