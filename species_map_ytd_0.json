@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10188,
+    "detections": 10205,
     "left_pct": 73.23,
     "top_pct": 48.047,
     "width_pct": 5.521,
-    "height_pct": 6.931,
+    "height_pct": 6.932,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -71,21 +71,21 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5157,
+    "detections": 5164,
     "left_pct": 38.704,
     "top_pct": 27.985,
     "width_pct": 4.683,
-    "height_pct": 6.545,
+    "height_pct": 6.546,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3773,
+    "detections": 3824,
     "left_pct": 43.841,
-    "top_pct": 28.026,
+    "top_pct": 28.022,
     "width_pct": 3.844,
-    "height_pct": 6.464,
+    "height_pct": 6.471,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2065,
+    "detections": 2074,
     "left_pct": 49.362,
     "top_pct": 14.576,
     "width_pct": 3.285,
-    "height_pct": 5.475,
+    "height_pct": 5.476,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
