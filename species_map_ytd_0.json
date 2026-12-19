@@ -31,21 +31,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 10881,
+    "detections": 10929,
     "left_pct": 27.591,
-    "top_pct": 27.633,
+    "top_pct": 27.632,
     "width_pct": 3.844,
-    "height_pct": 7.248,
+    "height_pct": 7.252,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10242,
+    "detections": 10254,
     "left_pct": 73.23,
-    "top_pct": 48.046,
+    "top_pct": 48.045,
     "width_pct": 5.521,
-    "height_pct": 6.934,
+    "height_pct": 6.935,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3450,
+    "detections": 3478,
     "left_pct": 14.329,
-    "top_pct": 36.406,
+    "top_pct": 36.404,
     "width_pct": 4.403,
-    "height_pct": 6.23,
+    "height_pct": 6.234,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2097,
+    "detections": 2106,
     "left_pct": 49.362,
-    "top_pct": 14.574,
+    "top_pct": 14.573,
     "width_pct": 3.285,
-    "height_pct": 5.481,
+    "height_pct": 5.482,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
