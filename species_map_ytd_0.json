@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10693,
+    "detections": 10694,
     "left_pct": 73.614,
     "top_pct": 48.032,
     "width_pct": 5.521,
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3526,
+    "detections": 3536,
     "left_pct": 7.323,
-    "top_pct": 36.275,
+    "top_pct": 36.274,
     "width_pct": 4.403,
-    "height_pct": 6.732,
+    "height_pct": 6.733,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -281,11 +281,11 @@
   },
   {
     "common_name": "Golden-crowned Sparrow",
-    "detections": 228,
+    "detections": 229,
     "left_pct": 8.171,
-    "top_pct": 43.861,
+    "top_pct": 43.86,
     "width_pct": 6.64,
-    "height_pct": 5.387,
+    "height_pct": 5.388,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
