@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 11009,
+    "detections": 11012,
     "left_pct": 27.591,
     "top_pct": 27.628,
     "width_pct": 3.844,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10425,
+    "detections": 10489,
     "left_pct": 73.23,
-    "top_pct": 48.041,
+    "top_pct": 48.039,
     "width_pct": 5.521,
-    "height_pct": 6.945,
+    "height_pct": 6.949,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2150,
+    "detections": 2163,
     "left_pct": 49.362,
-    "top_pct": 14.57,
+    "top_pct": 14.569,
     "width_pct": 3.285,
-    "height_pct": 5.489,
+    "height_pct": 5.492,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
