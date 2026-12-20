@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 229,
-    "left_pct": 9.24,
+    "left_pct": 9.181,
     "top_pct": 18.001,
     "width_pct": 20.408,
     "height_pct": 19.981,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 105,
-    "left_pct": 30.653,
-    "top_pct": 18.678,
-    "width_pct": 12.682,
-    "height_pct": 18.627,
+    "detections": 110,
+    "left_pct": 30.594,
+    "top_pct": 18.611,
+    "width_pct": 12.8,
+    "height_pct": 18.76,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },

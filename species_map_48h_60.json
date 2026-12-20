@@ -2,7 +2,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 1012,
-    "left_pct": 68.507,
+    "left_pct": 68.539,
     "top_pct": 42.795,
     "width_pct": 11.368,
     "height_pct": 19.069,
@@ -42,7 +42,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 205,
-    "left_pct": 80.637,
+    "left_pct": 80.669,
     "top_pct": 43.807,
     "width_pct": 10.196,
     "height_pct": 17.044,
@@ -51,18 +51,18 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 186,
-    "left_pct": 8.874,
-    "top_pct": 39.24,
-    "width_pct": 8.331,
-    "height_pct": 12.685,
+    "detections": 195,
+    "left_pct": 8.842,
+    "top_pct": 39.205,
+    "width_pct": 8.394,
+    "height_pct": 12.756,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 143,
-    "left_pct": 17.966,
+    "left_pct": 17.998,
     "top_pct": 39.478,
     "width_pct": 13.712,
     "height_pct": 12.21,
@@ -72,7 +72,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 80,
-    "left_pct": 55.34,
+    "left_pct": 55.372,
     "top_pct": 16.428,
     "width_pct": 7.113,
     "height_pct": 12.115,
@@ -82,7 +82,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 56,
-    "left_pct": 32.44,
+    "left_pct": 32.472,
     "top_pct": 38.178,
     "width_pct": 8.438,
     "height_pct": 14.809,
@@ -92,7 +92,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 21,
-    "left_pct": 68.8,
+    "left_pct": 68.832,
     "top_pct": 63.12,
     "width_pct": 10.196,
     "height_pct": 12.471,
@@ -102,7 +102,7 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 20,
-    "left_pct": 79.758,
+    "left_pct": 79.79,
     "top_pct": 63.006,
     "width_pct": 10.782,
     "height_pct": 12.7,
@@ -112,7 +112,7 @@
   {
     "common_name": "Common Raven",
     "detections": 13,
-    "left_pct": 41.64,
+    "left_pct": 41.672,
     "top_pct": 39.149,
     "width_pct": 7.852,
     "height_pct": 12.868,
@@ -142,7 +142,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 5,
-    "left_pct": 53.799,
+    "left_pct": 53.831,
     "top_pct": 29.686,
     "width_pct": 10.196,
     "height_pct": 12.22,
@@ -162,7 +162,7 @@
   {
     "common_name": "Killdeer",
     "detections": 2,
-    "left_pct": 51.836,
+    "left_pct": 51.868,
     "top_pct": 49.047,
     "width_pct": 5.508,
     "height_pct": 10.325,
@@ -172,7 +172,7 @@
   {
     "common_name": "Downy Woodpecker",
     "detections": 2,
-    "left_pct": 68.214,
+    "left_pct": 68.246,
     "top_pct": 77.637,
     "width_pct": 10.196,
     "height_pct": 9.425,
@@ -182,7 +182,7 @@
   {
     "common_name": "Pileated Woodpecker",
     "detections": 2,
-    "left_pct": 79.172,
+    "left_pct": 79.204,
     "top_pct": 76.849,
     "width_pct": 11.954,
     "height_pct": 11.002,
@@ -202,7 +202,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 1,
-    "left_pct": 74.279,
+    "left_pct": 74.311,
     "top_pct": 16.428,
     "width_pct": 10.782,
     "height_pct": 9.014,
@@ -212,7 +212,7 @@
   {
     "common_name": "Mallard",
     "detections": 1,
-    "left_pct": 77.209,
+    "left_pct": 77.241,
     "top_pct": 26.585,
     "width_pct": 4.922,
     "height_pct": 9.069,
@@ -232,7 +232,7 @@
   {
     "common_name": "Big Brown Bat",
     "detections": 1,
-    "left_pct": 54.678,
+    "left_pct": 54.71,
     "top_pct": 77.385,
     "width_pct": 8.438,
     "height_pct": 7.846,
@@ -242,7 +242,7 @@
   {
     "common_name": "Herring Gull",
     "detections": 1,
-    "left_pct": 58.106,
+    "left_pct": 58.138,
     "top_pct": 49.4,
     "width_pct": 7.852,
     "height_pct": 9.621,
@@ -252,7 +252,7 @@
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 1,
-    "left_pct": 52.627,
+    "left_pct": 52.659,
     "top_pct": 60.515,
     "width_pct": 12.54,
     "height_pct": 9.728,
@@ -262,7 +262,7 @@
   {
     "common_name": "California Bat",
     "detections": 1,
-    "left_pct": 54.385,
+    "left_pct": 54.417,
     "top_pct": 86.374,
     "width_pct": 9.024,
     "height_pct": 7.846,
