@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10489,
+    "detections": 10527,
     "left_pct": 73.23,
-    "top_pct": 48.039,
+    "top_pct": 48.038,
     "width_pct": 5.521,
-    "height_pct": 6.949,
+    "height_pct": 6.951,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3509,
+    "detections": 3512,
     "left_pct": 14.329,
     "top_pct": 36.4,
     "width_pct": 4.403,
-    "height_pct": 6.237,
+    "height_pct": 6.238,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
