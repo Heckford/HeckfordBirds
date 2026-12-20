@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34931,
+    "detections": 34932,
     "left_pct": 7.987,
     "top_pct": 28.052,
     "width_pct": 6.64,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 28952,
+    "detections": 29003,
     "left_pct": 15.081,
     "top_pct": 27.488,
     "width_pct": 7.478,
-    "height_pct": 7.779,
+    "height_pct": 7.78,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10620,
+    "detections": 10627,
     "left_pct": 73.614,
     "top_pct": 48.034,
     "width_pct": 5.521,
@@ -1163,7 +1163,7 @@
     "common_name": "Rock Pigeon",
     "detections": 2,
     "left_pct": 87.295,
-    "top_pct": 69.441,
+    "top_pct": 69.44,
     "width_pct": 3.564,
     "height_pct": 4.633,
     "site_name": "eBird",
