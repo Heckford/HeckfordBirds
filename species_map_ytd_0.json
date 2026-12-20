@@ -131,7 +131,7 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2135,
+    "detections": 2136,
     "left_pct": 49.362,
     "top_pct": 14.571,
     "width_pct": 3.285,
@@ -341,11 +341,11 @@
   },
   {
     "common_name": "Mallard",
-    "detections": 149,
+    "detections": 150,
     "left_pct": 89.759,
-    "top_pct": 15.006,
+    "top_pct": 15.005,
     "width_pct": 2.446,
-    "height_pct": 5.174,
+    "height_pct": 5.176,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/mallar3"
   },
