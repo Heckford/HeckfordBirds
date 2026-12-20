@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 3690,
+    "detections": 3691,
     "left_pct": 18.545,
     "top_pct": 31.674,
     "width_pct": 10.888,
@@ -24,18 +24,18 @@
     "detections": 1273,
     "left_pct": 30.094,
     "top_pct": 30.492,
-    "width_pct": 6.003,
+    "width_pct": 6.004,
     "height_pct": 11.636,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1216,
+    "detections": 1227,
     "left_pct": 36.759,
-    "top_pct": 31.609,
+    "top_pct": 31.605,
     "width_pct": 9.667,
-    "height_pct": 9.403,
+    "height_pct": 9.411,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -44,7 +44,7 @@
     "detections": 1113,
     "left_pct": 17.858,
     "top_pct": 43.121,
-    "width_pct": 5.596,
+    "width_pct": 5.597,
     "height_pct": 10.23,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
@@ -52,7 +52,7 @@
   {
     "common_name": "Hairy Woodpecker",
     "detections": 1039,
-    "left_pct": 75.4,
+    "left_pct": 75.401,
     "top_pct": 45.32,
     "width_pct": 7.225,
     "height_pct": 9.795,
@@ -65,7 +65,7 @@
     "left_pct": 66.904,
     "top_pct": 56.107,
     "width_pct": 7.225,
-    "height_pct": 10.398,
+    "height_pct": 10.397,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
@@ -75,7 +75,7 @@
     "left_pct": 51.265,
     "top_pct": 15.778,
     "width_pct": 5.177,
-    "height_pct": 8.698,
+    "height_pct": 8.697,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -84,8 +84,8 @@
     "detections": 685,
     "left_pct": 24.116,
     "top_pct": 43.677,
-    "width_pct": 5.596,
-    "height_pct": 9.118,
+    "width_pct": 5.597,
+    "height_pct": 9.117,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -134,7 +134,7 @@
     "detections": 86,
     "left_pct": 23.633,
     "top_pct": 54.343,
-    "width_pct": 5.596,
+    "width_pct": 5.597,
     "height_pct": 8.99,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
@@ -163,8 +163,8 @@
     "common_name": "Varied Thrush",
     "detections": 38,
     "left_pct": 35.742,
-    "top_pct": 55.23,
-    "width_pct": 6.003,
+    "top_pct": 55.229,
+    "width_pct": 6.004,
     "height_pct": 7.217,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
@@ -194,7 +194,7 @@
     "detections": 21,
     "left_pct": 42.407,
     "top_pct": 55.354,
-    "width_pct": 6.003,
+    "width_pct": 6.004,
     "height_pct": 6.967,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
@@ -254,7 +254,7 @@
     "detections": 8,
     "left_pct": 52.48,
     "top_pct": 55.726,
-    "width_pct": 5.596,
+    "width_pct": 5.597,
     "height_pct": 6.484,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
@@ -272,7 +272,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 6,
-    "left_pct": 67.921,
+    "left_pct": 67.922,
     "top_pct": 25.135,
     "width_pct": 7.632,
     "height_pct": 7.019,
@@ -282,7 +282,7 @@
   {
     "common_name": "Common Loon",
     "detections": 6,
-    "left_pct": 76.214,
+    "left_pct": 76.215,
     "top_pct": 26.054,
     "width_pct": 5.189,
     "height_pct": 5.18,
@@ -294,7 +294,7 @@
     "detections": 5,
     "left_pct": 57.104,
     "top_pct": 16.504,
-    "width_pct": 6.003,
+    "width_pct": 6.004,
     "height_pct": 7.247,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/coohaw"
@@ -303,7 +303,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 4,
     "left_pct": 65.886,
-    "top_pct": 67.497,
+    "top_pct": 67.496,
     "width_pct": 7.225,
     "height_pct": 7.974,
     "site_name": "eBird",
@@ -313,7 +313,7 @@
     "common_name": "Barred Owl",
     "detections": 4,
     "left_pct": 50.445,
-    "top_pct": 26.027,
+    "top_pct": 26.026,
     "width_pct": 4.782,
     "height_pct": 6.461,
     "site_name": "eBird",
@@ -353,8 +353,8 @@
     "common_name": "Hermit Thrush",
     "detections": 2,
     "left_pct": 30.705,
-    "top_pct": 73.167,
-    "width_pct": 6.003,
+    "top_pct": 73.166,
+    "width_pct": 6.004,
     "height_pct": 6.575,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/herthr"
@@ -424,7 +424,7 @@
     "detections": 1,
     "left_pct": 56.101,
     "top_pct": 83.136,
-    "width_pct": 6.003,
+    "width_pct": 6.004,
     "height_pct": 5.25,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Eptesicus%20fuscus"
