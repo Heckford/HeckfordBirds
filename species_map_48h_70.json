@@ -198,15 +198,5 @@
     "height_pct": 9.767,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/glwgul"
-  },
-  {
-    "common_name": "California Bat",
-    "detections": 1,
-    "left_pct": 76.586,
-    "top_pct": 44.932,
-    "width_pct": 9.06,
-    "height_pct": 7.878,
-    "site_name": "iNaturalist",
-    "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis%20californicus"
   }
 ]
