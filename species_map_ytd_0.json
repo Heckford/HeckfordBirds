@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10694,
+    "detections": 10696,
     "left_pct": 73.614,
     "top_pct": 48.032,
     "width_pct": 5.521,
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3536,
+    "detections": 3544,
     "left_pct": 7.323,
-    "top_pct": 36.274,
+    "top_pct": 36.273,
     "width_pct": 4.403,
-    "height_pct": 6.733,
+    "height_pct": 6.734,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
