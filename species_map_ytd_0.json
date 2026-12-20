@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10528,
+    "detections": 10534,
     "left_pct": 73.23,
     "top_pct": 48.038,
     "width_pct": 5.521,
-    "height_pct": 6.951,
+    "height_pct": 6.952,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2639,
+    "detections": 2642,
     "left_pct": 84.623,
     "top_pct": 49.174,
     "width_pct": 5.242,
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2201,
+    "detections": 2202,
     "left_pct": 49.362,
-    "top_pct": 14.566,
+    "top_pct": 14.565,
     "width_pct": 3.285,
-    "height_pct": 5.498,
+    "height_pct": 5.499,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
