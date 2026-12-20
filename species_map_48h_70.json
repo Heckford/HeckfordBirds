@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 137,
+    "detections": 136,
     "left_pct": 38.283,
-    "top_pct": 31.042,
+    "top_pct": 31.052,
     "width_pct": 9.662,
-    "height_pct": 17.964,
+    "height_pct": 17.945,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -50,24 +50,24 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Golden-crowned Kinglet",
-    "detections": 63,
-    "left_pct": 22.472,
-    "top_pct": 51.529,
-    "width_pct": 14.682,
-    "height_pct": 14.001,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/gockin"
-  },
-  {
     "common_name": "Bald Eagle",
-    "detections": 58,
-    "left_pct": 52.337,
+    "detections": 61,
+    "left_pct": 51.901,
     "top_pct": 16.776,
-    "width_pct": 7.153,
-    "height_pct": 16.169,
+    "width_pct": 8.024,
+    "height_pct": 13.48,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
+  },
+  {
+    "common_name": "Golden-crowned Kinglet",
+    "detections": 53,
+    "left_pct": 22.472,
+    "top_pct": 52.241,
+    "width_pct": 14.682,
+    "height_pct": 12.578,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Common Raven",
@@ -123,7 +123,7 @@
     "common_name": "Great Horned Owl",
     "detections": 2,
     "left_pct": 50.455,
-    "top_pct": 34.169,
+    "top_pct": 31.479,
     "width_pct": 10.917,
     "height_pct": 12.59,
     "site_name": "eBird",
@@ -133,7 +133,7 @@
     "common_name": "Killdeer",
     "detections": 2,
     "left_pct": 52.965,
-    "top_pct": 54.405,
+    "top_pct": 51.716,
     "width_pct": 5.898,
     "height_pct": 10.111,
     "site_name": "eBird",
