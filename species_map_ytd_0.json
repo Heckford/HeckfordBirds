@@ -31,21 +31,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 11118,
+    "detections": 11175,
     "left_pct": 27.591,
-    "top_pct": 27.774,
+    "top_pct": 27.772,
     "width_pct": 3.844,
-    "height_pct": 7.262,
+    "height_pct": 7.266,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10687,
+    "detections": 10693,
     "left_pct": 73.614,
     "top_pct": 48.032,
     "width_pct": 5.521,
-    "height_pct": 6.961,
+    "height_pct": 6.962,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -281,11 +281,11 @@
   },
   {
     "common_name": "Golden-crowned Sparrow",
-    "detections": 227,
-    "left_pct": 8.172,
+    "detections": 228,
+    "left_pct": 8.171,
     "top_pct": 43.861,
     "width_pct": 6.64,
-    "height_pct": 5.386,
+    "height_pct": 5.387,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
@@ -352,7 +352,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 146,
-    "left_pct": 33.472,
+    "left_pct": 33.471,
     "top_pct": 43.836,
     "width_pct": 6.08,
     "height_pct": 5.436,
@@ -362,7 +362,7 @@
   {
     "common_name": "American Robin",
     "detections": 143,
-    "left_pct": 40.007,
+    "left_pct": 40.006,
     "top_pct": 43.952,
     "width_pct": 4.403,
     "height_pct": 5.205,
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 127,
-    "left_pct": 44.864,
-    "top_pct": 44.309,
-    "width_pct": 2.636,
-    "height_pct": 4.491,
+    "detections": 128,
+    "left_pct": 44.863,
+    "top_pct": 44.308,
+    "width_pct": 2.638,
+    "height_pct": 4.492,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
