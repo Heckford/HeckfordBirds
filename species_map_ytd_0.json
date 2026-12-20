@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 12358,
+    "detections": 12359,
     "left_pct": 23.013,
     "top_pct": 27.34,
     "width_pct": 4.124,
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 11114,
+    "detections": 11117,
     "left_pct": 27.591,
     "top_pct": 27.748,
     "width_pct": 3.844,
@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10566,
+    "detections": 10567,
     "left_pct": 73.615,
     "top_pct": 48.037,
     "width_pct": 5.521,
@@ -101,9 +101,9 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3519,
+    "detections": 3524,
     "left_pct": 11.62,
-    "top_pct": 36.523,
+    "top_pct": 36.522,
     "width_pct": 4.403,
     "height_pct": 6.239,
     "site_name": "eBird",
@@ -141,11 +141,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 1566,
+    "detections": 1567,
     "left_pct": 16.478,
     "top_pct": 36.128,
     "width_pct": 4.124,
-    "height_pct": 7.028,
+    "height_pct": 7.029,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
@@ -243,7 +243,7 @@
     "common_name": "Hermit Thrush",
     "detections": 261,
     "left_pct": 38.808,
-    "top_pct": 36.97,
+    "top_pct": 36.971,
     "width_pct": 4.124,
     "height_pct": 5.343,
     "site_name": "eBird",
@@ -281,11 +281,11 @@
   },
   {
     "common_name": "Golden-crowned Sparrow",
-    "detections": 224,
+    "detections": 225,
     "left_pct": 8.17,
     "top_pct": 43.89,
     "width_pct": 6.64,
-    "height_pct": 5.383,
+    "height_pct": 5.384,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
@@ -391,11 +391,11 @@
   },
   {
     "common_name": "Northern Pygmy-Owl",
-    "detections": 120,
+    "detections": 121,
     "left_pct": 53.486,
     "top_pct": 14.814,
     "width_pct": 5.521,
-    "height_pct": 5.001,
+    "height_pct": 5.002,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nopowl"
   },
@@ -1003,7 +1003,7 @@
     "common_name": "Townsend's Solitaire",
     "detections": 4,
     "left_pct": 25.546,
-    "top_pct": 67.652,
+    "top_pct": 67.653,
     "width_pct": 6.081,
     "height_pct": 4.085,
     "site_name": "eBird",
