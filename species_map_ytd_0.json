@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 12369,
+    "detections": 12370,
     "left_pct": 23.014,
     "top_pct": 27.338,
     "width_pct": 4.124,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10613,
+    "detections": 10620,
     "left_pct": 73.614,
     "top_pct": 48.034,
     "width_pct": 5.521,
-    "height_pct": 6.956,
+    "height_pct": 6.957,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -281,11 +281,11 @@
   },
   {
     "common_name": "Golden-crowned Sparrow",
-    "detections": 225,
+    "detections": 226,
     "left_pct": 8.172,
     "top_pct": 43.89,
     "width_pct": 6.64,
-    "height_pct": 5.384,
+    "height_pct": 5.385,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },
