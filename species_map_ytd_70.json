@@ -393,9 +393,9 @@
     "common_name": "Common Loon",
     "detections": 12,
     "left_pct": 71.99,
-    "top_pct": 24.5,
+    "top_pct": 24.163,
     "width_pct": 4.618,
-    "height_pct": 5.461,
+    "height_pct": 6.135,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
   },
@@ -423,9 +423,9 @@
     "common_name": "Cooper's Hawk",
     "detections": 6,
     "left_pct": 58.069,
-    "top_pct": 26.261,
+    "top_pct": 25.437,
     "width_pct": 5.342,
-    "height_pct": 5.341,
+    "height_pct": 6.989,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/coohaw"
   },
