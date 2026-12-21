@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 954,
-    "left_pct": 11.818,
+    "left_pct": 11.747,
     "top_pct": 23.489,
     "width_pct": 14.173,
     "height_pct": 16.856,
@@ -21,18 +21,18 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 638,
-    "left_pct": 26.688,
-    "top_pct": 24.464,
-    "width_pct": 8.341,
-    "height_pct": 14.905,
+    "detections": 699,
+    "left_pct": 26.618,
+    "top_pct": 24.362,
+    "width_pct": 8.482,
+    "height_pct": 15.109,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Spotted Towhee",
     "detections": 259,
-    "left_pct": 35.728,
+    "left_pct": 35.798,
     "top_pct": 24.476,
     "width_pct": 8.268,
     "height_pct": 14.881,
