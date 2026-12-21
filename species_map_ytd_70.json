@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 5953,
+    "detections": 5954,
     "left_pct": 18.549,
     "top_pct": 27.844,
     "width_pct": 8.601,
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 174,
+    "detections": 175,
     "left_pct": 29.074,
-    "top_pct": 39.254,
+    "top_pct": 39.252,
     "width_pct": 5.342,
-    "height_pct": 6.81,
+    "height_pct": 6.812,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
