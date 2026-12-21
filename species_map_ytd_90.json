@@ -140,16 +140,6 @@
     "target_url": "https://ebird.org/species/comrav"
   },
   {
-    "common_name": "Varied Thrush",
-    "detections": 42,
-    "left_pct": 26.684,
-    "top_pct": 54.035,
-    "width_pct": 6.077,
-    "height_pct": 7.329,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/varthr"
-  },
-  {
     "common_name": "Myotis Bats",
     "detections": 42,
     "left_pct": 48.725,
@@ -162,12 +152,22 @@
   {
     "common_name": "Pine Siskin",
     "detections": 41,
-    "left_pct": 33.43,
-    "top_pct": 53.972,
+    "left_pct": 26.684,
+    "top_pct": 53.906,
     "width_pct": 5.253,
-    "height_pct": 7.455,
+    "height_pct": 7.586,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
+  },
+  {
+    "common_name": "Varied Thrush",
+    "detections": 33,
+    "left_pct": 32.606,
+    "top_pct": 54.083,
+    "width_pct": 6.077,
+    "height_pct": 7.233,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/varthr"
   },
   {
     "common_name": "Glaucous-winged Gull",
