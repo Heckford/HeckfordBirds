@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 34982,
+    "detections": 34983,
     "left_pct": 7.99,
     "top_pct": 28.08,
     "width_pct": 6.639,
@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 29472,
+    "detections": 29481,
     "left_pct": 15.083,
     "top_pct": 27.51,
     "width_pct": 7.478,
@@ -195,7 +195,7 @@
     "left_pct": 30.213,
     "top_pct": 36.954,
     "width_pct": 3.564,
-    "height_pct": 5.378,
+    "height_pct": 5.377,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
   },
@@ -643,7 +643,7 @@
     "common_name": "Rufous Hummingbird",
     "detections": 34,
     "left_pct": 82.156,
-    "top_pct": 62.874,
+    "top_pct": 62.873,
     "width_pct": 5.521,
     "height_pct": 4.694,
     "site_name": "eBird",
@@ -972,7 +972,7 @@
   {
     "common_name": "White-crowned Sparrow",
     "detections": 5,
-    "left_pct": 9.58,
+    "left_pct": 9.579,
     "top_pct": 67.517,
     "width_pct": 6.36,
     "height_pct": 4.307,
@@ -1083,7 +1083,7 @@
     "common_name": "Black-headed Grosbeak",
     "detections": 3,
     "left_pct": 14.244,
-    "top_pct": 72.715,
+    "top_pct": 72.714,
     "width_pct": 6.36,
     "height_pct": 4.693,
     "site_name": "eBird",
@@ -1293,7 +1293,7 @@
     "common_name": "Western Wood-Pewee",
     "detections": 1,
     "left_pct": 24.046,
-    "top_pct": 78.214,
+    "top_pct": 78.213,
     "width_pct": 5.521,
     "height_pct": 4.33,
     "site_name": "eBird",
