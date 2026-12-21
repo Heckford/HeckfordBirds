@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 255,
+    "detections": 259,
     "left_pct": 36.594,
-    "top_pct": 24.517,
+    "top_pct": 24.502,
     "width_pct": 8.261,
-    "height_pct": 14.842,
+    "height_pct": 14.873,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
