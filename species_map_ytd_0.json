@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 29994,
+    "detections": 29996,
     "left_pct": 15.077,
     "top_pct": 27.496,
     "width_pct": 7.479,
@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 10949,
+    "detections": 10950,
     "left_pct": 73.617,
     "top_pct": 48.029,
     "width_pct": 5.522,
@@ -271,11 +271,11 @@
   },
   {
     "common_name": "Savannah Sparrow",
-    "detections": 231,
+    "detections": 232,
     "left_pct": 43.386,
-    "top_pct": 36.945,
+    "top_pct": 36.944,
     "width_pct": 4.963,
-    "height_pct": 5.386,
+    "height_pct": 5.387,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
   },
