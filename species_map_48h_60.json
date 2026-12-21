@@ -150,16 +150,6 @@
     "target_url": "https://ebird.org/species/brncre"
   },
   {
-    "common_name": "Great Horned Owl",
-    "detections": 4,
-    "left_pct": 57.482,
-    "top_pct": 19.038,
-    "width_pct": 10.478,
-    "height_pct": 11.639,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/grhowl"
-  },
-  {
     "common_name": "Black Oystercatcher",
     "detections": 4,
     "left_pct": 52.755,
@@ -168,6 +158,16 @@
     "height_pct": 9.409,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/blkoys"
+  },
+  {
+    "common_name": "Great Horned Owl",
+    "detections": 3,
+    "left_pct": 57.482,
+    "top_pct": 18.744,
+    "width_pct": 10.478,
+    "height_pct": 12.227,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/grhowl"
   },
   {
     "common_name": "Herring Gull",
