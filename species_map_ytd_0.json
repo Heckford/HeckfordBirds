@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35110,
+    "detections": 35112,
     "left_pct": 8.238,
     "top_pct": 28.127,
     "width_pct": 6.622,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 30555,
+    "detections": 30641,
     "left_pct": 15.313,
-    "top_pct": 27.544,
+    "top_pct": 27.543,
     "width_pct": 7.458,
-    "height_pct": 7.801,
+    "height_pct": 7.803,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12157,
+    "detections": 12164,
     "left_pct": 27.79,
     "top_pct": 27.792,
     "width_pct": 3.834,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11630,
+    "detections": 11647,
     "left_pct": 73.412,
     "top_pct": 47.906,
     "width_pct": 5.507,
-    "height_pct": 6.997,
+    "height_pct": 6.998,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -83,7 +83,7 @@
     "common_name": "Pacific Wren",
     "detections": 3938,
     "left_pct": 43.997,
-    "top_pct": 28.211,
+    "top_pct": 28.212,
     "width_pct": 3.834,
     "height_pct": 6.465,
     "site_name": "eBird",
@@ -151,7 +151,7 @@
   },
   {
     "common_name": "Cedar Waxwing",
-    "detections": 1042,
+    "detections": 1043,
     "left_pct": 21.273,
     "top_pct": 36.813,
     "width_pct": 4.113,
@@ -253,7 +253,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 260,
     "left_pct": 78.396,
-    "top_pct": 56.672,
+    "top_pct": 56.671,
     "width_pct": 4.949,
     "height_pct": 4.814,
     "site_name": "eBird",
@@ -282,7 +282,7 @@
   {
     "common_name": "Golden-crowned Sparrow",
     "detections": 231,
-    "left_pct": 8.421,
+    "left_pct": 8.42,
     "top_pct": 43.892,
     "width_pct": 6.622,
     "height_pct": 5.375,
@@ -292,7 +292,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 218,
-    "left_pct": 15.496,
+    "left_pct": 15.495,
     "top_pct": 44.374,
     "width_pct": 6.064,
     "height_pct": 4.412,
@@ -312,7 +312,7 @@
   {
     "common_name": "European Starling",
     "detections": 172,
-    "left_pct": 22.013,
+    "left_pct": 22.012,
     "top_pct": 44.086,
     "width_pct": 5.228,
     "height_pct": 4.987,
@@ -332,7 +332,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 168,
-    "left_pct": 27.694,
+    "left_pct": 27.693,
     "top_pct": 43.852,
     "width_pct": 6.064,
     "height_pct": 5.456,
@@ -362,7 +362,7 @@
   {
     "common_name": "American Robin",
     "detections": 143,
-    "left_pct": 40.171,
+    "left_pct": 40.17,
     "top_pct": 43.985,
     "width_pct": 4.391,
     "height_pct": 5.19,
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 130,
-    "left_pct": 45.016,
+    "detections": 131,
+    "left_pct": 45.015,
     "top_pct": 44.338,
-    "width_pct": 2.632,
-    "height_pct": 4.482,
+    "width_pct": 2.634,
+    "height_pct": 4.484,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -553,7 +553,7 @@
     "common_name": "Western Tanager",
     "detections": 63,
     "left_pct": 9.632,
-    "top_pct": 56.227,
+    "top_pct": 56.226,
     "width_pct": 4.67,
     "height_pct": 4.658,
     "site_name": "eBird",
