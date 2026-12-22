@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 151,
+    "detections": 139,
     "left_pct": 68.316,
-    "top_pct": 55.317,
+    "top_pct": 55.392,
     "width_pct": 14.313,
-    "height_pct": 15.432,
+    "height_pct": 15.284,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 36,
+    "detections": 31,
     "left_pct": 22.166,
-    "top_pct": 43.15,
+    "top_pct": 43.249,
     "width_pct": 10.624,
-    "height_pct": 14.799,
+    "height_pct": 14.601,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
