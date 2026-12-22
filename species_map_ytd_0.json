@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 30083,
+    "detections": 30235,
     "left_pct": 15.314,
-    "top_pct": 27.561,
+    "top_pct": 27.559,
     "width_pct": 7.458,
-    "height_pct": 7.788,
+    "height_pct": 7.792,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 11660,
+    "detections": 11661,
     "left_pct": 27.791,
     "top_pct": 27.818,
     "width_pct": 3.834,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11296,
+    "detections": 11317,
     "left_pct": 73.412,
-    "top_pct": 47.916,
+    "top_pct": 47.915,
     "width_pct": 5.507,
-    "height_pct": 6.977,
+    "height_pct": 6.978,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -631,11 +631,11 @@
   },
   {
     "common_name": "Sharp-shinned Hawk",
-    "detections": 38,
+    "detections": 39,
     "left_pct": 56.125,
-    "top_pct": 21.23,
+    "top_pct": 21.228,
     "width_pct": 5.507,
-    "height_pct": 4.747,
+    "height_pct": 4.751,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/shshaw"
   },
