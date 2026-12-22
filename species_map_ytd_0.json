@@ -31,17 +31,17 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12204,
+    "detections": 12208,
     "left_pct": 27.79,
     "top_pct": 27.791,
     "width_pct": 3.834,
-    "height_pct": 7.306,
+    "height_pct": 7.307,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11750,
+    "detections": 11752,
     "left_pct": 73.412,
     "top_pct": 47.902,
     "width_pct": 5.507,
@@ -71,7 +71,7 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5256,
+    "detections": 5258,
     "left_pct": 38.873,
     "top_pct": 28.177,
     "width_pct": 4.67,
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3677,
+    "detections": 3687,
     "left_pct": 7.576,
     "top_pct": 36.295,
     "width_pct": 4.391,
-    "height_pct": 6.734,
+    "height_pct": 6.736,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
