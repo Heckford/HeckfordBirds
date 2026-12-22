@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 8443,
+    "detections": 8444,
     "left_pct": 9.161,
     "top_pct": 29.57,
     "width_pct": 9.073,
@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5955,
+    "detections": 5956,
     "left_pct": 71.675,
     "top_pct": 54.599,
     "width_pct": 6.699,
@@ -35,7 +35,7 @@
     "left_pct": 27.392,
     "top_pct": 28.846,
     "width_pct": 4.664,
-    "height_pct": 9.177,
+    "height_pct": 9.176,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -45,7 +45,7 @@
     "left_pct": 32.607,
     "top_pct": 29.262,
     "width_pct": 4.664,
-    "height_pct": 8.345,
+    "height_pct": 8.344,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -252,7 +252,7 @@
   {
     "common_name": "Golden-crowned Sparrow",
     "detections": 61,
-    "left_pct": 34.255,
+    "left_pct": 34.254,
     "top_pct": 47.88,
     "width_pct": 8.055,
     "height_pct": 6.036,
@@ -282,7 +282,7 @@
   {
     "common_name": "Hermit Thrush",
     "detections": 41,
-    "left_pct": 14.313,
+    "left_pct": 14.312,
     "top_pct": 55.094,
     "width_pct": 5.003,
     "height_pct": 6.237,
@@ -292,7 +292,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 41,
-    "left_pct": 19.867,
+    "left_pct": 19.866,
     "top_pct": 55.041,
     "width_pct": 6.02,
     "height_pct": 6.342,
@@ -412,7 +412,7 @@
   {
     "common_name": "Canada Goose",
     "detections": 12,
-    "left_pct": 77.674,
+    "left_pct": 77.675,
     "top_pct": 23.732,
     "width_pct": 4.664,
     "height_pct": 5.632,
@@ -533,7 +533,7 @@
     "common_name": "Yellow-rumped Warbler",
     "detections": 6,
     "left_pct": 6.893,
-    "top_pct": 62.284,
+    "top_pct": 62.283,
     "width_pct": 7.716,
     "height_pct": 5.82,
     "site_name": "eBird",
@@ -635,7 +635,7 @@
     "left_pct": 32.501,
     "top_pct": 62.36,
     "width_pct": 5.003,
-    "height_pct": 5.667,
+    "height_pct": 5.668,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/houspa"
   },
@@ -652,7 +652,7 @@
   {
     "common_name": "Virginia Rail",
     "detections": 3,
-    "left_pct": 77.674,
+    "left_pct": 77.675,
     "top_pct": 73.168,
     "width_pct": 5.003,
     "height_pct": 5.654,
@@ -662,7 +662,7 @@
   {
     "common_name": "Mourning Dove",
     "detections": 3,
-    "left_pct": 83.228,
+    "left_pct": 83.229,
     "top_pct": 73.207,
     "width_pct": 5.003,
     "height_pct": 5.576,
@@ -673,7 +673,7 @@
     "common_name": "Common Redpoll",
     "detections": 2,
     "left_pct": 7.741,
-    "top_pct": 69.547,
+    "top_pct": 69.546,
     "width_pct": 5.342,
     "height_pct": 5.027,
     "site_name": "eBird",
@@ -712,7 +712,7 @@
   {
     "common_name": "Rock Pigeon",
     "detections": 2,
-    "left_pct": 88.782,
+    "left_pct": 88.783,
     "top_pct": 73.461,
     "width_pct": 4.324,
     "height_pct": 5.067,
@@ -843,7 +843,7 @@
     "common_name": "Black-bellied Plover",
     "detections": 1,
     "left_pct": 53.932,
-    "top_pct": 69.175,
+    "top_pct": 69.174,
     "width_pct": 7.377,
     "height_pct": 5.47,
     "site_name": "eBird",
