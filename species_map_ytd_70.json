@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 5610,
+    "detections": 5611,
     "left_pct": 17.361,
     "top_pct": 27.758,
     "width_pct": 8.628,
-    "height_pct": 9.243,
+    "height_pct": 9.244,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -311,11 +311,11 @@
   },
   {
     "common_name": "Barred Owl",
-    "detections": 19,
+    "detections": 20,
     "left_pct": 53.667,
-    "top_pct": 16.902,
+    "top_pct": 16.896,
     "width_pct": 4.269,
-    "height_pct": 6.047,
+    "height_pct": 6.06,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
   },

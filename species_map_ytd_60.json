@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 8349,
+    "detections": 8351,
     "left_pct": 18.783,
     "top_pct": 28.96,
     "width_pct": 8.056,
@@ -341,11 +341,11 @@
   },
   {
     "common_name": "Barred Owl",
-    "detections": 29,
+    "detections": 30,
     "left_pct": 54.611,
-    "top_pct": 15.902,
+    "top_pct": 15.896,
     "width_pct": 3.986,
-    "height_pct": 6.915,
+    "height_pct": 6.926,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
   },
