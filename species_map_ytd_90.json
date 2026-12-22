@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 1345,
+    "detections": 1349,
     "left_pct": 66.997,
-    "top_pct": 44.828,
+    "top_pct": 44.827,
     "width_pct": 7.893,
-    "height_pct": 8.228,
+    "height_pct": 8.231,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1185,
+    "detections": 1186,
     "left_pct": 36.999,
     "top_pct": 32.138,
     "width_pct": 9.491,
-    "height_pct": 9.129,
+    "height_pct": 9.13,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 179,
+    "detections": 181,
     "left_pct": 40.471,
-    "top_pct": 44.139,
+    "top_pct": 44.135,
     "width_pct": 6.694,
-    "height_pct": 8.344,
+    "height_pct": 8.351,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
@@ -151,11 +151,11 @@
   },
   {
     "common_name": "Varied Thrush",
-    "detections": 38,
+    "detections": 40,
     "left_pct": 30.256,
-    "top_pct": 55.092,
+    "top_pct": 55.082,
     "width_pct": 5.895,
-    "height_pct": 7.164,
+    "height_pct": 7.184,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/varthr"
   },

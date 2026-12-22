@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 146,
+    "detections": 150,
     "left_pct": 58.902,
-    "top_pct": 46.579,
+    "top_pct": 46.55,
     "width_pct": 15.216,
-    "height_pct": 17.046,
+    "height_pct": 17.105,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 8,
+    "detections": 10,
     "left_pct": 42.902,
-    "top_pct": 42.609,
+    "top_pct": 42.503,
     "width_pct": 12.863,
-    "height_pct": 13.355,
+    "height_pct": 13.568,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
