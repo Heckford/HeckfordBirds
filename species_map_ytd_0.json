@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35087,
+    "detections": 35089,
     "left_pct": 8.239,
     "top_pct": 28.131,
     "width_pct": 6.622,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 30321,
+    "detections": 30379,
     "left_pct": 15.314,
     "top_pct": 27.551,
     "width_pct": 7.458,
-    "height_pct": 7.795,
+    "height_pct": 7.796,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11361,
+    "detections": 11374,
     "left_pct": 73.412,
-    "top_pct": 47.914,
+    "top_pct": 47.913,
     "width_pct": 5.507,
-    "height_pct": 6.981,
+    "height_pct": 6.982,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3629,
+    "detections": 3630,
     "left_pct": 7.577,
-    "top_pct": 36.304,
+    "top_pct": 36.303,
     "width_pct": 4.391,
-    "height_pct": 6.727,
+    "height_pct": 6.728,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -283,7 +283,7 @@
     "common_name": "Golden-crowned Sparrow",
     "detections": 231,
     "left_pct": 8.421,
-    "top_pct": 43.893,
+    "top_pct": 43.892,
     "width_pct": 6.622,
     "height_pct": 5.375,
     "site_name": "eBird",
@@ -325,7 +325,7 @@
     "left_pct": 86.362,
     "top_pct": 15.071,
     "width_pct": 2.997,
-    "height_pct": 5.011,
+    "height_pct": 5.01,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wooduc"
   },
@@ -432,7 +432,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 115,
-    "left_pct": 7.821,
+    "left_pct": 7.82,
     "top_pct": 49.983,
     "width_pct": 4.949,
     "height_pct": 5.217,
@@ -452,7 +452,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 17.231,
+    "left_pct": 17.23,
     "top_pct": 50.435,
     "width_pct": 6.622,
     "height_pct": 4.313,
@@ -513,7 +513,7 @@
     "common_name": "Swainson's Thrush",
     "detections": 67,
     "left_pct": 36.225,
-    "top_pct": 50.395,
+    "top_pct": 50.394,
     "width_pct": 5.228,
     "height_pct": 4.394,
     "site_name": "eBird",
@@ -543,7 +543,7 @@
     "common_name": "Yellow-rumped Warbler",
     "detections": 64,
     "left_pct": 41.906,
-    "top_pct": 50.181,
+    "top_pct": 50.18,
     "width_pct": 6.343,
     "height_pct": 4.822,
     "site_name": "eBird",
@@ -773,7 +773,7 @@
     "common_name": "Marbled Murrelet",
     "detections": 17,
     "left_pct": 64.285,
-    "top_pct": 49.208,
+    "top_pct": 49.207,
     "width_pct": 4.949,
     "height_pct": 4.141,
     "site_name": "eBird",
@@ -1052,7 +1052,7 @@
   {
     "common_name": "Common Goldeneye",
     "detections": 3,
-    "left_pct": 82.769,
+    "left_pct": 82.77,
     "top_pct": 33.26,
     "width_pct": 4.949,
     "height_pct": 4.4,
@@ -1062,7 +1062,7 @@
   {
     "common_name": "Sooty Grouse",
     "detections": 3,
-    "left_pct": 82.769,
+    "left_pct": 82.77,
     "top_pct": 69.594,
     "width_pct": 3.834,
     "height_pct": 3.999,
