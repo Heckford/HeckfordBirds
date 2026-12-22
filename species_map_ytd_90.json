@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 4041,
+    "detections": 4040,
     "left_pct": 19.116,
     "top_pct": 32.15,
     "width_pct": 10.69,
@@ -23,9 +23,9 @@
     "common_name": "Steller's Jay",
     "detections": 1265,
     "left_pct": 30.455,
-    "top_pct": 31.049,
+    "top_pct": 31.048,
     "width_pct": 5.895,
-    "height_pct": 11.308,
+    "height_pct": 11.309,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -42,10 +42,10 @@
   {
     "common_name": "Pacific Wren",
     "detections": 1117,
-    "left_pct": 18.441,
+    "left_pct": 18.442,
     "top_pct": 43.331,
     "width_pct": 5.495,
-    "height_pct": 9.959,
+    "height_pct": 9.96,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -54,7 +54,7 @@
     "detections": 1075,
     "left_pct": 75.539,
     "top_pct": 44.159,
-    "width_pct": 7.094,
+    "width_pct": 7.093,
     "height_pct": 9.568,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
@@ -64,18 +64,18 @@
     "detections": 945,
     "left_pct": 67.197,
     "top_pct": 54.701,
-    "width_pct": 7.094,
+    "width_pct": 7.093,
     "height_pct": 10.06,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 754,
+    "detections": 755,
     "left_pct": 24.586,
     "top_pct": 43.433,
     "width_pct": 5.495,
-    "height_pct": 9.755,
+    "height_pct": 9.756,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -140,16 +140,6 @@
     "target_url": "https://ebird.org/species/comrav"
   },
   {
-    "common_name": "Varied Thrush",
-    "detections": 42,
-    "left_pct": 30.256,
-    "top_pct": 55.123,
-    "width_pct": 5.895,
-    "height_pct": 7.101,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/varthr"
-  },
-  {
     "common_name": "Myotis Bats",
     "detections": 41,
     "left_pct": 52.235,
@@ -158,6 +148,16 @@
     "height_pct": 5.798,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
+  },
+  {
+    "common_name": "Varied Thrush",
+    "detections": 33,
+    "left_pct": 30.256,
+    "top_pct": 55.119,
+    "width_pct": 5.895,
+    "height_pct": 7.109,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/varthr"
   },
   {
     "common_name": "Glaucous-winged Gull",
@@ -204,7 +204,7 @@
     "detections": 19,
     "left_pct": 17.842,
     "top_pct": 64.057,
-    "width_pct": 7.094,
+    "width_pct": 7.093,
     "height_pct": 7.476,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/evegro"
@@ -222,7 +222,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 16,
-    "left_pct": 76.139,
+    "left_pct": 76.138,
     "top_pct": 15.792,
     "width_pct": 4.296,
     "height_pct": 6.901,
@@ -263,7 +263,7 @@
     "common_name": "Bushtit",
     "detections": 7,
     "left_pct": 44.268,
-    "top_pct": 64.416,
+    "top_pct": 64.417,
     "width_pct": 3.497,
     "height_pct": 6.756,
     "site_name": "eBird",
@@ -313,8 +313,8 @@
     "common_name": "Downy Woodpecker",
     "detections": 4,
     "left_pct": 66.797,
-    "top_pct": 66.052,
-    "width_pct": 7.094,
+    "top_pct": 66.053,
+    "width_pct": 7.093,
     "height_pct": 6.179,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dowwoo"
@@ -434,7 +434,7 @@
     "detections": 1,
     "left_pct": 37.599,
     "top_pct": 72.656,
-    "width_pct": 7.094,
+    "width_pct": 7.093,
     "height_pct": 6.57,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/savspa"
