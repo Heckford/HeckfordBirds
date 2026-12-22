@@ -31,21 +31,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 11940,
+    "detections": 11957,
     "left_pct": 27.791,
     "top_pct": 27.8,
     "width_pct": 3.834,
-    "height_pct": 7.291,
+    "height_pct": 7.292,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11513,
+    "detections": 11547,
     "left_pct": 73.412,
-    "top_pct": 47.91,
+    "top_pct": 47.909,
     "width_pct": 5.507,
-    "height_pct": 6.99,
+    "height_pct": 6.992,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5228,
+    "detections": 5240,
     "left_pct": 38.874,
-    "top_pct": 28.18,
+    "top_pct": 28.179,
     "width_pct": 4.67,
-    "height_pct": 6.531,
+    "height_pct": 6.533,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
