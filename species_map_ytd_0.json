@@ -162,7 +162,7 @@
   {
     "common_name": "Glaucous-winged Gull",
     "detections": 909,
-    "left_pct": 49.863,
+    "left_pct": 49.886,
     "top_pct": 42.233,
     "width_pct": 6.081,
     "height_pct": 5.712,
@@ -200,24 +200,24 @@
     "target_url": "https://ebird.org/species/pinsis"
   },
   {
+    "common_name": "Killdeer",
+    "detections": 410,
+    "left_pct": 56.422,
+    "top_pct": 42.378,
+    "width_pct": 2.726,
+    "height_pct": 5.422,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/killde"
+  },
+  {
     "common_name": "American Crow",
     "detections": 408,
     "left_pct": 34.23,
-    "top_pct": 37.032,
+    "top_pct": 36.948,
     "width_pct": 4.124,
-    "height_pct": 5.213,
+    "height_pct": 5.38,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amecro"
-  },
-  {
-    "common_name": "Killdeer",
-    "detections": 406,
-    "left_pct": 56.398,
-    "top_pct": 42.636,
-    "width_pct": 2.773,
-    "height_pct": 4.905,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/killde"
   },
   {
     "common_name": "Canada Goose",
@@ -232,7 +232,7 @@
   {
     "common_name": "Herring Gull",
     "detections": 343,
-    "left_pct": 59.625,
+    "left_pct": 59.602,
     "top_pct": 42.634,
     "width_pct": 3.844,
     "height_pct": 4.91,
@@ -462,7 +462,7 @@
   {
     "common_name": "Black Oystercatcher",
     "detections": 99,
-    "left_pct": 63.924,
+    "left_pct": 63.9,
     "top_pct": 42.9,
     "width_pct": 5.801,
     "height_pct": 4.377,
