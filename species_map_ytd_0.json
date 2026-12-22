@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12202,
+    "detections": 12204,
     "left_pct": 27.79,
     "top_pct": 27.791,
     "width_pct": 3.834,
@@ -41,9 +41,9 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11741,
+    "detections": 11750,
     "left_pct": 73.412,
-    "top_pct": 47.903,
+    "top_pct": 47.902,
     "width_pct": 5.507,
     "height_pct": 7.003,
     "site_name": "eBird",
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3676,
+    "detections": 3677,
     "left_pct": 7.576,
     "top_pct": 36.295,
     "width_pct": 4.391,
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 3537,
+    "detections": 3543,
     "left_pct": 12.42,
     "top_pct": 36.409,
     "width_pct": 3.834,
-    "height_pct": 6.507,
+    "height_pct": 6.508,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
