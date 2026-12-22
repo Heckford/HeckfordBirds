@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 1277,
+    "detections": 1296,
     "left_pct": 67.319,
-    "top_pct": 45.491,
+    "top_pct": 45.485,
     "width_pct": 8.042,
-    "height_pct": 8.388,
+    "height_pct": 8.4,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 1186,
+    "detections": 1185,
     "left_pct": 36.753,
     "top_pct": 31.655,
     "width_pct": 9.671,
-    "height_pct": 9.355,
+    "height_pct": 9.354,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 685,
+    "detections": 703,
     "left_pct": 24.104,
-    "top_pct": 43.677,
+    "top_pct": 43.666,
     "width_pct": 5.599,
-    "height_pct": 9.097,
+    "height_pct": 9.119,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -111,21 +111,21 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 171,
+    "detections": 177,
     "left_pct": 40.291,
-    "top_pct": 43.974,
+    "top_pct": 43.962,
     "width_pct": 6.821,
-    "height_pct": 8.505,
+    "height_pct": 8.527,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 91,
+    "detections": 92,
     "left_pct": 16.545,
-    "top_pct": 54.804,
+    "top_pct": 54.801,
     "width_pct": 6.414,
-    "height_pct": 8.008,
+    "height_pct": 8.013,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
