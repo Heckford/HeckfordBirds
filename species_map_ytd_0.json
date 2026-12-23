@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 30930,
+    "detections": 30971,
     "left_pct": 14.073,
-    "top_pct": 27.438,
+    "top_pct": 27.437,
     "width_pct": 7.485,
-    "height_pct": 7.837,
+    "height_pct": 7.839,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -292,7 +292,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 218,
-    "left_pct": 14.255,
+    "left_pct": 14.254,
     "top_pct": 44.345,
     "width_pct": 6.086,
     "height_pct": 4.427,
@@ -332,7 +332,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 168,
-    "left_pct": 26.496,
+    "left_pct": 26.495,
     "top_pct": 43.821,
     "width_pct": 6.086,
     "height_pct": 5.475,
@@ -362,7 +362,7 @@
   {
     "common_name": "American Robin",
     "detections": 143,
-    "left_pct": 39.017,
+    "left_pct": 39.016,
     "top_pct": 43.955,
     "width_pct": 4.407,
     "height_pct": 5.208,
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 131,
+    "detections": 132,
     "left_pct": 43.878,
-    "top_pct": 44.309,
-    "width_pct": 2.643,
-    "height_pct": 4.499,
+    "top_pct": 44.308,
+    "width_pct": 2.644,
+    "height_pct": 4.501,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
