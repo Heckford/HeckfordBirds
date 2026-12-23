@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 3511,
+    "detections": 3512,
     "left_pct": 30.15,
     "top_pct": 29.229,
     "width_pct": 4.668,
@@ -593,7 +593,7 @@
     "common_name": "American Goldfinch",
     "detections": 2,
     "left_pct": 38.553,
-    "top_pct": 62.476,
+    "top_pct": 62.477,
     "width_pct": 6.705,
     "height_pct": 5.792,
     "site_name": "eBird",
