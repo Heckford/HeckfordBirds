@@ -233,7 +233,7 @@
     "common_name": "Black-bellied Plover",
     "detections": 1,
     "left_pct": 55.273,
-    "top_pct": 52.781,
+    "top_pct": 40.98,
     "width_pct": 13.975,
     "height_pct": 11.264,
     "site_name": "eBird",
@@ -248,15 +248,5 @@
     "height_pct": 11.02,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
-  },
-  {
-    "common_name": "Barred Owl",
-    "detections": 1,
-    "left_pct": 58.538,
-    "top_pct": 34.295,
-    "width_pct": 7.445,
-    "height_pct": 10.527,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
   }
 ]

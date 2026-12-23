@@ -82,7 +82,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 19,
-    "left_pct": 59.233,
+    "left_pct": 63.841,
     "top_pct": 17.602,
     "width_pct": 8.272,
     "height_pct": 16.146,
@@ -178,15 +178,5 @@
     "height_pct": 10.93,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
-  },
-  {
-    "common_name": "Barred Owl",
-    "detections": 1,
-    "left_pct": 68.448,
-    "top_pct": 18.595,
-    "width_pct": 8.272,
-    "height_pct": 14.159,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
   }
 ]
