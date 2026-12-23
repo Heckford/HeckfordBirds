@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 517,
+    "detections": 521,
     "left_pct": 12.543,
-    "top_pct": 38.807,
+    "top_pct": 38.804,
     "width_pct": 7.325,
-    "height_pct": 9.676,
+    "height_pct": 9.682,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
