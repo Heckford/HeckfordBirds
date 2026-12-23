@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35169,
+    "detections": 35170,
     "left_pct": 6.973,
     "top_pct": 28.028,
     "width_pct": 6.645,
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3689,
+    "detections": 3691,
     "left_pct": 6.308,
     "top_pct": 36.231,
     "width_pct": 4.407,
@@ -672,7 +672,7 @@
   {
     "common_name": "Greater White-fronted Goose",
     "detections": 31,
-    "left_pct": 72.182,
+    "left_pct": 72.183,
     "top_pct": 27.814,
     "width_pct": 8.044,
     "height_pct": 4.483,
@@ -892,7 +892,7 @@
   {
     "common_name": "Pine Grosbeak",
     "detections": 8,
-    "left_pct": 34.638,
+    "left_pct": 34.637,
     "top_pct": 62.056,
     "width_pct": 4.127,
     "height_pct": 4.491,
@@ -1292,7 +1292,7 @@
   {
     "common_name": "Western Wood-Pewee",
     "detections": 1,
-    "left_pct": 23.044,
+    "left_pct": 23.043,
     "top_pct": 78.262,
     "width_pct": 5.526,
     "height_pct": 4.334,

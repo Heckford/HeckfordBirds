@@ -31,21 +31,21 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 192,
+    "detections": 193,
     "left_pct": 36.07,
-    "top_pct": 23.23,
+    "top_pct": 23.226,
     "width_pct": 13.074,
-    "height_pct": 12.625,
+    "height_pct": 12.633,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 139,
+    "detections": 141,
     "left_pct": 8.305,
-    "top_pct": 40.429,
+    "top_pct": 40.419,
     "width_pct": 8.604,
-    "height_pct": 12.986,
+    "height_pct": 13.005,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
