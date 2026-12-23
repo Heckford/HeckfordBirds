@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35168,
+    "detections": 35169,
     "left_pct": 6.973,
     "top_pct": 28.028,
     "width_pct": 6.645,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 30829,
+    "detections": 30876,
     "left_pct": 14.073,
     "top_pct": 27.439,
     "width_pct": 7.485,
-    "height_pct": 7.835,
+    "height_pct": 7.836,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -603,7 +603,7 @@
     "common_name": "Mourning Dove",
     "detections": 44,
     "left_pct": 78.583,
-    "top_pct": 63.593,
+    "top_pct": 63.592,
     "width_pct": 4.127,
     "height_pct": 4.887,
     "site_name": "eBird",
@@ -1123,7 +1123,7 @@
     "common_name": "Common Redpoll",
     "detections": 2,
     "left_pct": 30.056,
-    "top_pct": 73.041,
+    "top_pct": 73.04,
     "width_pct": 4.407,
     "height_pct": 4.132,
     "site_name": "eBird",
@@ -1232,7 +1232,7 @@
   {
     "common_name": "American Tree Sparrow",
     "detections": 2,
-    "left_pct": 16.224,
+    "left_pct": 16.223,
     "top_pct": 78.271,
     "width_pct": 6.365,
     "height_pct": 4.317,
