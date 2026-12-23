@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35170,
+    "detections": 35173,
     "left_pct": 6.973,
     "top_pct": 28.028,
     "width_pct": 6.645,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 30876,
+    "detections": 30930,
     "left_pct": 14.073,
-    "top_pct": 27.439,
+    "top_pct": 27.438,
     "width_pct": 7.485,
-    "height_pct": 7.836,
+    "height_pct": 7.837,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12304,
+    "detections": 12307,
     "left_pct": 26.593,
     "top_pct": 27.688,
     "width_pct": 3.847,
@@ -142,7 +142,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 1647,
-    "left_pct": 15.472,
+    "left_pct": 15.471,
     "top_pct": 36.081,
     "width_pct": 4.127,
     "height_pct": 7.058,
@@ -642,7 +642,7 @@
   {
     "common_name": "Rufous Hummingbird",
     "detections": 34,
-    "left_pct": 83.164,
+    "left_pct": 83.165,
     "top_pct": 63.687,
     "width_pct": 5.526,
     "height_pct": 4.698,
@@ -653,7 +653,7 @@
     "common_name": "Greater Yellowlegs",
     "detections": 34,
     "left_pct": 52.934,
-    "top_pct": 49.096,
+    "top_pct": 49.095,
     "width_pct": 5.526,
     "height_pct": 4.641,
     "site_name": "eBird",
@@ -1103,7 +1103,7 @@
     "common_name": "Eastern Kingbird",
     "detections": 3,
     "left_pct": 24.635,
-    "top_pct": 72.952,
+    "top_pct": 72.951,
     "width_pct": 4.966,
     "height_pct": 4.31,
     "site_name": "eBird",
@@ -1112,7 +1112,7 @@
   {
     "common_name": "Hoary Bat",
     "detections": 3,
-    "left_pct": 60.588,
+    "left_pct": 60.589,
     "top_pct": 78.946,
     "width_pct": 3.008,
     "height_pct": 3.66,
@@ -1233,7 +1233,7 @@
     "common_name": "American Tree Sparrow",
     "detections": 2,
     "left_pct": 16.223,
-    "top_pct": 78.271,
+    "top_pct": 78.27,
     "width_pct": 6.365,
     "height_pct": 4.317,
     "site_name": "eBird",
