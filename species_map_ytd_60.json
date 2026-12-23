@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 8103,
+    "detections": 8108,
     "left_pct": 19.401,
-    "top_pct": 29.059,
+    "top_pct": 29.058,
     "width_pct": 8.044,
-    "height_pct": 8.736,
+    "height_pct": 8.737,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 329,
+    "detections": 334,
     "left_pct": 31.679,
-    "top_pct": 39.514,
+    "top_pct": 39.511,
     "width_pct": 4.996,
-    "height_pct": 6.546,
+    "height_pct": 6.553,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
