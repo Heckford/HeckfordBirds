@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35173,
+    "detections": 35174,
     "left_pct": 6.973,
     "top_pct": 28.028,
     "width_pct": 6.645,
@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 30971,
+    "detections": 30989,
     "left_pct": 14.073,
     "top_pct": 27.437,
     "width_pct": 7.485,
@@ -212,7 +212,7 @@
   {
     "common_name": "American Crow",
     "detections": 410,
-    "left_pct": 33.239,
+    "left_pct": 33.238,
     "top_pct": 36.918,
     "width_pct": 4.127,
     "height_pct": 5.384,
@@ -693,7 +693,7 @@
     "common_name": "Black-capped Chickadee",
     "detections": 28,
     "left_pct": 28.097,
-    "top_pct": 56.322,
+    "top_pct": 56.321,
     "width_pct": 6.645,
     "height_pct": 4.508,
     "site_name": "eBird",
@@ -753,7 +753,7 @@
     "common_name": "House Sparrow",
     "detections": 25,
     "left_pct": 35.197,
-    "top_pct": 56.136,
+    "top_pct": 56.135,
     "width_pct": 4.127,
     "height_pct": 4.88,
     "site_name": "eBird",
@@ -992,7 +992,7 @@
   {
     "common_name": "Barn Swallow",
     "detections": 4,
-    "left_pct": 20.246,
+    "left_pct": 20.245,
     "top_pct": 67.357,
     "width_pct": 3.847,
     "height_pct": 4.709,
@@ -1063,7 +1063,7 @@
     "common_name": "Sooty Grouse",
     "detections": 3,
     "left_pct": 84.004,
-    "top_pct": 69.805,
+    "top_pct": 69.804,
     "width_pct": 3.847,
     "height_pct": 4.013,
     "site_name": "eBird",
