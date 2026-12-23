@@ -170,24 +170,24 @@
     "target_url": "https://ebird.org/species/rebnut"
   },
   {
+    "common_name": "Savannah Sparrow",
+    "detections": 6,
+    "left_pct": 42.648,
+    "top_pct": 56.309,
+    "width_pct": 9.71,
+    "height_pct": 10.519,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/savspa"
+  },
+  {
     "common_name": "Belted Kingfisher",
     "detections": 5,
     "left_pct": 81.376,
-    "top_pct": 73.907,
+    "top_pct": 72.431,
     "width_pct": 10.268,
-    "height_pct": 7.964,
+    "height_pct": 10.916,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
-  },
-  {
-    "common_name": "Savannah Sparrow",
-    "detections": 5,
-    "left_pct": 42.648,
-    "top_pct": 56.618,
-    "width_pct": 9.71,
-    "height_pct": 9.902,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/savspa"
   },
   {
     "common_name": "Mallard",
