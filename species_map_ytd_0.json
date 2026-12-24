@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35268,
+    "detections": 35269,
     "left_pct": 6.973,
     "top_pct": 28.029,
     "width_pct": 6.645,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 31092,
+    "detections": 31129,
     "left_pct": 14.073,
-    "top_pct": 27.438,
+    "top_pct": 27.437,
     "width_pct": 7.484,
-    "height_pct": 7.84,
+    "height_pct": 7.841,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11904,
+    "detections": 11978,
     "left_pct": 74.613,
-    "top_pct": 48.025,
+    "top_pct": 48.023,
     "width_pct": 5.526,
-    "height_pct": 7.034,
+    "height_pct": 7.038,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3766,
+    "detections": 3769,
     "left_pct": 6.309,
     "top_pct": 36.225,
     "width_pct": 4.407,
-    "height_pct": 6.769,
+    "height_pct": 6.77,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -662,7 +662,7 @@
   {
     "common_name": "Bats",
     "detections": 32,
-    "left_pct": 62.64,
+    "left_pct": 62.641,
     "top_pct": 74.144,
     "width_pct": 2.366,
     "height_pct": 3.832,
