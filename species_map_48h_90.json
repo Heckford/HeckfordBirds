@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 72,
+    "detections": 65,
     "left_pct": 65.418,
     "top_pct": 44.809,
     "width_pct": 15.995,
-    "height_pct": 21.17,
+    "height_pct": 20.871,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -53,7 +53,7 @@
     "common_name": "Northern Flicker",
     "detections": 3,
     "left_pct": 66.242,
-    "top_pct": 67.587,
+    "top_pct": 67.288,
     "width_pct": 14.346,
     "height_pct": 15.888,
     "site_name": "eBird",
