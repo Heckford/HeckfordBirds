@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 370,
+    "detections": 376,
     "left_pct": 78.939,
-    "top_pct": 61.247,
+    "top_pct": 61.241,
     "width_pct": 7.404,
-    "height_pct": 9.02,
+    "height_pct": 9.032,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
