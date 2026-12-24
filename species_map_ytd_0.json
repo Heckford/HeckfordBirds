@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35267,
+    "detections": 35268,
     "left_pct": 6.973,
     "top_pct": 28.03,
     "width_pct": 6.645,
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12397,
+    "detections": 12402,
     "left_pct": 26.594,
     "top_pct": 27.688,
     "width_pct": 3.847,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11824,
+    "detections": 11875,
     "left_pct": 74.613,
-    "top_pct": 48.027,
+    "top_pct": 48.026,
     "width_pct": 5.526,
-    "height_pct": 7.03,
+    "height_pct": 7.032,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3759,
+    "detections": 3761,
     "left_pct": 6.309,
     "top_pct": 36.226,
     "width_pct": 4.407,
-    "height_pct": 6.768,
+    "height_pct": 6.769,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -513,7 +513,7 @@
     "common_name": "Swainson's Thrush",
     "detections": 67,
     "left_pct": 35.057,
-    "top_pct": 50.39,
+    "top_pct": 50.389,
     "width_pct": 5.246,
     "height_pct": 4.409,
     "site_name": "eBird",
@@ -1072,7 +1072,7 @@
   {
     "common_name": "Northern Shrike",
     "detections": 3,
-    "left_pct": 8.093,
+    "left_pct": 8.092,
     "top_pct": 73.097,
     "width_pct": 4.687,
     "height_pct": 4.013,
