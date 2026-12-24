@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2297,
+    "detections": 2307,
     "left_pct": 50.586,
-    "top_pct": 14.562,
+    "top_pct": 14.561,
     "width_pct": 3.288,
-    "height_pct": 5.517,
+    "height_pct": 5.518,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -761,11 +761,11 @@
   },
   {
     "common_name": "Northern Saw-whet Owl",
-    "detections": 21,
+    "detections": 22,
     "left_pct": 52.789,
-    "top_pct": 27.227,
+    "top_pct": 27.223,
     "width_pct": 6.365,
-    "height_pct": 5.091,
+    "height_pct": 5.099,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nswowl"
   },
