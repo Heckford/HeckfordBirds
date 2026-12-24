@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12402,
+    "detections": 12405,
     "left_pct": 26.594,
     "top_pct": 27.687,
     "width_pct": 3.847,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 11978,
+    "detections": 12030,
     "left_pct": 74.613,
-    "top_pct": 48.023,
+    "top_pct": 48.021,
     "width_pct": 5.526,
-    "height_pct": 7.038,
+    "height_pct": 7.041,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -71,21 +71,21 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5268,
+    "detections": 5275,
     "left_pct": 37.715,
-    "top_pct": 28.08,
+    "top_pct": 28.079,
     "width_pct": 4.687,
-    "height_pct": 6.556,
+    "height_pct": 6.557,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3965,
+    "detections": 3985,
     "left_pct": 42.857,
-    "top_pct": 28.113,
+    "top_pct": 28.112,
     "width_pct": 3.847,
-    "height_pct": 6.489,
+    "height_pct": 6.492,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
