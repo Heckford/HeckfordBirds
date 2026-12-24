@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12519,
+    "detections": 12523,
     "left_pct": 22.013,
     "top_pct": 27.907,
     "width_pct": 3.847,
@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12182,
+    "detections": 12187,
     "left_pct": 74.227,
     "top_pct": 48.015,
     "width_pct": 5.526,
@@ -81,7 +81,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3985,
+    "detections": 3986,
     "left_pct": 42.857,
     "top_pct": 28.026,
     "width_pct": 3.847,
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3772,
+    "detections": 3780,
     "left_pct": 9.021,
-    "top_pct": 36.018,
+    "top_pct": 36.017,
     "width_pct": 4.407,
-    "height_pct": 6.77,
+    "height_pct": 6.771,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -301,11 +301,11 @@
   },
   {
     "common_name": "Green-winged Teal",
-    "detections": 199,
+    "detections": 200,
     "left_pct": 81.523,
     "top_pct": 15.259,
     "width_pct": 5.246,
-    "height_pct": 4.675,
+    "height_pct": 4.676,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gnwtea"
   },
