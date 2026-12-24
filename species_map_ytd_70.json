@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 5215,
+    "detections": 5216,
     "left_pct": 19.118,
     "top_pct": 28.211,
     "width_pct": 8.613,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5039,
+    "detections": 5120,
     "left_pct": 68.756,
-    "top_pct": 55.803,
+    "top_pct": 55.794,
     "width_pct": 7.162,
-    "height_pct": 9.786,
+    "height_pct": 9.803,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 1697,
+    "detections": 1718,
     "left_pct": 33.896,
-    "top_pct": 28.734,
+    "top_pct": 28.729,
     "width_pct": 5.349,
-    "height_pct": 8.05,
+    "height_pct": 8.06,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -121,11 +121,11 @@
   },
   {
     "common_name": "Red-breasted Nuthatch",
-    "detections": 316,
+    "detections": 321,
     "left_pct": 23.425,
-    "top_pct": 39.534,
+    "top_pct": 39.531,
     "width_pct": 8.25,
-    "height_pct": 6.227,
+    "height_pct": 6.234,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
   },
@@ -310,24 +310,24 @@
     "target_url": "https://ebird.org/species/grhowl"
   },
   {
+    "common_name": "Mallard",
+    "detections": 13,
+    "left_pct": 81.108,
+    "top_pct": 15.794,
+    "width_pct": 3.173,
+    "height_pct": 5.71,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/mallar3"
+  },
+  {
     "common_name": "Cedar Waxwing",
     "detections": 13,
     "left_pct": 31.176,
-    "top_pct": 55.737,
+    "top_pct": 55.735,
     "width_pct": 5.349,
-    "height_pct": 6.295,
+    "height_pct": 6.298,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cedwax"
-  },
-  {
-    "common_name": "Mallard",
-    "detections": 12,
-    "left_pct": 81.108,
-    "top_pct": 15.494,
-    "width_pct": 3.173,
-    "height_pct": 6.309,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/mallar3"
   },
   {
     "common_name": "Killdeer",
