@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 3939,
+    "detections": 3965,
     "left_pct": 42.856,
-    "top_pct": 28.114,
+    "top_pct": 28.112,
     "width_pct": 3.847,
-    "height_pct": 6.487,
+    "height_pct": 6.49,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2307,
+    "detections": 2341,
     "left_pct": 50.586,
-    "top_pct": 14.561,
+    "top_pct": 14.558,
     "width_pct": 3.288,
-    "height_pct": 5.518,
+    "height_pct": 5.524,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
