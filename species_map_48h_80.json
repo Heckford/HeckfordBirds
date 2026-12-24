@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 314,
+    "detections": 317,
     "left_pct": 68.767,
-    "top_pct": 37.189,
+    "top_pct": 37.177,
     "width_pct": 14.098,
-    "height_pct": 17.734,
+    "height_pct": 17.759,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 34,
+    "detections": 35,
     "left_pct": 37.773,
-    "top_pct": 40.7,
+    "top_pct": 40.674,
     "width_pct": 9.738,
-    "height_pct": 16.556,
+    "height_pct": 16.609,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 6,
+    "detections": 7,
     "left_pct": 82.72,
-    "top_pct": 59.383,
+    "top_pct": 59.333,
     "width_pct": 13.371,
-    "height_pct": 10.727,
+    "height_pct": 10.827,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
