@@ -23,7 +23,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 476,
     "left_pct": 56.075,
-    "top_pct": 41.426,
+    "top_pct": 38.659,
     "width_pct": 13.728,
     "height_pct": 21.108,
     "site_name": "eBird",
@@ -73,7 +73,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 39,
     "left_pct": 70.723,
-    "top_pct": 44.396,
+    "top_pct": 41.629,
     "width_pct": 12.313,
     "height_pct": 15.168,
     "site_name": "eBird",
@@ -100,24 +100,24 @@
     "target_url": "https://ebird.org/species/comrav"
   },
   {
-    "common_name": "Bald Eagle",
-    "detections": 16,
-    "left_pct": 65.522,
-    "top_pct": 17.451,
-    "width_pct": 8.067,
-    "height_pct": 15.35,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
-  },
-  {
     "common_name": "Northern Flicker",
     "detections": 13,
     "left_pct": 56.428,
-    "top_pct": 63.914,
+    "top_pct": 61.147,
     "width_pct": 12.313,
-    "height_pct": 14.676,
+    "height_pct": 14.663,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
+  },
+  {
+    "common_name": "Bald Eagle",
+    "detections": 11,
+    "left_pct": 65.522,
+    "top_pct": 17.451,
+    "width_pct": 8.067,
+    "height_pct": 12.583,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Red-breasted Nuthatch",
@@ -163,7 +163,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 2,
     "left_pct": 69.661,
-    "top_pct": 64.566,
+    "top_pct": 61.793,
     "width_pct": 13.021,
     "height_pct": 13.371,
     "site_name": "eBird",

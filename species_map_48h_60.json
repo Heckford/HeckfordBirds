@@ -110,24 +110,24 @@
     "target_url": "https://ebird.org/species/comrav"
   },
   {
-    "common_name": "Bald Eagle",
-    "detections": 17,
-    "left_pct": 58.538,
-    "top_pct": 21.331,
-    "width_pct": 7.445,
-    "height_pct": 11.907,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
-  },
-  {
     "common_name": "California Scrub-Jay",
     "detections": 13,
     "left_pct": 12.957,
-    "top_pct": 62.549,
+    "top_pct": 62.455,
     "width_pct": 13.975,
-    "height_pct": 13.372,
+    "height_pct": 13.561,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cowscj1"
+  },
+  {
+    "common_name": "Bald Eagle",
+    "detections": 12,
+    "left_pct": 58.538,
+    "top_pct": 21.331,
+    "width_pct": 7.445,
+    "height_pct": 13.775,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Red-breasted Nuthatch",
@@ -233,7 +233,7 @@
     "common_name": "Black-bellied Plover",
     "detections": 1,
     "left_pct": 55.273,
-    "top_pct": 41.197,
+    "top_pct": 43.065,
     "width_pct": 13.975,
     "height_pct": 11.264,
     "site_name": "eBird",
