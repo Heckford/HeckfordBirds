@@ -31,21 +31,21 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 12446,
+    "detections": 12460,
     "left_pct": 26.315,
     "top_pct": 28.02,
     "width_pct": 4.127,
-    "height_pct": 6.503,
+    "height_pct": 6.504,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12248,
+    "detections": 12328,
     "left_pct": 74.227,
-    "top_pct": 48.013,
+    "top_pct": 48.011,
     "width_pct": 5.526,
-    "height_pct": 7.054,
+    "height_pct": 7.058,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2650,
+    "detections": 2651,
     "left_pct": 85.628,
     "top_pct": 49.199,
     "width_pct": 5.246,
@@ -362,7 +362,7 @@
   {
     "common_name": "American Robin",
     "detections": 143,
-    "left_pct": 8.834,
+    "left_pct": 8.833,
     "top_pct": 49.785,
     "width_pct": 4.407,
     "height_pct": 5.207,
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 135,
-    "left_pct": 13.695,
-    "top_pct": 50.137,
-    "width_pct": 2.647,
-    "height_pct": 4.504,
+    "detections": 136,
+    "left_pct": 13.694,
+    "top_pct": 50.136,
+    "width_pct": 2.648,
+    "height_pct": 4.505,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -452,7 +452,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 26.239,
+    "left_pct": 26.24,
     "top_pct": 50.225,
     "width_pct": 6.645,
     "height_pct": 4.327,
@@ -502,7 +502,7 @@
   {
     "common_name": "Red-eyed Vireo",
     "detections": 73,
-    "left_pct": 40.438,
+    "left_pct": 40.439,
     "top_pct": 49.964,
     "width_pct": 4.407,
     "height_pct": 4.849,
