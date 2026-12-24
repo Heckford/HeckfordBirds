@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2657,
+    "detections": 2658,
     "left_pct": 84.864,
     "top_pct": 49.129,
     "width_pct": 5.238,
@@ -481,11 +481,11 @@
   },
   {
     "common_name": "Eurasian Collared-Dove",
-    "detections": 81,
+    "detections": 82,
     "left_pct": 83.886,
-    "top_pct": 56.91,
+    "top_pct": 56.909,
     "width_pct": 6.635,
-    "height_pct": 4.491,
+    "height_pct": 4.493,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
   },
