@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 31130,
+    "detections": 31131,
     "left_pct": 14.074,
     "top_pct": 27.352,
     "width_pct": 7.484,
@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12507,
+    "detections": 12519,
     "left_pct": 22.013,
     "top_pct": 27.907,
     "width_pct": 3.847,
@@ -41,11 +41,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12077,
+    "detections": 12182,
     "left_pct": 74.227,
-    "top_pct": 48.018,
+    "top_pct": 48.015,
     "width_pct": 5.526,
-    "height_pct": 7.044,
+    "height_pct": 7.05,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -143,7 +143,7 @@
     "common_name": "Brown Creeper",
     "detections": 1647,
     "left_pct": 18.184,
-    "top_pct": 35.874,
+    "top_pct": 35.875,
     "width_pct": 4.127,
     "height_pct": 7.056,
     "site_name": "eBird",
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 134,
-    "left_pct": 13.696,
+    "detections": 135,
+    "left_pct": 13.695,
     "top_pct": 50.136,
-    "width_pct": 2.646,
-    "height_pct": 4.503,
+    "width_pct": 2.647,
+    "height_pct": 4.504,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -432,7 +432,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 115,
-    "left_pct": 16.796,
+    "left_pct": 16.797,
     "top_pct": 49.77,
     "width_pct": 4.966,
     "height_pct": 5.234,
@@ -442,7 +442,7 @@
   {
     "common_name": "House Finch",
     "detections": 115,
-    "left_pct": 22.217,
+    "left_pct": 22.218,
     "top_pct": 49.871,
     "width_pct": 3.567,
     "height_pct": 5.034,
@@ -472,7 +472,7 @@
   {
     "common_name": "White-throated Sparrow",
     "detections": 91,
-    "left_pct": 33.338,
+    "left_pct": 33.339,
     "top_pct": 50.14,
     "width_pct": 6.645,
     "height_pct": 4.496,
