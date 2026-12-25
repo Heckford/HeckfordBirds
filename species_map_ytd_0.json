@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 31715,
+    "detections": 31732,
     "left_pct": 15.225,
     "top_pct": 27.326,
     "width_pct": 7.473,
-    "height_pct": 7.829,
+    "height_pct": 7.83,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3808,
+    "detections": 3809,
     "left_pct": 7.473,
     "top_pct": 36.094,
     "width_pct": 4.4,
@@ -361,11 +361,11 @@
   },
   {
     "common_name": "American Robin",
-    "detections": 143,
+    "detections": 145,
     "left_pct": 40.126,
-    "top_pct": 43.811,
+    "top_pct": 43.809,
     "width_pct": 4.4,
-    "height_pct": 5.196,
+    "height_pct": 5.199,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amerob"
   },
@@ -691,11 +691,11 @@
   },
   {
     "common_name": "Black-capped Chickadee",
-    "detections": 28,
+    "detections": 29,
     "left_pct": 29.227,
-    "top_pct": 56.155,
+    "top_pct": 56.153,
     "width_pct": 6.635,
-    "height_pct": 4.5,
+    "height_pct": 4.504,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bkcchi"
   },
