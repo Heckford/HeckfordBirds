@@ -131,9 +131,9 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2515,
+    "detections": 2521,
     "left_pct": 50.585,
-    "top_pct": 14.545,
+    "top_pct": 14.544,
     "width_pct": 3.282,
     "height_pct": 5.537,
     "site_name": "eBird",
