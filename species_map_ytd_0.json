@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12784,
+    "detections": 12786,
     "left_pct": 23.151,
     "top_pct": 27.83,
     "width_pct": 3.841,
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12628,
+    "detections": 12635,
     "left_pct": 73.095,
     "top_pct": 47.792,
     "width_pct": 5.517,
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2664,
+    "detections": 2667,
     "left_pct": 84.479,
-    "top_pct": 48.367,
+    "top_pct": 48.366,
     "width_pct": 5.238,
-    "height_pct": 4.671,
+    "height_pct": 4.672,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
