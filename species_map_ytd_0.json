@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12919,
+    "detections": 12945,
     "left_pct": 23.152,
-    "top_pct": 27.825,
+    "top_pct": 27.824,
     "width_pct": 3.841,
-    "height_pct": 6.73,
+    "height_pct": 6.731,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -71,7 +71,7 @@
   },
   {
     "common_name": "Dark-eyed Junco",
-    "detections": 5305,
+    "detections": 5308,
     "left_pct": 38.83,
     "top_pct": 27.92,
     "width_pct": 4.679,
@@ -91,7 +91,7 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 3810,
+    "detections": 3813,
     "left_pct": 10.18,
     "top_pct": 36.044,
     "width_pct": 4.4,
