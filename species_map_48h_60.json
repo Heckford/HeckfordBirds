@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 655,
-    "left_pct": 5.627,
+    "left_pct": 5.639,
     "top_pct": 24.358,
     "width_pct": 16.503,
     "height_pct": 20.366,
@@ -22,7 +22,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 513,
-    "left_pct": 22.943,
+    "left_pct": 22.955,
     "top_pct": 26.441,
     "width_pct": 14.628,
     "height_pct": 16.2,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 315,
-    "left_pct": 38.384,
-    "top_pct": 25.179,
-    "width_pct": 8.449,
-    "height_pct": 18.723,
+    "detections": 310,
+    "left_pct": 38.396,
+    "top_pct": 25.202,
+    "width_pct": 8.424,
+    "height_pct": 18.677,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
