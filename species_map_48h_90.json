@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 94,
+    "detections": 91,
     "left_pct": 50.684,
     "top_pct": 20.366,
     "width_pct": 8.915,
-    "height_pct": 21.44,
+    "height_pct": 21.346,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -123,7 +123,7 @@
     "common_name": "Glaucous-winged Gull",
     "detections": 3,
     "left_pct": 46.774,
-    "top_pct": 51.337,
+    "top_pct": 51.242,
     "width_pct": 16.735,
     "height_pct": 14.288,
     "site_name": "eBird",
