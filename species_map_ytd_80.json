@@ -11,21 +11,21 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3355,
+    "detections": 3357,
     "left_pct": 71.097,
     "top_pct": 50.841,
     "width_pct": 7.802,
-    "height_pct": 8.527,
+    "height_pct": 8.528,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 3141,
+    "detections": 3145,
     "left_pct": 22.287,
     "top_pct": 29.4,
     "width_pct": 9.382,
-    "height_pct": 8.73,
+    "height_pct": 8.731,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1343,
+    "detections": 1346,
     "left_pct": 10.017,
     "top_pct": 40.595,
     "width_pct": 5.431,
-    "height_pct": 8.12,
+    "height_pct": 8.121,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
