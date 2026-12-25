@@ -231,11 +231,11 @@
   },
   {
     "common_name": "Herring Gull",
-    "detections": 343,
+    "detections": 345,
     "left_pct": 59.617,
-    "top_pct": 42.844,
+    "top_pct": 42.843,
     "width_pct": 3.841,
-    "height_pct": 4.901,
+    "height_pct": 4.902,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },
