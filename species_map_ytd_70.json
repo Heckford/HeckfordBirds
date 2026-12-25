@@ -11,17 +11,17 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 5495,
+    "detections": 5507,
     "left_pct": 19.194,
-    "top_pct": 28.225,
+    "top_pct": 28.224,
     "width_pct": 8.592,
-    "height_pct": 9.068,
+    "height_pct": 9.07,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5178,
+    "detections": 5180,
     "left_pct": 68.71,
     "top_pct": 55.457,
     "width_pct": 7.145,

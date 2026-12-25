@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3353,
+    "detections": 3355,
     "left_pct": 71.097,
     "top_pct": 50.841,
     "width_pct": 7.802,
@@ -21,9 +21,9 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 3139,
+    "detections": 3141,
     "left_pct": 22.287,
-    "top_pct": 29.401,
+    "top_pct": 29.4,
     "width_pct": 9.382,
     "height_pct": 8.73,
     "site_name": "eBird",
