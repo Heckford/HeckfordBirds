@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 372,
+    "detections": 376,
     "left_pct": 73.117,
-    "top_pct": 66.105,
+    "top_pct": 66.103,
     "width_pct": 6.783,
-    "height_pct": 5.822,
+    "height_pct": 5.826,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -141,11 +141,11 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 146,
+    "detections": 150,
     "left_pct": 35.632,
-    "top_pct": 38.863,
+    "top_pct": 38.856,
     "width_pct": 4.974,
-    "height_pct": 7.363,
+    "height_pct": 7.376,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },

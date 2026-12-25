@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 3544,
+    "detections": 3548,
     "left_pct": 15.032,
-    "top_pct": 36.168,
+    "top_pct": 36.167,
     "width_pct": 3.841,
-    "height_pct": 6.509,
+    "height_pct": 6.51,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
