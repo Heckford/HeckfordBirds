@@ -20,24 +20,24 @@
     "target_url": "https://ebird.org/species/annhum"
   },
   {
+    "common_name": "Bald Eagle",
+    "detections": 165,
+    "left_pct": 53.988,
+    "top_pct": 21.008,
+    "width_pct": 8.595,
+    "height_pct": 21.661,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/baleag"
+  },
+  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 160,
     "left_pct": 27.143,
-    "top_pct": 22.03,
+    "top_pct": 21.215,
     "width_pct": 16.966,
-    "height_pct": 16.696,
+    "height_pct": 18.326,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
-  },
-  {
-    "common_name": "Bald Eagle",
-    "detections": 157,
-    "left_pct": 52.825,
-    "top_pct": 21.008,
-    "width_pct": 10.921,
-    "height_pct": 17.628,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Song Sparrow",
@@ -123,7 +123,7 @@
     "common_name": "Glaucous-winged Gull",
     "detections": 5,
     "left_pct": 50.528,
-    "top_pct": 47.472,
+    "top_pct": 51.505,
     "width_pct": 15.516,
     "height_pct": 13.71,
     "site_name": "eBird",
