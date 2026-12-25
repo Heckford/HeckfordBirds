@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35885,
+    "detections": 35886,
     "left_pct": 8.136,
     "top_pct": 27.917,
     "width_pct": 6.635,
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2463,
+    "detections": 2484,
     "left_pct": 50.585,
-    "top_pct": 14.549,
+    "top_pct": 14.547,
     "width_pct": 3.282,
-    "height_pct": 5.528,
+    "height_pct": 5.532,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -1092,7 +1092,7 @@
   {
     "common_name": "Black-headed Grosbeak",
     "detections": 3,
-    "left_pct": 14.387,
+    "left_pct": 14.386,
     "top_pct": 72.794,
     "width_pct": 6.355,
     "height_pct": 4.772,
@@ -1245,7 +1245,7 @@
     "left_pct": 55.351,
     "top_pct": 65.242,
     "width_pct": 5.238,
-    "height_pct": 4.45,
+    "height_pct": 4.451,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/lesyel"
   },
