@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 957,
+    "detections": 958,
     "left_pct": 17.993,
-    "top_pct": 44.185,
+    "top_pct": 44.184,
     "width_pct": 5.573,
-    "height_pct": 8.302,
+    "height_pct": 8.303,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 300,
+    "detections": 304,
     "left_pct": 75.294,
-    "top_pct": 56.6,
+    "top_pct": 56.598,
     "width_pct": 7.6,
-    "height_pct": 6.634,
+    "height_pct": 6.64,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },

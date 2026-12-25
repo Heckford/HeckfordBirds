@@ -81,7 +81,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 4021,
+    "detections": 4025,
     "left_pct": 43.963,
     "top_pct": 27.952,
     "width_pct": 3.841,
@@ -101,7 +101,7 @@
   },
   {
     "common_name": "Common Raven",
-    "detections": 3543,
+    "detections": 3544,
     "left_pct": 15.032,
     "top_pct": 36.168,
     "width_pct": 3.841,
@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2658,
+    "detections": 2664,
     "left_pct": 84.479,
     "top_pct": 48.367,
     "width_pct": 5.238,
