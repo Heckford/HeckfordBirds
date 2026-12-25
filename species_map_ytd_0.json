@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35893,
+    "detections": 35894,
     "left_pct": 8.136,
     "top_pct": 27.866,
     "width_pct": 6.635,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12855,
+    "detections": 12911,
     "left_pct": 23.151,
-    "top_pct": 27.827,
+    "top_pct": 27.825,
     "width_pct": 3.841,
-    "height_pct": 6.727,
+    "height_pct": 6.73,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
