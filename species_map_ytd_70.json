@@ -410,12 +410,22 @@
     "target_url": "https://ebird.org/species/coohaw"
   },
   {
+    "common_name": "Canada Goose",
+    "detections": 5,
+    "left_pct": 81.212,
+    "top_pct": 23.337,
+    "width_pct": 4.974,
+    "height_pct": 5.843,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/cangoo"
+  },
+  {
     "common_name": "American Crow",
     "detections": 5,
     "left_pct": 34.185,
-    "top_pct": 55.783,
+    "top_pct": 55.867,
     "width_pct": 5.336,
-    "height_pct": 6.041,
+    "height_pct": 5.873,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amecro"
   },
@@ -433,21 +443,11 @@
     "common_name": "Northern Saw-whet Owl",
     "detections": 4,
     "left_pct": 47.434,
-    "top_pct": 33.422,
+    "top_pct": 33.29,
     "width_pct": 8.23,
-    "height_pct": 6.127,
+    "height_pct": 6.39,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nswowl"
-  },
-  {
-    "common_name": "Canada Goose",
-    "detections": 4,
-    "left_pct": 81.212,
-    "top_pct": 23.18,
-    "width_pct": 4.974,
-    "height_pct": 6.156,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/cangoo"
   },
   {
     "common_name": "Tundra Swan",
