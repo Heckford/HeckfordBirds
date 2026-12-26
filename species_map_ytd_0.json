@@ -221,11 +221,11 @@
   },
   {
     "common_name": "Canada Goose",
-    "detections": 346,
+    "detections": 348,
     "left_pct": 71.997,
-    "top_pct": 14.997,
+    "top_pct": 14.996,
     "width_pct": 4.013,
-    "height_pct": 5.721,
+    "height_pct": 5.722,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
   },
@@ -400,24 +400,24 @@
     "target_url": "https://ebird.org/species/truswa"
   },
   {
+    "common_name": "Snow Goose",
+    "detections": 122,
+    "left_pct": 79.398,
+    "top_pct": 22.128,
+    "width_pct": 3.429,
+    "height_pct": 4.601,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/snogoo"
+  },
+  {
     "common_name": "Great Horned Owl",
     "detections": 122,
     "left_pct": 60.752,
-    "top_pct": 15.011,
+    "top_pct": 15.193,
     "width_pct": 5.18,
-    "height_pct": 6.012,
+    "height_pct": 5.647,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/grhowl"
-  },
-  {
-    "common_name": "Snow Goose",
-    "detections": 121,
-    "left_pct": 79.398,
-    "top_pct": 22.129,
-    "width_pct": 3.429,
-    "height_pct": 4.6,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/snogoo"
   },
   {
     "common_name": "Vesper Bats",

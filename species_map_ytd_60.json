@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Canada Goose",
-    "detections": 13,
+    "detections": 14,
     "left_pct": 68.073,
-    "top_pct": 23.383,
+    "top_pct": 23.375,
     "width_pct": 4.706,
-    "height_pct": 5.687,
+    "height_pct": 5.702,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
   },
@@ -470,9 +470,19 @@
     "target_url": "https://ebird.org/species/nswowl"
   },
   {
-    "common_name": "Cackling Goose",
+    "common_name": "Snow Goose",
     "detections": 6,
     "left_pct": 68.137,
+    "top_pct": 30.444,
+    "width_pct": 4.021,
+    "height_pct": 5.029,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/snogoo"
+  },
+  {
+    "common_name": "Cackling Goose",
+    "detections": 6,
+    "left_pct": 72.714,
     "top_pct": 30.444,
     "width_pct": 5.39,
     "height_pct": 5.029,
@@ -483,9 +493,9 @@
     "common_name": "Peregrine Falcon",
     "detections": 6,
     "left_pct": 49.455,
-    "top_pct": 31.578,
+    "top_pct": 31.918,
     "width_pct": 6.074,
-    "height_pct": 6.271,
+    "height_pct": 5.591,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/perfal"
   },
@@ -498,16 +508,6 @@
     "height_pct": 4.574,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
-  },
-  {
-    "common_name": "Snow Goose",
-    "detections": 5,
-    "left_pct": 74.083,
-    "top_pct": 30.456,
-    "width_pct": 4.021,
-    "height_pct": 5.005,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/snogoo"
   },
   {
     "common_name": "Pileated Woodpecker",
