@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 7898,
+    "detections": 7911,
     "left_pct": 21.618,
-    "top_pct": 29.378,
+    "top_pct": 29.377,
     "width_pct": 8.126,
-    "height_pct": 8.74,
+    "height_pct": 8.742,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -171,11 +171,11 @@
   },
   {
     "common_name": "Herring Gull",
-    "detections": 85,
+    "detections": 86,
     "left_pct": 48.941,
-    "top_pct": 49.448,
+    "top_pct": 49.446,
     "width_pct": 4.705,
-    "height_pct": 5.9,
+    "height_pct": 5.903,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },
@@ -331,11 +331,11 @@
   },
   {
     "common_name": "Northern Pygmy-Owl",
-    "detections": 18,
+    "detections": 21,
     "left_pct": 49.69,
-    "top_pct": 24.715,
+    "top_pct": 24.698,
     "width_pct": 6.758,
-    "height_pct": 5.873,
+    "height_pct": 5.909,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nopowl"
   },

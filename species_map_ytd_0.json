@@ -61,7 +61,7 @@
   },
   {
     "common_name": "Northern Flicker",
-    "detections": 9005,
+    "detections": 9006,
     "left_pct": 80.762,
     "top_pct": 48.715,
     "width_pct": 5.179,
@@ -603,7 +603,7 @@
     "common_name": "Mourning Dove",
     "detections": 45,
     "left_pct": 81.2,
-    "top_pct": 64.001,
+    "top_pct": 64.002,
     "width_pct": 4.304,
     "height_pct": 5.098,
     "site_name": "eBird",
