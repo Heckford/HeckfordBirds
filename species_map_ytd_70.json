@@ -112,8 +112,8 @@
   {
     "common_name": "Belted Kingfisher",
     "detections": 378,
-    "left_pct": 75.416,
-    "top_pct": 71.517,
+    "left_pct": 70.37,
+    "top_pct": 72.417,
     "width_pct": 7.457,
     "height_pct": 6.403,
     "site_name": "eBird",
@@ -270,24 +270,24 @@
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
   },
   {
-    "common_name": "Downy Woodpecker",
-    "detections": 22,
-    "left_pct": 83.519,
-    "top_pct": 71.486,
-    "width_pct": 7.059,
-    "height_pct": 6.464,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/dowwoo"
-  },
-  {
     "common_name": "Barred Owl",
-    "detections": 22,
+    "detections": 23,
     "left_pct": 53.691,
-    "top_pct": 16.714,
+    "top_pct": 17.395,
     "width_pct": 4.673,
-    "height_pct": 8.012,
+    "height_pct": 6.649,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
+  },
+  {
+    "common_name": "Downy Woodpecker",
+    "detections": 22,
+    "left_pct": 78.474,
+    "top_pct": 71.486,
+    "width_pct": 7.059,
+    "height_pct": 8.264,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/dowwoo"
   },
   {
     "common_name": "Savannah Sparrow",
@@ -462,8 +462,8 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 4,
-    "left_pct": 70.967,
-    "top_pct": 79.38,
+    "left_pct": 86.179,
+    "top_pct": 72.629,
     "width_pct": 9.446,
     "height_pct": 5.978,
     "site_name": "eBird",
@@ -562,8 +562,8 @@
   {
     "common_name": "Pileated Woodpecker",
     "detections": 2,
-    "left_pct": 81.059,
-    "top_pct": 78.919,
+    "left_pct": 72.756,
+    "top_pct": 80.719,
     "width_pct": 8.252,
     "height_pct": 6.899,
     "site_name": "eBird",
@@ -662,8 +662,8 @@
   {
     "common_name": "Rock Pigeon",
     "detections": 1,
-    "left_pct": 89.957,
-    "top_pct": 79.11,
+    "left_pct": 81.655,
+    "top_pct": 80.91,
     "width_pct": 5.071,
     "height_pct": 6.518,
     "site_name": "eBird",
@@ -782,8 +782,8 @@
   {
     "common_name": "Mourning Dove",
     "detections": 1,
-    "left_pct": 80.064,
-    "top_pct": 86.788,
+    "left_pct": 87.372,
+    "top_pct": 80.986,
     "width_pct": 5.866,
     "height_pct": 6.366,
     "site_name": "eBird",
