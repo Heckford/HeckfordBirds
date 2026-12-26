@@ -362,7 +362,7 @@
   {
     "common_name": "Trumpeter Swan",
     "detections": 9,
-    "left_pct": 70.675,
+    "left_pct": 70.875,
     "top_pct": 24.057,
     "width_pct": 6.319,
     "height_pct": 7.613,
@@ -372,7 +372,7 @@
   {
     "common_name": "Great Blue Heron",
     "detections": 8,
-    "left_pct": 77.646,
+    "left_pct": 77.846,
     "top_pct": 24.117,
     "width_pct": 7.121,
     "height_pct": 7.493,
@@ -402,7 +402,7 @@
   {
     "common_name": "Canada Goose",
     "detections": 5,
-    "left_pct": 85.419,
+    "left_pct": 85.62,
     "top_pct": 24.428,
     "width_pct": 5.517,
     "height_pct": 6.872,
@@ -430,10 +430,20 @@
     "target_url": "https://ebird.org/species/blkoys"
   },
   {
+    "common_name": "Snow Goose",
+    "detections": 4,
+    "left_pct": 91.788,
+    "top_pct": 24.943,
+    "width_pct": 4.714,
+    "height_pct": 5.842,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/snogoo"
+  },
+  {
     "common_name": "Tundra Swan",
     "detections": 4,
-    "left_pct": 91.587,
-    "top_pct": 24.943,
+    "left_pct": 74.361,
+    "top_pct": 33.343,
     "width_pct": 5.115,
     "height_pct": 5.842,
     "site_name": "eBird",
@@ -453,9 +463,9 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 4,
     "left_pct": 71.552,
-    "top_pct": 80.029,
+    "top_pct": 80.097,
     "width_pct": 9.529,
-    "height_pct": 6.169,
+    "height_pct": 6.031,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
   },
@@ -463,26 +473,16 @@
     "common_name": "Northern Saw-whet Owl",
     "detections": 3,
     "left_pct": 55.529,
-    "top_pct": 27.02,
+    "top_pct": 27.164,
     "width_pct": 9.127,
-    "height_pct": 7.023,
+    "height_pct": 6.736,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nswowl"
   },
   {
-    "common_name": "Snow Goose",
-    "detections": 3,
-    "left_pct": 74.561,
-    "top_pct": 33.364,
-    "width_pct": 4.714,
-    "height_pct": 5.8,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/snogoo"
-  },
-  {
     "common_name": "Cackling Goose",
     "detections": 3,
-    "left_pct": 79.927,
+    "left_pct": 80.128,
     "top_pct": 33.364,
     "width_pct": 6.319,
     "height_pct": 5.8,
@@ -522,7 +522,7 @@
   {
     "common_name": "Western Grebe",
     "detections": 2,
-    "left_pct": 86.898,
+    "left_pct": 87.099,
     "top_pct": 32.648,
     "width_pct": 5.918,
     "height_pct": 7.232,

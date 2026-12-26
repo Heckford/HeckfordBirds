@@ -211,11 +211,11 @@
   },
   {
     "common_name": "Snow Goose",
-    "detections": 2,
+    "detections": 3,
     "left_pct": 88.598,
-    "top_pct": 19.064,
+    "top_pct": 18.998,
     "width_pct": 6.166,
-    "height_pct": 8.208,
+    "height_pct": 8.341,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/snogoo"
   },
