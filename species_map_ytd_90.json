@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 4771,
+    "detections": 4773,
     "left_pct": 16.265,
     "top_pct": 29.599,
     "width_pct": 12.231,
@@ -15,7 +15,7 @@
     "left_pct": 67.846,
     "top_pct": 49.18,
     "width_pct": 9.03,
-    "height_pct": 9.389,
+    "height_pct": 9.388,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -25,7 +25,7 @@
     "left_pct": 29.239,
     "top_pct": 28.48,
     "width_pct": 6.744,
-    "height_pct": 12.656,
+    "height_pct": 12.655,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -43,9 +43,9 @@
     "common_name": "Golden-crowned Kinglet",
     "detections": 1140,
     "left_pct": 36.726,
-    "top_pct": 30.104,
+    "top_pct": 30.105,
     "width_pct": 10.859,
-    "height_pct": 9.407,
+    "height_pct": 9.406,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -55,7 +55,7 @@
     "left_pct": 15.493,
     "top_pct": 42.7,
     "width_pct": 6.287,
-    "height_pct": 9.321,
+    "height_pct": 9.32,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -74,7 +74,7 @@
     "detections": 872,
     "left_pct": 52.833,
     "top_pct": 16.306,
-    "width_pct": 5.736,
+    "width_pct": 5.735,
     "height_pct": 9.67,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
@@ -85,7 +85,7 @@
     "left_pct": 22.523,
     "top_pct": 42.25,
     "width_pct": 6.287,
-    "height_pct": 10.222,
+    "height_pct": 10.221,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -135,7 +135,7 @@
     "left_pct": 21.98,
     "top_pct": 53.586,
     "width_pct": 6.287,
-    "height_pct": 10.014,
+    "height_pct": 10.013,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comrav"
   },
@@ -193,7 +193,7 @@
     "common_name": "Evening Grosbeak",
     "detections": 19,
     "left_pct": 14.807,
-    "top_pct": 64.753,
+    "top_pct": 64.752,
     "width_pct": 8.116,
     "height_pct": 8.382,
     "site_name": "eBird",
@@ -223,7 +223,7 @@
     "common_name": "Ruby-crowned Kinglet",
     "detections": 13,
     "left_pct": 34.354,
-    "top_pct": 65.356,
+    "top_pct": 65.355,
     "width_pct": 9.945,
     "height_pct": 7.177,
     "site_name": "eBird",
@@ -274,7 +274,7 @@
     "detections": 6,
     "left_pct": 59.312,
     "top_pct": 17.473,
-    "width_pct": 5.372,
+    "width_pct": 5.373,
     "height_pct": 7.337,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
@@ -345,7 +345,7 @@
     "left_pct": 60.502,
     "top_pct": 51.594,
     "width_pct": 3.544,
-    "height_pct": 7.025,
+    "height_pct": 7.026,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dunlin"
   },
@@ -383,7 +383,7 @@
     "common_name": "Hermit Thrush",
     "detections": 1,
     "left_pct": 29.925,
-    "top_pct": 74.498,
+    "top_pct": 74.497,
     "width_pct": 6.744,
     "height_pct": 7.424,
     "site_name": "eBird",
