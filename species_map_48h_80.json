@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 35,
+    "detections": 34,
     "left_pct": 34.71,
-    "top_pct": 27.716,
+    "top_pct": 27.742,
     "width_pct": 8.898,
-    "height_pct": 14.869,
+    "height_pct": 14.816,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
