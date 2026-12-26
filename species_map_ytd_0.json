@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35908,
+    "detections": 35910,
     "left_pct": 6.27,
     "top_pct": 26.519,
     "width_pct": 6.93,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32094,
+    "detections": 32147,
     "left_pct": 13.674,
     "top_pct": 25.896,
     "width_pct": 7.806,
-    "height_pct": 8.189,
+    "height_pct": 8.19,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -165,7 +165,7 @@
     "left_pct": 49.858,
     "top_pct": 44.459,
     "width_pct": 6.347,
-    "height_pct": 5.956,
+    "height_pct": 5.955,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/glwgul"
   },
@@ -184,7 +184,7 @@
     "detections": 795,
     "left_pct": 54.793,
     "top_pct": 77.368,
-    "width_pct": 3.72,
+    "width_pct": 3.721,
     "height_pct": 4.487,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
@@ -194,7 +194,7 @@
     "detections": 493,
     "left_pct": 29.468,
     "top_pct": 35.787,
-    "width_pct": 3.72,
+    "width_pct": 3.721,
     "height_pct": 5.606,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pinsis"
@@ -312,7 +312,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 176,
-    "left_pct": 20.681,
+    "left_pct": 20.68,
     "top_pct": 42.979,
     "width_pct": 6.347,
     "height_pct": 5.718,
@@ -424,7 +424,7 @@
     "detections": 118,
     "left_pct": 58.987,
     "top_pct": 77.537,
-    "width_pct": 3.72,
+    "width_pct": 3.721,
     "height_pct": 4.149,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
@@ -434,7 +434,7 @@
     "detections": 117,
     "left_pct": 5.832,
     "top_pct": 49.677,
-    "width_pct": 3.72,
+    "width_pct": 3.721,
     "height_pct": 5.005,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/houfin"
@@ -453,7 +453,7 @@
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
     "left_pct": 15.68,
-    "top_pct": 49.924,
+    "top_pct": 49.923,
     "width_pct": 6.93,
     "height_pct": 4.511,
     "site_name": "eBird",
@@ -514,7 +514,7 @@
     "detections": 69,
     "left_pct": 83.298,
     "top_pct": 21.888,
-    "width_pct": 3.72,
+    "width_pct": 3.721,
     "height_pct": 5.08,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/comloo"
@@ -562,7 +562,7 @@
   {
     "common_name": "American Goldfinch",
     "detections": 63,
-    "left_pct": 13.091,
+    "left_pct": 13.09,
     "top_pct": 55.661,
     "width_pct": 5.763,
     "height_pct": 5.588,
@@ -581,11 +581,11 @@
   },
   {
     "common_name": "Barred Owl",
-    "detections": 57,
+    "detections": 58,
     "left_pct": 66.405,
-    "top_pct": 15.083,
+    "top_pct": 15.081,
     "width_pct": 3.429,
-    "height_pct": 5.875,
+    "height_pct": 5.879,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
   },
@@ -594,7 +594,7 @@
     "detections": 53,
     "left_pct": 19.328,
     "top_pct": 55.942,
-    "width_pct": 3.72,
+    "width_pct": 3.721,
     "height_pct": 5.025,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/foxspa"
@@ -663,7 +663,7 @@
     "common_name": "Bats",
     "detections": 33,
     "left_pct": 63.182,
-    "top_pct": 77.613,
+    "top_pct": 77.612,
     "width_pct": 2.47,
     "height_pct": 3.998,
     "site_name": "iNaturalist",
@@ -684,7 +684,7 @@
     "detections": 31,
     "left_pct": 80.855,
     "top_pct": 27.848,
-    "width_pct": 3.72,
+    "width_pct": 3.721,
     "height_pct": 4.401,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/tunswa"
@@ -1002,7 +1002,7 @@
   {
     "common_name": "Townsend's Solitaire",
     "detections": 4,
-    "left_pct": 24.599,
+    "left_pct": 24.598,
     "top_pct": 68.177,
     "width_pct": 6.347,
     "height_pct": 4.263,
@@ -1174,7 +1174,7 @@
     "detections": 2,
     "left_pct": 81.347,
     "top_pct": 76.201,
-    "width_pct": 3.72,
+    "width_pct": 3.721,
     "height_pct": 4.338,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rocpig"
