@@ -481,11 +481,11 @@
   },
   {
     "common_name": "Eurasian Collared-Dove",
-    "detections": 86,
+    "detections": 87,
     "left_pct": 85.397,
-    "top_pct": 57.7,
+    "top_pct": 57.699,
     "width_pct": 6.931,
-    "height_pct": 4.701,
+    "height_pct": 4.703,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
   },
@@ -580,24 +580,24 @@
     "target_url": "https://ebird.org/species/dunlin"
   },
   {
+    "common_name": "Barred Owl",
+    "detections": 54,
+    "left_pct": 66.405,
+    "top_pct": 15.088,
+    "width_pct": 3.429,
+    "height_pct": 5.863,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
+  },
+  {
     "common_name": "Fox Sparrow",
     "detections": 53,
     "left_pct": 19.327,
-    "top_pct": 55.988,
+    "top_pct": 55.943,
     "width_pct": 3.721,
-    "height_pct": 4.935,
+    "height_pct": 5.025,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/foxspa"
-  },
-  {
-    "common_name": "Barred Owl",
-    "detections": 52,
-    "left_pct": 66.405,
-    "top_pct": 15.593,
-    "width_pct": 3.429,
-    "height_pct": 4.853,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
   },
   {
     "common_name": "Mourning Dove",
