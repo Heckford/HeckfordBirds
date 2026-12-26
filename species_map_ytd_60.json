@@ -552,7 +552,7 @@
   {
     "common_name": "Big Brown Bat",
     "detections": 4,
-    "left_pct": 53.114,
+    "left_pct": 53.094,
     "top_pct": 85.306,
     "width_pct": 5.048,
     "height_pct": 4.532,
@@ -600,12 +600,22 @@
     "target_url": "https://ebird.org/species/wesgre"
   },
   {
+    "common_name": "Bats",
+    "detections": 3,
+    "left_pct": 58.698,
+    "top_pct": 85.32,
+    "width_pct": 2.689,
+    "height_pct": 4.504,
+    "site_name": "iNaturalist",
+    "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
+  },
+  {
     "common_name": "Ring-billed Gull",
     "detections": 3,
     "left_pct": 59.731,
-    "top_pct": 56.481,
+    "top_pct": 56.359,
     "width_pct": 6.074,
-    "height_pct": 5.21,
+    "height_pct": 5.455,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/ribgul"
   },
@@ -613,9 +623,9 @@
     "common_name": "Townsend's Solitaire",
     "detections": 3,
     "left_pct": 37.745,
-    "top_pct": 62.85,
+    "top_pct": 63.174,
     "width_pct": 7.443,
-    "height_pct": 5.66,
+    "height_pct": 5.01,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/towsol"
   },
@@ -633,9 +643,9 @@
     "common_name": "Virginia Rail",
     "detections": 3,
     "left_pct": 77.163,
-    "top_pct": 71.069,
+    "top_pct": 71.229,
     "width_pct": 5.048,
-    "height_pct": 5.7,
+    "height_pct": 5.381,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/virrai"
   },
@@ -643,9 +653,9 @@
     "common_name": "Common Redpoll",
     "detections": 2,
     "left_pct": 18.474,
-    "top_pct": 69.663,
+    "top_pct": 69.666,
     "width_pct": 5.39,
-    "height_pct": 5.076,
+    "height_pct": 5.07,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/redpol1"
   },
@@ -653,21 +663,11 @@
     "common_name": "Red-tailed Hawk",
     "detections": 2,
     "left_pct": 59.293,
-    "top_pct": 31.907,
+    "top_pct": 31.568,
     "width_pct": 5.732,
-    "height_pct": 5.613,
+    "height_pct": 6.291,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rethaw"
-  },
-  {
-    "common_name": "Bats",
-    "detections": 2,
-    "left_pct": 58.718,
-    "top_pct": 85.338,
-    "width_pct": 2.648,
-    "height_pct": 4.468,
-    "site_name": "iNaturalist",
-    "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
   },
   {
     "common_name": "Rock Pigeon",
