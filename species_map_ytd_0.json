@@ -182,7 +182,7 @@
   {
     "common_name": "Myotis Bats",
     "detections": 795,
-    "left_pct": 54.795,
+    "left_pct": 54.793,
     "top_pct": 77.366,
     "width_pct": 3.721,
     "height_pct": 4.487,
@@ -422,7 +422,7 @@
   {
     "common_name": "Vesper Bats",
     "detections": 118,
-    "left_pct": 58.99,
+    "left_pct": 58.988,
     "top_pct": 77.535,
     "width_pct": 3.721,
     "height_pct": 4.149,
@@ -661,11 +661,11 @@
   },
   {
     "common_name": "Bats",
-    "detections": 32,
-    "left_pct": 63.185,
-    "top_pct": 77.612,
-    "width_pct": 2.466,
-    "height_pct": 3.995,
+    "detections": 33,
+    "left_pct": 63.183,
+    "top_pct": 77.611,
+    "width_pct": 2.47,
+    "height_pct": 3.998,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
   },
