@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35900,
+    "detections": 35902,
     "left_pct": 6.268,
     "top_pct": 26.518,
     "width_pct": 6.931,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32027,
+    "detections": 32054,
     "left_pct": 13.673,
     "top_pct": 25.896,
     "width_pct": 7.806,
-    "height_pct": 8.187,
+    "height_pct": 8.188,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -114,7 +114,7 @@
     "detections": 2673,
     "left_pct": 86.418,
     "top_pct": 50.012,
-    "width_pct": 5.471,
+    "width_pct": 5.472,
     "height_pct": 4.881,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
@@ -304,7 +304,7 @@
     "detections": 201,
     "left_pct": 82.137,
     "top_pct": 15.419,
-    "width_pct": 5.471,
+    "width_pct": 5.472,
     "height_pct": 4.876,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gnwtea"
@@ -312,7 +312,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 176,
-    "left_pct": 20.68,
+    "left_pct": 20.679,
     "top_pct": 42.979,
     "width_pct": 6.347,
     "height_pct": 5.718,
@@ -324,7 +324,7 @@
     "detections": 174,
     "left_pct": 27.501,
     "top_pct": 43.144,
-    "width_pct": 5.471,
+    "width_pct": 5.472,
     "height_pct": 5.388,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eursta"
@@ -412,7 +412,7 @@
   {
     "common_name": "Great Horned Owl",
     "detections": 122,
-    "left_pct": 60.751,
+    "left_pct": 60.752,
     "top_pct": 15.196,
     "width_pct": 5.18,
     "height_pct": 5.647,
@@ -524,7 +524,7 @@
     "detections": 67,
     "left_pct": 35.559,
     "top_pct": 49.561,
-    "width_pct": 5.471,
+    "width_pct": 5.472,
     "height_pct": 5.235,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/swathr"
@@ -843,7 +843,7 @@
     "common_name": "Marsh Wren",
     "detections": 12,
     "left_pct": 19.327,
-    "top_pct": 61.961,
+    "top_pct": 61.96,
     "width_pct": 3.429,
     "height_pct": 5.171,
     "site_name": "eBird",
@@ -874,7 +874,7 @@
     "detections": 9,
     "left_pct": 56.611,
     "top_pct": 57.106,
-    "width_pct": 5.471,
+    "width_pct": 5.472,
     "height_pct": 4.866,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sposan"
@@ -912,7 +912,7 @@
   {
     "common_name": "Horned Grebe",
     "detections": 7,
-    "left_pct": 90.412,
+    "left_pct": 90.413,
     "top_pct": 27.924,
     "width_pct": 4.012,
     "height_pct": 4.249,
@@ -1194,7 +1194,7 @@
     "detections": 2,
     "left_pct": 41.067,
     "top_pct": 73.58,
-    "width_pct": 5.471,
+    "width_pct": 5.472,
     "height_pct": 4.798,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/linspa"
@@ -1224,7 +1224,7 @@
     "detections": 2,
     "left_pct": 74.819,
     "top_pct": 39.159,
-    "width_pct": 5.471,
+    "width_pct": 5.472,
     "height_pct": 5.113,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pibgre"
@@ -1233,7 +1233,7 @@
     "common_name": "American Tree Sparrow",
     "detections": 2,
     "left_pct": 15.916,
-    "top_pct": 79.488,
+    "top_pct": 79.487,
     "width_pct": 6.639,
     "height_pct": 4.502,
     "site_name": "eBird",
@@ -1244,7 +1244,7 @@
     "detections": 2,
     "left_pct": 55.59,
     "top_pct": 68.273,
-    "width_pct": 5.471,
+    "width_pct": 5.472,
     "height_pct": 4.649,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/lesyel"
@@ -1353,8 +1353,8 @@
     "common_name": "American Redstart",
     "detections": 1,
     "left_pct": 33.753,
-    "top_pct": 79.421,
-    "width_pct": 5.471,
+    "top_pct": 79.42,
+    "width_pct": 5.472,
     "height_pct": 4.636,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amered"

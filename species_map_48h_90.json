@@ -30,22 +30,12 @@
     "target_url": "https://ebird.org/species/belkin1"
   },
   {
-    "common_name": "Anna's Hummingbird",
-    "detections": 2,
-    "left_pct": 73.941,
-    "top_pct": 46.538,
-    "width_pct": 20.665,
-    "height_pct": 16.343,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
-  },
-  {
     "common_name": "Northern Flicker",
     "detections": 2,
     "left_pct": 75.006,
-    "top_pct": 64.958,
+    "top_pct": 46.538,
     "width_pct": 18.535,
-    "height_pct": 20.015,
+    "height_pct": 20.031,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
@@ -53,11 +43,21 @@
     "common_name": "Song Sparrow",
     "detections": 2,
     "left_pct": 34.9,
-    "top_pct": 24.29,
+    "top_pct": 25.008,
     "width_pct": 14.274,
-    "height_pct": 19.868,
+    "height_pct": 18.433,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
+    "common_name": "Anna's Hummingbird",
+    "detections": 1,
+    "left_pct": 73.941,
+    "top_pct": 68.646,
+    "width_pct": 20.665,
+    "height_pct": 15.725,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Bats",
