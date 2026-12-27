@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Northern Pygmy-Owl",
-    "detections": 8,
+    "detections": 9,
     "left_pct": 55.821,
-    "top_pct": 18.021,
+    "top_pct": 17.963,
     "width_pct": 10.832,
-    "height_pct": 12.261,
+    "height_pct": 12.378,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nopowl"
   },
