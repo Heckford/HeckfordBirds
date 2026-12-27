@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35956,
+    "detections": 35957,
     "left_pct": 6.271,
     "top_pct": 26.52,
     "width_pct": 6.93,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32153,
+    "detections": 32229,
     "left_pct": 13.675,
-    "top_pct": 25.897,
+    "top_pct": 25.896,
     "width_pct": 7.805,
-    "height_pct": 8.189,
+    "height_pct": 8.191,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -152,7 +152,7 @@
   {
     "common_name": "Cedar Waxwing",
     "detections": 1045,
-    "left_pct": 19.913,
+    "left_pct": 19.912,
     "top_pct": 35.612,
     "width_pct": 4.304,
     "height_pct": 5.957,
@@ -302,7 +302,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 201,
-    "left_pct": 82.134,
+    "left_pct": 82.135,
     "top_pct": 15.171,
     "width_pct": 5.471,
     "height_pct": 4.875,
@@ -664,7 +664,7 @@
     "detections": 33,
     "left_pct": 63.182,
     "top_pct": 77.613,
-    "width_pct": 2.47,
+    "width_pct": 2.469,
     "height_pct": 3.998,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
@@ -822,7 +822,7 @@
   {
     "common_name": "Black-billed Magpie",
     "detections": 13,
-    "left_pct": 7.147,
+    "left_pct": 7.146,
     "top_pct": 62.392,
     "width_pct": 6.055,
     "height_pct": 4.305,
@@ -1102,7 +1102,7 @@
   {
     "common_name": "Bewick's Wren",
     "detections": 3,
-    "left_pct": 19.913,
+    "left_pct": 19.912,
     "top_pct": 73.603,
     "width_pct": 4.304,
     "height_pct": 4.747,
