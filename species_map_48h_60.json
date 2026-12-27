@@ -3,7 +3,7 @@
     "common_name": "Chestnut-backed Chickadee",
     "detections": 136,
     "left_pct": 13.799,
-    "top_pct": 28.186,
+    "top_pct": 28.707,
     "width_pct": 15.273,
     "height_pct": 14.953,
     "site_name": "eBird",
@@ -23,7 +23,7 @@
     "common_name": "Golden-crowned Kinglet",
     "detections": 46,
     "left_pct": 29.824,
-    "top_pct": 29.107,
+    "top_pct": 29.628,
     "width_pct": 13.537,
     "height_pct": 13.111,
     "site_name": "eBird",
@@ -32,8 +32,8 @@
   {
     "common_name": "Song Sparrow",
     "detections": 41,
-    "left_pct": 15.622,
-    "top_pct": 44.267,
+    "left_pct": 15.332,
+    "top_pct": 44.788,
     "width_pct": 7.752,
     "height_pct": 15.899,
     "site_name": "eBird",
@@ -72,42 +72,22 @@
   {
     "common_name": "Brown Creeper",
     "detections": 3,
-    "left_pct": 24.126,
-    "top_pct": 47.088,
+    "left_pct": 23.836,
+    "top_pct": 47.608,
     "width_pct": 8.33,
     "height_pct": 10.257,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
   {
-    "common_name": "Steller's Jay",
-    "detections": 3,
-    "left_pct": 33.208,
-    "top_pct": 46.035,
-    "width_pct": 8.33,
-    "height_pct": 12.362,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/stejay"
-  },
-  {
     "common_name": "Spotted Towhee",
     "detections": 3,
-    "left_pct": 14.754,
-    "top_pct": 61.294,
+    "left_pct": 32.919,
+    "top_pct": 47.31,
     "width_pct": 8.909,
-    "height_pct": 11.652,
+    "height_pct": 10.853,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
-  },
-  {
-    "common_name": "Eurasian Collared-Dove",
-    "detections": 3,
-    "left_pct": 70.726,
-    "top_pct": 57.921,
-    "width_pct": 13.537,
-    "height_pct": 9.659,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/eucdov"
   },
   {
     "common_name": "Barred Owl",
@@ -132,7 +112,7 @@
   {
     "common_name": "Dark-eyed Junco",
     "detections": 2,
-    "left_pct": 24.415,
+    "left_pct": 19.584,
     "top_pct": 61.814,
     "width_pct": 9.487,
     "height_pct": 10.611,
@@ -182,7 +162,7 @@
   {
     "common_name": "Common Raven",
     "detections": 1,
-    "left_pct": 34.654,
+    "left_pct": 29.824,
     "top_pct": 61.974,
     "width_pct": 7.752,
     "height_pct": 10.291,
@@ -223,10 +203,20 @@
     "common_name": "Red-breasted Nuthatch",
     "detections": 1,
     "left_pct": 22.101,
-    "top_pct": 74.074,
+    "top_pct": 73.553,
     "width_pct": 12.959,
     "height_pct": 8.369,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
+  },
+  {
+    "common_name": "Eurasian Collared-Dove",
+    "detections": 1,
+    "left_pct": 70.726,
+    "top_pct": 57.921,
+    "width_pct": 13.537,
+    "height_pct": 9.091,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/eucdov"
   }
 ]
