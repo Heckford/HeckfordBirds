@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35960,
+    "detections": 35961,
     "left_pct": 6.271,
     "top_pct": 26.52,
     "width_pct": 6.93,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32301,
+    "detections": 32367,
     "left_pct": 13.675,
-    "top_pct": 25.895,
+    "top_pct": 25.894,
     "width_pct": 7.806,
-    "height_pct": 8.193,
+    "height_pct": 8.195,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -52,7 +52,7 @@
   {
     "common_name": "Red-breasted Nuthatch",
     "detections": 9045,
-    "left_pct": 31.22,
+    "left_pct": 31.219,
     "top_pct": 26.536,
     "width_pct": 6.638,
     "height_pct": 6.913,
@@ -1232,7 +1232,7 @@
   {
     "common_name": "American Tree Sparrow",
     "detections": 2,
-    "left_pct": 15.919,
+    "left_pct": 15.918,
     "top_pct": 79.485,
     "width_pct": 6.638,
     "height_pct": 4.502,
@@ -1363,7 +1363,7 @@
     "common_name": "Pygmy Nuthatch",
     "detections": 1,
     "left_pct": 39.7,
-    "top_pct": 79.502,
+    "top_pct": 79.501,
     "width_pct": 4.596,
     "height_pct": 4.468,
     "site_name": "eBird",
