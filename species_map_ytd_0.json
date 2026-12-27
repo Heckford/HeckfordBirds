@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 12982,
+    "detections": 12985,
     "left_pct": 21.955,
     "top_pct": 26.476,
     "width_pct": 4.012,
@@ -420,6 +420,16 @@
     "target_url": "https://ebird.org/species/snogoo"
   },
   {
+    "common_name": "House Finch",
+    "detections": 119,
+    "left_pct": 5.833,
+    "top_pct": 49.552,
+    "width_pct": 3.72,
+    "height_pct": 5.255,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/houfin"
+  },
+  {
     "common_name": "Vesper Bats",
     "detections": 118,
     "left_pct": 58.987,
@@ -428,16 +438,6 @@
     "height_pct": 4.149,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Vespertilionidae"
-  },
-  {
-    "common_name": "House Finch",
-    "detections": 117,
-    "left_pct": 5.833,
-    "top_pct": 49.677,
-    "width_pct": 3.72,
-    "height_pct": 5.004,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/houfin"
   },
   {
     "common_name": "Evening Grosbeak",
