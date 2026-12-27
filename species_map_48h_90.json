@@ -12,7 +12,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 36,
-    "left_pct": 55.105,
+    "left_pct": 52.601,
     "top_pct": 18.887,
     "width_pct": 11.355,
     "height_pct": 19.021,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 12,
-    "left_pct": 73.123,
+    "detections": 8,
+    "left_pct": 70.62,
     "top_pct": 18.887,
     "width_pct": 16.162,
-    "height_pct": 19.898,
+    "height_pct": 19.057,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -42,8 +42,8 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 1,
-    "left_pct": 72.684,
-    "top_pct": 40.497,
+    "left_pct": 70.181,
+    "top_pct": 39.656,
     "width_pct": 17.04,
     "height_pct": 15.168,
     "site_name": "eBird",
@@ -52,7 +52,7 @@
   {
     "common_name": "Bats",
     "detections": 1,
-    "left_pct": 57.172,
+    "left_pct": 54.669,
     "top_pct": 67.287,
     "width_pct": 7.22,
     "height_pct": 11.761,
@@ -72,7 +72,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 1,
-    "left_pct": 10.276,
+    "left_pct": 16.732,
     "top_pct": 69.521,
     "width_pct": 12.649,
     "height_pct": 14.167,
@@ -82,7 +82,7 @@
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 1,
-    "left_pct": 52.262,
+    "left_pct": 49.758,
     "top_pct": 39.621,
     "width_pct": 17.04,
     "height_pct": 16.961,
@@ -92,7 +92,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 1,
-    "left_pct": 24.066,
+    "left_pct": 30.522,
     "top_pct": 68.772,
     "width_pct": 11.77,
     "height_pct": 15.664,
@@ -102,21 +102,11 @@
   {
     "common_name": "California Bat",
     "detections": 1,
-    "left_pct": 54.019,
+    "left_pct": 51.515,
     "top_pct": 80.761,
     "width_pct": 13.527,
     "height_pct": 11.761,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis%20californicus"
-  },
-  {
-    "common_name": "Pacific Wren",
-    "detections": 1,
-    "left_pct": 36.978,
-    "top_pct": 69.921,
-    "width_pct": 11.77,
-    "height_pct": 13.367,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/pacwre1"
   }
 ]
