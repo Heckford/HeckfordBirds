@@ -70,22 +70,12 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
-    "common_name": "Barred Owl",
-    "detections": 3,
-    "left_pct": 45.97,
-    "top_pct": 35.206,
-    "width_pct": 7.501,
-    "height_pct": 11.644,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
-  },
-  {
     "common_name": "Anna's Hummingbird",
     "detections": 2,
     "left_pct": 71.63,
     "top_pct": 48.493,
     "width_pct": 12.765,
-    "height_pct": 12.053,
+    "height_pct": 10.23,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -93,11 +83,21 @@
     "common_name": "Spotted Towhee",
     "detections": 2,
     "left_pct": 27.909,
-    "top_pct": 66.564,
+    "top_pct": 66.994,
     "width_pct": 10.133,
-    "height_pct": 12.791,
+    "height_pct": 11.933,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
+  },
+  {
+    "common_name": "Barred Owl",
+    "detections": 2,
+    "left_pct": 45.97,
+    "top_pct": 35.419,
+    "width_pct": 7.501,
+    "height_pct": 11.218,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brdowl"
   },
   {
     "common_name": "Snow Goose",
@@ -163,7 +163,7 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 1,
     "left_pct": 70.314,
-    "top_pct": 61.829,
+    "top_pct": 60.006,
     "width_pct": 15.398,
     "height_pct": 10.093,
     "site_name": "eBird",

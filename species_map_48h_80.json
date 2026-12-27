@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 106,
-    "left_pct": 17.772,
+    "left_pct": 21.202,
     "top_pct": 26.536,
     "width_pct": 20.815,
     "height_pct": 20.379,
@@ -22,7 +22,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 19,
-    "left_pct": 13.16,
+    "left_pct": 16.589,
     "top_pct": 49.727,
     "width_pct": 18.45,
     "height_pct": 16.208,
@@ -32,7 +32,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 13,
-    "left_pct": 32.634,
+    "left_pct": 36.064,
     "top_pct": 48.452,
     "width_pct": 10.565,
     "height_pct": 18.757,
@@ -52,7 +52,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 2,
-    "left_pct": 9.73,
+    "left_pct": 13.16,
     "top_pct": 69.951,
     "width_pct": 11.354,
     "height_pct": 13.485,
@@ -62,7 +62,7 @@
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 2,
-    "left_pct": 49.783,
+    "left_pct": 54.79,
     "top_pct": 39.052,
     "width_pct": 15.296,
     "height_pct": 16.27,
@@ -72,7 +72,7 @@
   {
     "common_name": "Snow Goose",
     "detections": 1,
-    "left_pct": 79.705,
+    "left_pct": 76.275,
     "top_pct": 18.13,
     "width_pct": 8.988,
     "height_pct": 11.685,
@@ -82,7 +82,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 1,
-    "left_pct": 22.109,
+    "left_pct": 25.538,
     "top_pct": 68.747,
     "width_pct": 11.354,
     "height_pct": 15.892,
@@ -92,7 +92,7 @@
   {
     "common_name": "Bats",
     "detections": 1,
-    "left_pct": 80.959,
+    "left_pct": 77.529,
     "top_pct": 39.424,
     "width_pct": 6.481,
     "height_pct": 10.557,
@@ -102,7 +102,7 @@
   {
     "common_name": "California Bat",
     "detections": 1,
-    "left_pct": 78.128,
+    "left_pct": 74.698,
     "top_pct": 51.519,
     "width_pct": 12.142,
     "height_pct": 10.557,
@@ -112,7 +112,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 1,
-    "left_pct": 34.487,
+    "left_pct": 37.917,
     "top_pct": 69.485,
     "width_pct": 12.142,
     "height_pct": 14.416,
@@ -128,15 +128,5 @@
     "height_pct": 12.093,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
-  },
-  {
-    "common_name": "Barred Owl",
-    "detections": 1,
-    "left_pct": 66.104,
-    "top_pct": 40.832,
-    "width_pct": 8.988,
-    "height_pct": 12.71,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/brdowl"
   }
 ]
