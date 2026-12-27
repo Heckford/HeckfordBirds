@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35955,
+    "detections": 35956,
     "left_pct": 6.271,
     "top_pct": 26.52,
     "width_pct": 6.93,
@@ -452,7 +452,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 15.682,
+    "left_pct": 15.681,
     "top_pct": 49.923,
     "width_pct": 6.93,
     "height_pct": 4.511,
@@ -482,7 +482,7 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 89,
-    "left_pct": 85.394,
+    "left_pct": 85.395,
     "top_pct": 57.3,
     "width_pct": 6.93,
     "height_pct": 4.707,
@@ -1052,7 +1052,7 @@
   {
     "common_name": "Common Goldeneye",
     "detections": 3,
-    "left_pct": 84.318,
+    "left_pct": 84.319,
     "top_pct": 32.973,
     "width_pct": 5.179,
     "height_pct": 4.605,
