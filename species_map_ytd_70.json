@@ -440,9 +440,19 @@
     "target_url": "https://ebird.org/species/snogoo"
   },
   {
-    "common_name": "Tundra Swan",
+    "common_name": "Cackling Goose",
     "detections": 4,
     "left_pct": 73.406,
+    "top_pct": 33.546,
+    "width_pct": 6.298,
+    "height_pct": 5.823,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/cacgoo1"
+  },
+  {
+    "common_name": "Tundra Swan",
+    "detections": 4,
+    "left_pct": 80.354,
     "top_pct": 33.546,
     "width_pct": 5.098,
     "height_pct": 5.823,
@@ -453,9 +463,9 @@
     "common_name": "Eurasian Collared-Dove",
     "detections": 4,
     "left_pct": 70.606,
-    "top_pct": 80.271,
+    "top_pct": 80.34,
     "width_pct": 9.497,
-    "height_pct": 6.149,
+    "height_pct": 6.011,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
   },
@@ -463,21 +473,11 @@
     "common_name": "Northern Saw-whet Owl",
     "detections": 3,
     "left_pct": 54.636,
-    "top_pct": 26.987,
+    "top_pct": 27.13,
     "width_pct": 9.097,
-    "height_pct": 7,
+    "height_pct": 6.714,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nswowl"
-  },
-  {
-    "common_name": "Cackling Goose",
-    "detections": 3,
-    "left_pct": 79.154,
-    "top_pct": 33.567,
-    "width_pct": 6.298,
-    "height_pct": 5.781,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/cacgoo1"
   },
   {
     "common_name": "Hermit Thrush",

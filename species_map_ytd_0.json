@@ -531,11 +531,11 @@
   },
   {
     "common_name": "Cackling Goose",
-    "detections": 64,
+    "detections": 65,
     "left_pct": 87.492,
-    "top_pct": 21.684,
+    "top_pct": 21.683,
     "width_pct": 4.596,
-    "height_pct": 4.498,
+    "height_pct": 4.5,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cacgoo1"
   },
