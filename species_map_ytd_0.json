@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35953,
+    "detections": 35955,
     "left_pct": 6.271,
     "top_pct": 26.52,
     "width_pct": 6.93,
@@ -1063,7 +1063,7 @@
     "common_name": "Sooty Grouse",
     "detections": 3,
     "left_pct": 88.951,
-    "top_pct": 70.601,
+    "top_pct": 70.6,
     "width_pct": 4.012,
     "height_pct": 4.185,
     "site_name": "eBird",
@@ -1145,7 +1145,7 @@
     "left_pct": 61.188,
     "top_pct": 63.045,
     "width_pct": 4.888,
-    "height_pct": 4.158,
+    "height_pct": 4.159,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rudtur"
   },
@@ -1185,7 +1185,7 @@
     "left_pct": 66.55,
     "top_pct": 63.045,
     "width_pct": 4.012,
-    "height_pct": 4.158,
+    "height_pct": 4.159,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/y00478"
   },
@@ -1202,7 +1202,7 @@
   {
     "common_name": "Clark's Nutcracker",
     "detections": 2,
-    "left_pct": 9.682,
+    "left_pct": 9.681,
     "top_pct": 79.346,
     "width_pct": 5.763,
     "height_pct": 4.779,
@@ -1215,7 +1215,7 @@
     "left_pct": 52.271,
     "top_pct": 68.52,
     "width_pct": 2.845,
-    "height_pct": 4.158,
+    "height_pct": 4.159,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/whimbr5"
   },
@@ -1352,7 +1352,7 @@
   {
     "common_name": "American Redstart",
     "detections": 1,
-    "left_pct": 33.755,
+    "left_pct": 33.754,
     "top_pct": 79.418,
     "width_pct": 5.471,
     "height_pct": 4.636,
