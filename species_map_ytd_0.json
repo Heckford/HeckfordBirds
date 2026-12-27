@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35973,
+    "detections": 35977,
     "left_pct": 6.271,
     "top_pct": 26.52,
     "width_pct": 6.93,
@@ -13,7 +13,7 @@
     "common_name": "Chestnut-backed Chickadee",
     "detections": 32367,
     "left_pct": 13.675,
-    "top_pct": 25.894,
+    "top_pct": 25.895,
     "width_pct": 7.806,
     "height_pct": 8.195,
     "site_name": "eBird",
@@ -35,7 +35,7 @@
     "left_pct": 74.525,
     "top_pct": 48.915,
     "width_pct": 5.763,
-    "height_pct": 6.079,
+    "height_pct": 6.078,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -62,7 +62,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 9006,
-    "left_pct": 80.762,
+    "left_pct": 80.763,
     "top_pct": 48.22,
     "width_pct": 5.179,
     "height_pct": 7.468,
@@ -133,7 +133,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 2545,
     "left_pct": 74.088,
-    "top_pct": 56.503,
+    "top_pct": 56.502,
     "width_pct": 5.179,
     "height_pct": 6.302,
     "site_name": "eBird",
@@ -512,7 +512,7 @@
   {
     "common_name": "Common Loon",
     "detections": 69,
-    "left_pct": 83.297,
+    "left_pct": 83.298,
     "top_pct": 21.393,
     "width_pct": 3.72,
     "height_pct": 5.08,
@@ -562,7 +562,7 @@
   {
     "common_name": "American Goldfinch",
     "detections": 63,
-    "left_pct": 13.092,
+    "left_pct": 13.091,
     "top_pct": 55.66,
     "width_pct": 5.763,
     "height_pct": 5.587,
@@ -712,7 +712,7 @@
   {
     "common_name": "Ring-billed Gull",
     "detections": 27,
-    "left_pct": 59.297,
+    "left_pct": 59.298,
     "top_pct": 51.331,
     "width_pct": 5.179,
     "height_pct": 4.86,
@@ -933,7 +933,7 @@
     "common_name": "Common Nighthawk",
     "detections": 6,
     "left_pct": 78.519,
-    "top_pct": 69.887,
+    "top_pct": 69.886,
     "width_pct": 5.179,
     "height_pct": 5.036,
     "site_name": "eBird",
@@ -943,7 +943,7 @@
     "common_name": "MacGillivray's Warbler",
     "detections": 6,
     "left_pct": 39.9,
-    "top_pct": 62.331,
+    "top_pct": 62.33,
     "width_pct": 6.93,
     "height_pct": 4.427,
     "site_name": "eBird",
@@ -1282,7 +1282,7 @@
   {
     "common_name": "Sooty Shearwater",
     "detections": 1,
-    "left_pct": 80.762,
+    "left_pct": 80.763,
     "top_pct": 39.159,
     "width_pct": 5.179,
     "height_pct": 4.119,
