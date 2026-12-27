@@ -3,7 +3,7 @@
     "common_name": "Chestnut-backed Chickadee",
     "detections": 106,
     "left_pct": 22.374,
-    "top_pct": 24.37,
+    "top_pct": 25.743,
     "width_pct": 22.424,
     "height_pct": 21.954,
     "site_name": "eBird",
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13,
+    "detections": 4,
     "left_pct": 38.385,
-    "top_pct": 47.98,
+    "top_pct": 49.4,
     "width_pct": 11.382,
-    "height_pct": 20.207,
+    "height_pct": 17.368,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -62,8 +62,8 @@
   {
     "common_name": "Brown Creeper",
     "detections": 1,
-    "left_pct": 20.378,
-    "top_pct": 69.843,
+    "left_pct": 27.47,
+    "top_pct": 68.47,
     "width_pct": 12.231,
     "height_pct": 17.12,
     "site_name": "eBird",
@@ -88,15 +88,5 @@
     "height_pct": 11.373,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis%20californicus"
-  },
-  {
-    "common_name": "Spotted Towhee",
-    "detections": 1,
-    "left_pct": 33.713,
-    "top_pct": 70.639,
-    "width_pct": 13.08,
-    "height_pct": 15.53,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/spotow"
   }
 ]
