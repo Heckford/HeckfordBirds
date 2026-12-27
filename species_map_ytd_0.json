@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35959,
+    "detections": 35960,
     "left_pct": 6.271,
     "top_pct": 26.52,
     "width_pct": 6.93,
@@ -682,7 +682,7 @@
   {
     "common_name": "Tundra Swan",
     "detections": 31,
-    "left_pct": 80.853,
+    "left_pct": 80.854,
     "top_pct": 27.352,
     "width_pct": 3.72,
     "height_pct": 4.401,
