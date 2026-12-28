@@ -98,15 +98,5 @@
     "height_pct": 16.1,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/dunlin"
-  },
-  {
-    "common_name": "Bats",
-    "detections": 1,
-    "left_pct": 84.121,
-    "top_pct": 65.924,
-    "width_pct": 7.592,
-    "height_pct": 12.367,
-    "site_name": "iNaturalist",
-    "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
   }
 ]
