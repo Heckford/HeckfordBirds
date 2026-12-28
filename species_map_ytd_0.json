@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35985,
+    "detections": 35986,
     "left_pct": 6.271,
     "top_pct": 26.516,
     "width_pct": 6.93,
@@ -11,9 +11,9 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32382,
+    "detections": 32397,
     "left_pct": 13.675,
-    "top_pct": 25.891,
+    "top_pct": 25.89,
     "width_pct": 7.806,
     "height_pct": 8.195,
     "site_name": "eBird",
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 2545,
+    "detections": 2550,
     "left_pct": 74.088,
     "top_pct": 56.502,
     "width_pct": 5.179,
-    "height_pct": 6.302,
+    "height_pct": 6.303,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -193,7 +193,7 @@
     "common_name": "Pine Siskin",
     "detections": 493,
     "left_pct": 29.469,
-    "top_pct": 35.788,
+    "top_pct": 35.787,
     "width_pct": 3.72,
     "height_pct": 5.606,
     "site_name": "eBird",
@@ -633,7 +633,7 @@
     "common_name": "Sharp-shinned Hawk",
     "detections": 39,
     "left_pct": 56.41,
-    "top_pct": 22.583,
+    "top_pct": 22.582,
     "width_pct": 5.763,
     "height_pct": 4.97,
     "site_name": "eBird",

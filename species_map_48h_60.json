@@ -52,7 +52,7 @@
   {
     "common_name": "House Finch",
     "detections": 2,
-    "left_pct": 12.935,
+    "left_pct": 6.078,
     "top_pct": 71.21,
     "width_pct": 11.57,
     "height_pct": 15.715,
@@ -102,11 +102,21 @@
   {
     "common_name": "Bushtit",
     "detections": 1,
-    "left_pct": 25.718,
+    "left_pct": 18.86,
     "top_pct": 71.195,
     "width_pct": 7.837,
     "height_pct": 15.745,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 1,
+    "left_pct": 27.91,
+    "top_pct": 71.968,
+    "width_pct": 12.503,
+    "height_pct": 14.199,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
   }
 ]
