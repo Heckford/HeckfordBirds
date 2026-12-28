@@ -61,11 +61,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5,
+    "detections": 7,
     "left_pct": 50.587,
     "top_pct": 65.998,
     "width_pct": 15.718,
-    "height_pct": 15.753,
+    "height_pct": 16.251,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -83,7 +83,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 2,
     "left_pct": 67.358,
-    "top_pct": 66.086,
+    "top_pct": 66.335,
     "width_pct": 14.908,
     "height_pct": 15.576,
     "site_name": "eBird",
