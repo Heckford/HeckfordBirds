@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6994,
+    "detections": 6995,
     "left_pct": 67.637,
     "top_pct": 52.254,
     "width_pct": 6.571,
@@ -43,7 +43,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 1986,
     "left_pct": 74.749,
-    "top_pct": 52.31,
+    "top_pct": 52.311,
     "width_pct": 5.906,
     "height_pct": 8.933,
     "site_name": "eBird",
@@ -71,7 +71,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1769,
+    "detections": 1770,
     "left_pct": 41.346,
     "top_pct": 30.498,
     "width_pct": 4.575,

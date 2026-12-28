@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12665,
+    "detections": 12672,
     "left_pct": 74.451,
     "top_pct": 49.43,
     "width_pct": 5.841,
@@ -81,7 +81,7 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 4027,
+    "detections": 4029,
     "left_pct": 43.608,
     "top_pct": 26.225,
     "width_pct": 4.067,
