@@ -21,17 +21,17 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13026,
+    "detections": 13036,
     "left_pct": 21.866,
     "top_pct": 26.382,
     "width_pct": 4.025,
-    "height_pct": 7.056,
+    "height_pct": 7.057,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12640,
+    "detections": 12642,
     "left_pct": 74.201,
     "top_pct": 49.041,
     "width_pct": 5.781,
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Hairy Woodpecker",
-    "detections": 2570,
+    "detections": 2581,
     "left_pct": 73.762,
-    "top_pct": 56.659,
+    "top_pct": 56.658,
     "width_pct": 5.196,
-    "height_pct": 6.326,
+    "height_pct": 6.328,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -281,11 +281,11 @@
   },
   {
     "common_name": "Golden-crowned Sparrow",
-    "detections": 232,
+    "detections": 233,
     "left_pct": 13.322,
-    "top_pct": 42.995,
+    "top_pct": 42.994,
     "width_pct": 6.952,
-    "height_pct": 5.639,
+    "height_pct": 5.64,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gocspa"
   },

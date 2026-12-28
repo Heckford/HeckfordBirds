@@ -20,24 +20,24 @@
     "target_url": "https://ebird.org/species/norfli"
   },
   {
-    "common_name": "Song Sparrow",
-    "detections": 16,
-    "left_pct": 39.335,
-    "top_pct": 20.257,
-    "width_pct": 10.847,
-    "height_pct": 17.023,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/sonspa"
-  },
-  {
     "common_name": "Hairy Woodpecker",
-    "detections": 14,
+    "detections": 34,
     "left_pct": 54.229,
     "top_pct": 66.127,
     "width_pct": 14.085,
-    "height_pct": 17.282,
+    "height_pct": 22.178,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
+  },
+  {
+    "common_name": "Song Sparrow",
+    "detections": 18,
+    "left_pct": 39.335,
+    "top_pct": 19.375,
+    "width_pct": 10.847,
+    "height_pct": 18.787,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Steller's Jay",
