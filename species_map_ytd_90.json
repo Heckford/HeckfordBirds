@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 1534,
+    "detections": 1535,
     "left_pct": 67.92,
     "top_pct": 48.73,
     "width_pct": 8.996,
-    "height_pct": 9.318,
+    "height_pct": 9.319,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 944,
+    "detections": 949,
     "left_pct": 15.626,
-    "top_pct": 38.714,
+    "top_pct": 38.712,
     "width_pct": 6.263,
-    "height_pct": 9.253,
+    "height_pct": 9.257,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
