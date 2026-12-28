@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 6995,
+    "detections": 6996,
     "left_pct": 67.637,
     "top_pct": 52.254,
     "width_pct": 6.571,
@@ -50,24 +50,24 @@
     "target_url": "https://ebird.org/species/haiwoo"
   },
   {
+    "common_name": "Steller's Jay",
+    "detections": 1822,
+    "left_pct": 35.898,
+    "top_pct": 30.247,
+    "width_pct": 4.907,
+    "height_pct": 7.266,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/stejay"
+  },
+  {
     "common_name": "Northern Flicker",
     "detections": 1820,
     "left_pct": 81.195,
-    "top_pct": 52.652,
+    "top_pct": 52.656,
     "width_pct": 5.906,
-    "height_pct": 8.25,
+    "height_pct": 8.242,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
-  },
-  {
-    "common_name": "Steller's Jay",
-    "detections": 1818,
-    "left_pct": 35.898,
-    "top_pct": 29.393,
-    "width_pct": 4.907,
-    "height_pct": 8.973,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Pacific Wren",
@@ -523,7 +523,7 @@
     "common_name": "Pileated Woodpecker",
     "detections": 5,
     "left_pct": 68.801,
-    "top_pct": 69.877,
+    "top_pct": 69.878,
     "width_pct": 6.904,
     "height_pct": 5.918,
     "site_name": "eBird",
