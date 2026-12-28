@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 10,
+    "detections": 5,
     "left_pct": 60.208,
     "top_pct": 20.536,
     "width_pct": 12.249,
-    "height_pct": 20.279,
+    "height_pct": 19.014,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -43,7 +43,7 @@
     "common_name": "Northern Pygmy-Owl",
     "detections": 1,
     "left_pct": 55.91,
-    "top_pct": 42.91,
+    "top_pct": 41.645,
     "width_pct": 20.845,
     "height_pct": 20.748,
     "site_name": "eBird",
