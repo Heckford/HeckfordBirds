@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32419,
+    "detections": 32424,
     "left_pct": 13.182,
     "top_pct": 25.5,
     "width_pct": 7.911,
@@ -21,9 +21,9 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13036,
+    "detections": 13040,
     "left_pct": 21.574,
-    "top_pct": 26.089,
+    "top_pct": 26.088,
     "width_pct": 4.067,
     "height_pct": 7.13,
     "site_name": "eBird",
