@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 35986,
+    "detections": 35987,
     "left_pct": 5.677,
     "top_pct": 26.135,
     "width_pct": 7.024,
@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32417,
+    "detections": 32419,
     "left_pct": 13.182,
     "top_pct": 25.5,
     "width_pct": 7.911,
@@ -41,7 +41,7 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 12549,
+    "detections": 12552,
     "left_pct": 26.122,
     "top_pct": 25.386,
     "width_pct": 4.362,
@@ -143,7 +143,7 @@
     "common_name": "Brown Creeper",
     "detections": 1695,
     "left_pct": 17.526,
-    "top_pct": 34.641,
+    "top_pct": 34.642,
     "width_pct": 4.362,
     "height_pct": 7.465,
     "site_name": "eBird",
@@ -733,7 +733,7 @@
     "common_name": "Sandhill Crane",
     "detections": 26,
     "left_pct": 73.361,
-    "top_pct": 71.103,
+    "top_pct": 71.102,
     "width_pct": 4.658,
     "height_pct": 5.175,
     "site_name": "eBird",
@@ -962,7 +962,7 @@
   {
     "common_name": "Western Gull",
     "detections": 5,
-    "left_pct": 56.386,
+    "left_pct": 56.387,
     "top_pct": 62.296,
     "width_pct": 4.067,
     "height_pct": 4.775,
@@ -983,7 +983,7 @@
     "common_name": "American Pipit",
     "detections": 4,
     "left_pct": 25.234,
-    "top_pct": 68.167,
+    "top_pct": 68.168,
     "width_pct": 4.658,
     "height_pct": 4.716,
     "site_name": "eBird",

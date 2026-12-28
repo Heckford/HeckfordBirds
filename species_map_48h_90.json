@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 199,
+    "detections": 202,
     "left_pct": 14.025,
     "top_pct": 18.861,
     "width_pct": 23.108,
@@ -13,9 +13,9 @@
     "common_name": "Northern Flicker",
     "detections": 33,
     "left_pct": 57.804,
-    "top_pct": 19.184,
+    "top_pct": 19.186,
     "width_pct": 15.23,
-    "height_pct": 22.38,
+    "height_pct": 22.341,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
   },
@@ -25,7 +25,7 @@
     "left_pct": 74.173,
     "top_pct": 18.861,
     "width_pct": 15.23,
-    "height_pct": 23.028,
+    "height_pct": 22.991,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -33,9 +33,9 @@
     "common_name": "Steller's Jay",
     "detections": 9,
     "left_pct": 38.271,
-    "top_pct": 21.755,
+    "top_pct": 21.763,
     "width_pct": 12.605,
-    "height_pct": 16.837,
+    "height_pct": 16.821,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -43,9 +43,9 @@
     "common_name": "Song Sparrow",
     "detections": 5,
     "left_pct": 12.843,
-    "top_pct": 43.812,
+    "top_pct": 43.817,
     "width_pct": 11.729,
-    "height_pct": 16.404,
+    "height_pct": 16.393,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -53,7 +53,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 1,
     "left_pct": 65.113,
-    "top_pct": 43.595,
+    "top_pct": 43.558,
     "width_pct": 16.981,
     "height_pct": 12.922,
     "site_name": "eBird",
