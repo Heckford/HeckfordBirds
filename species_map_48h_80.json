@@ -50,24 +50,24 @@
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
-    "common_name": "Pacific Wren",
-    "detections": 11,
-    "left_pct": 19.089,
-    "top_pct": 44.074,
-    "width_pct": 11.083,
-    "height_pct": 14.922,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/pacwre1"
-  },
-  {
     "common_name": "Anna's Hummingbird",
-    "detections": 10,
+    "detections": 12,
     "left_pct": 46.464,
     "top_pct": 68.737,
     "width_pct": 16.045,
-    "height_pct": 17.058,
+    "height_pct": 14.527,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 11,
+    "left_pct": 19.089,
+    "top_pct": 42.764,
+    "width_pct": 11.083,
+    "height_pct": 17.541,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Brown Creeper",
@@ -93,7 +93,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 2,
     "left_pct": 63.584,
-    "top_pct": 71.453,
+    "top_pct": 70.187,
     "width_pct": 15.218,
     "height_pct": 11.627,
     "site_name": "eBird",
