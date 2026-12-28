@@ -292,7 +292,7 @@
   {
     "common_name": "Ruby-crowned Kinglet",
     "detections": 218,
-    "left_pct": 13.861,
+    "left_pct": 13.86,
     "top_pct": 43.531,
     "width_pct": 6.347,
     "height_pct": 4.613,
@@ -342,7 +342,7 @@
   {
     "common_name": "Townsend's Warbler",
     "detections": 162,
-    "left_pct": 33.448,
+    "left_pct": 33.447,
     "top_pct": 43.444,
     "width_pct": 5.763,
     "height_pct": 4.788,
@@ -362,7 +362,7 @@
   {
     "common_name": "American Robin",
     "detections": 145,
-    "left_pct": 39.685,
+    "left_pct": 39.684,
     "top_pct": 43.123,
     "width_pct": 4.596,
     "height_pct": 5.43,
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 141,
-    "left_pct": 44.755,
-    "top_pct": 43.487,
-    "width_pct": 2.766,
-    "height_pct": 4.703,
+    "detections": 142,
+    "left_pct": 44.754,
+    "top_pct": 43.486,
+    "width_pct": 2.767,
+    "height_pct": 4.704,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
