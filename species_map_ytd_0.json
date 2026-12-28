@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13040,
+    "detections": 13051,
     "left_pct": 21.574,
     "top_pct": 26.088,
     "width_pct": 4.067,
-    "height_pct": 7.13,
+    "height_pct": 7.131,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 142,
+    "detections": 143,
     "left_pct": 12.778,
-    "top_pct": 49.768,
-    "width_pct": 2.804,
-    "height_pct": 4.768,
+    "top_pct": 49.767,
+    "width_pct": 2.805,
+    "height_pct": 4.769,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -422,7 +422,7 @@
   {
     "common_name": "House Finch",
     "detections": 119,
-    "left_pct": 16.063,
+    "left_pct": 16.064,
     "top_pct": 49.489,
     "width_pct": 3.771,
     "height_pct": 5.326,
@@ -452,7 +452,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 26.045,
+    "left_pct": 26.046,
     "top_pct": 49.866,
     "width_pct": 7.024,
     "height_pct": 4.572,
