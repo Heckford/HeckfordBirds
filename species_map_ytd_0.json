@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13051,
+    "detections": 13055,
     "left_pct": 21.574,
     "top_pct": 26.088,
     "width_pct": 4.067,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12645,
+    "detections": 12663,
     "left_pct": 74.451,
     "top_pct": 49.43,
     "width_pct": 5.841,
-    "height_pct": 6.161,
+    "height_pct": 6.162,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -362,7 +362,7 @@
   {
     "common_name": "American Robin",
     "detections": 145,
-    "left_pct": 7.639,
+    "left_pct": 7.638,
     "top_pct": 49.4,
     "width_pct": 4.658,
     "height_pct": 5.504,
@@ -371,11 +371,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 143,
-    "left_pct": 12.778,
-    "top_pct": 49.767,
-    "width_pct": 2.805,
-    "height_pct": 4.769,
+    "detections": 144,
+    "left_pct": 12.777,
+    "top_pct": 49.766,
+    "width_pct": 2.807,
+    "height_pct": 4.77,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
@@ -442,7 +442,7 @@
   {
     "common_name": "Evening Grosbeak",
     "detections": 115,
-    "left_pct": 20.315,
+    "left_pct": 20.316,
     "top_pct": 49.344,
     "width_pct": 5.25,
     "height_pct": 5.616,
@@ -472,7 +472,7 @@
   {
     "common_name": "White-throated Sparrow",
     "detections": 91,
-    "left_pct": 33.55,
+    "left_pct": 33.551,
     "top_pct": 49.777,
     "width_pct": 7.024,
     "height_pct": 4.75,
@@ -502,7 +502,7 @@
   {
     "common_name": "Red-eyed Vireo",
     "detections": 73,
-    "left_pct": 41.055,
+    "left_pct": 41.056,
     "top_pct": 49.59,
     "width_pct": 4.658,
     "height_pct": 5.123,
