@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5098,
+    "detections": 5099,
     "left_pct": 70.943,
     "top_pct": 60.095,
     "width_pct": 7.874,
-    "height_pct": 10.645,
+    "height_pct": 10.646,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 232,
+    "detections": 236,
     "left_pct": 30.104,
-    "top_pct": 37.304,
+    "top_pct": 37.3,
     "width_pct": 5.88,
-    "height_pct": 7.564,
+    "height_pct": 7.573,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
