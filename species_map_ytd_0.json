@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 36003,
+    "detections": 36006,
     "left_pct": 5.677,
     "top_pct": 26.135,
     "width_pct": 7.024,
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12724,
+    "detections": 12728,
     "left_pct": 74.452,
     "top_pct": 49.428,
     "width_pct": 5.841,
@@ -113,7 +113,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 2675,
     "left_pct": 86.504,
-    "top_pct": 50.038,
+    "top_pct": 50.037,
     "width_pct": 5.545,
     "height_pct": 4.946,
     "site_name": "eBird",
@@ -131,7 +131,7 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2590,
+    "detections": 2591,
     "left_pct": 50.213,
     "top_pct": 14.727,
     "width_pct": 3.475,
@@ -332,7 +332,7 @@
   {
     "common_name": "Wood Duck",
     "detections": 170,
-    "left_pct": 88.19,
+    "left_pct": 88.191,
     "top_pct": 15.142,
     "width_pct": 3.179,
     "height_pct": 5.1,
@@ -423,7 +423,7 @@
     "common_name": "House Finch",
     "detections": 119,
     "left_pct": 16.064,
-    "top_pct": 49.49,
+    "top_pct": 49.489,
     "width_pct": 3.771,
     "height_pct": 5.326,
     "site_name": "eBird",
@@ -492,7 +492,7 @@
   {
     "common_name": "Pileated Woodpecker",
     "detections": 79,
-    "left_pct": 74.599,
+    "left_pct": 74.6,
     "top_pct": 65.027,
     "width_pct": 6.137,
     "height_pct": 5.354,
@@ -562,7 +562,7 @@
   {
     "common_name": "American Goldfinch",
     "detections": 63,
-    "left_pct": 24.791,
+    "left_pct": 24.79,
     "top_pct": 55.681,
     "width_pct": 5.841,
     "height_pct": 5.663,
@@ -593,7 +593,7 @@
     "common_name": "Fox Sparrow",
     "detections": 53,
     "left_pct": 31.112,
-    "top_pct": 55.967,
+    "top_pct": 55.966,
     "width_pct": 3.771,
     "height_pct": 5.093,
     "site_name": "eBird",
@@ -705,7 +705,7 @@
     "left_pct": 62.413,
     "top_pct": 21.438,
     "width_pct": 4.362,
-    "height_pct": 5.843,
+    "height_pct": 5.842,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/coohaw"
   },
