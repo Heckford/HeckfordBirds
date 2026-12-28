@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 338,
-    "left_pct": 10.629,
+    "left_pct": 10.798,
     "top_pct": 19.184,
     "width_pct": 21.673,
     "height_pct": 21.219,
@@ -12,7 +12,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 64,
-    "left_pct": 5.826,
+    "left_pct": 5.996,
     "top_pct": 42.111,
     "width_pct": 19.21,
     "height_pct": 19.074,
@@ -22,7 +22,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 57,
-    "left_pct": 26.103,
+    "left_pct": 26.273,
     "top_pct": 42.004,
     "width_pct": 11.001,
     "height_pct": 19.288,
@@ -31,18 +31,18 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 28,
-    "left_pct": 42.317,
-    "top_pct": 19.056,
-    "width_pct": 9.743,
-    "height_pct": 16.696,
+    "detections": 22,
+    "left_pct": 42.487,
+    "top_pct": 19.267,
+    "width_pct": 9.403,
+    "height_pct": 16.273,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Northern Pygmy-Owl",
     "detections": 6,
-    "left_pct": 53.127,
+    "left_pct": 52.957,
     "top_pct": 18.404,
     "width_pct": 15.926,
     "height_pct": 18,
@@ -52,7 +52,7 @@
   {
     "common_name": "Brown Creeper",
     "detections": 3,
-    "left_pct": 3.897,
+    "left_pct": 4.067,
     "top_pct": 63.653,
     "width_pct": 11.822,
     "height_pct": 14.186,
@@ -72,7 +72,7 @@
   {
     "common_name": "House Finch",
     "detections": 2,
-    "left_pct": 16.786,
+    "left_pct": 16.956,
     "top_pct": 63.868,
     "width_pct": 10.18,
     "height_pct": 13.755,
@@ -82,7 +82,7 @@
   {
     "common_name": "Great Blue Heron",
     "detections": 1,
-    "left_pct": 77.016,
+    "left_pct": 76.846,
     "top_pct": 18.404,
     "width_pct": 14.284,
     "height_pct": 16.706,
@@ -92,7 +92,7 @@
   {
     "common_name": "Cackling Goose",
     "detections": 1,
-    "left_pct": 72.214,
+    "left_pct": 72.044,
     "top_pct": 36.71,
     "width_pct": 12.643,
     "height_pct": 12.166,
@@ -112,7 +112,7 @@
   {
     "common_name": "Common Raven",
     "detections": 1,
-    "left_pct": 28.033,
+    "left_pct": 28.202,
     "top_pct": 62.893,
     "width_pct": 11.001,
     "height_pct": 15.705,
@@ -122,7 +122,7 @@
   {
     "common_name": "Tundra Swan",
     "detections": 1,
-    "left_pct": 85.923,
+    "left_pct": 85.754,
     "top_pct": 36.71,
     "width_pct": 10.18,
     "height_pct": 12.166,
@@ -142,7 +142,7 @@
   {
     "common_name": "Red-breasted Nuthatch",
     "detections": 1,
-    "left_pct": 12.27,
+    "left_pct": 12.44,
     "top_pct": 80.199,
     "width_pct": 18.389,
     "height_pct": 11.876,
@@ -152,7 +152,7 @@
   {
     "common_name": "Eurasian Collared-Dove",
     "detections": 1,
-    "left_pct": 74.553,
+    "left_pct": 74.383,
     "top_pct": 58.882,
     "width_pct": 19.21,
     "height_pct": 12.901,
