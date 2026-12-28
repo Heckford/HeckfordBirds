@@ -10,24 +10,24 @@
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 5131,
+    "left_pct": 70.945,
+    "top_pct": 61.047,
+    "width_pct": 7.875,
+    "height_pct": 8.743,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 5130,
     "left_pct": 15.648,
-    "top_pct": 25.336,
+    "top_pct": 25.761,
     "width_pct": 9.47,
-    "height_pct": 9.862,
+    "height_pct": 9.013,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
-  },
-  {
-    "common_name": "Anna's Hummingbird",
-    "detections": 5129,
-    "left_pct": 70.945,
-    "top_pct": 60.094,
-    "width_pct": 7.875,
-    "height_pct": 10.648,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Song Sparrow",
