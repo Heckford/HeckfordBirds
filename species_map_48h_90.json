@@ -1,52 +1,52 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 179,
-    "left_pct": 27.576,
-    "top_pct": 20.523,
-    "width_pct": 28.325,
-    "height_pct": 27.732,
+    "detections": 189,
+    "left_pct": 27.665,
+    "top_pct": 20.64,
+    "width_pct": 28.694,
+    "height_pct": 28.093,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
-    "common_name": "Bald Eagle",
-    "detections": 5,
-    "left_pct": 66.469,
-    "top_pct": 20.523,
-    "width_pct": 12.231,
-    "height_pct": 19.147,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
-  },
-  {
-    "common_name": "Golden-crowned Kinglet",
-    "detections": 4,
-    "left_pct": 21.299,
-    "top_pct": 51.818,
-    "width_pct": 25.107,
-    "height_pct": 17.905,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/gockin"
-  },
-  {
     "common_name": "Song Sparrow",
     "detections": 3,
-    "left_pct": 47.8,
-    "top_pct": 50.347,
-    "width_pct": 14.377,
-    "height_pct": 20.847,
+    "left_pct": 57.771,
+    "top_pct": 24.146,
+    "width_pct": 14.564,
+    "height_pct": 21.081,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
+    "common_name": "Brown Creeper",
+    "detections": 1,
+    "left_pct": 36.831,
+    "top_pct": 50.852,
+    "width_pct": 15.651,
+    "height_pct": 21.907,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/brncre"
+  },
+  {
     "common_name": "Bushtit",
     "detections": 1,
-    "left_pct": 37.232,
-    "top_pct": 73.286,
-    "width_pct": 9.013,
-    "height_pct": 18.106,
+    "left_pct": 53.895,
+    "top_pct": 53.62,
+    "width_pct": 9.274,
+    "height_pct": 16.371,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
+  },
+  {
+    "common_name": "Golden-crowned Kinglet",
+    "detections": 1,
+    "left_pct": 37.284,
+    "top_pct": 74.879,
+    "width_pct": 25.433,
+    "height_pct": 16.432,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/gockin"
   }
 ]
