@@ -221,11 +221,11 @@
   },
   {
     "common_name": "Canada Goose",
-    "detections": 350,
+    "detections": 351,
     "left_pct": 71.995,
     "top_pct": 14.747,
     "width_pct": 4.012,
-    "height_pct": 5.723,
+    "height_pct": 5.724,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
   },
