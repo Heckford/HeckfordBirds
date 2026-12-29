@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 1739,
+    "detections": 1770,
     "left_pct": 32.336,
-    "top_pct": 26.205,
+    "top_pct": 26.198,
     "width_pct": 5.867,
-    "height_pct": 8.753,
+    "height_pct": 8.767,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -71,11 +71,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 1562,
+    "detections": 1609,
     "left_pct": 38.85,
-    "top_pct": 26.536,
+    "top_pct": 26.526,
     "width_pct": 5.469,
-    "height_pct": 8.09,
+    "height_pct": 8.111,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -181,11 +181,11 @@
   },
   {
     "common_name": "Herring Gull",
-    "detections": 51,
+    "detections": 52,
     "left_pct": 47.246,
-    "top_pct": 48.421,
+    "top_pct": 48.417,
     "width_pct": 5.469,
-    "height_pct": 7.01,
+    "height_pct": 7.016,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },

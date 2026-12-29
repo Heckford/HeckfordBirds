@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 36116,
+    "detections": 36118,
     "left_pct": 5.838,
     "top_pct": 26.427,
     "width_pct": 6.952,
@@ -21,17 +21,17 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13199,
+    "detections": 13214,
     "left_pct": 21.572,
-    "top_pct": 26.379,
+    "top_pct": 26.378,
     "width_pct": 4.025,
-    "height_pct": 7.063,
+    "height_pct": 7.064,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12736,
+    "detections": 12738,
     "left_pct": 74.201,
     "top_pct": 48.483,
     "width_pct": 5.781,
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 4053,
+    "detections": 4108,
     "left_pct": 43.381,
-    "top_pct": 26.516,
+    "top_pct": 26.512,
     "width_pct": 4.025,
-    "height_pct": 6.789,
+    "height_pct": 6.797,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -312,7 +312,7 @@
   {
     "common_name": "California Scrub-Jay",
     "detections": 176,
-    "left_pct": 25.781,
+    "left_pct": 25.78,
     "top_pct": 42.949,
     "width_pct": 6.367,
     "height_pct": 5.735,
@@ -345,7 +345,7 @@
     "left_pct": 38.588,
     "top_pct": 43.415,
     "width_pct": 5.781,
-    "height_pct": 4.803,
+    "height_pct": 4.802,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/towwar"
   },
@@ -372,7 +372,7 @@
   {
     "common_name": "American Robin",
     "detections": 145,
-    "left_pct": 6.424,
+    "left_pct": 6.423,
     "top_pct": 49.619,
     "width_pct": 4.611,
     "height_pct": 5.115,
@@ -452,7 +452,7 @@
   {
     "common_name": "Orange-crowned Warbler",
     "detections": 105,
-    "left_pct": 21.39,
+    "left_pct": 21.389,
     "top_pct": 49.914,
     "width_pct": 6.952,
     "height_pct": 4.525,
@@ -512,7 +512,7 @@
   {
     "common_name": "Common Loon",
     "detections": 69,
-    "left_pct": 80.897,
+    "left_pct": 80.898,
     "top_pct": 21.424,
     "width_pct": 3.732,
     "height_pct": 5.095,
@@ -602,7 +602,7 @@
   {
     "common_name": "Mourning Dove",
     "detections": 45,
-    "left_pct": 80.897,
+    "left_pct": 80.898,
     "top_pct": 63.333,
     "width_pct": 4.318,
     "height_pct": 5.114,
@@ -842,7 +842,7 @@
   {
     "common_name": "Marsh Wren",
     "detections": 12,
-    "left_pct": 25.781,
+    "left_pct": 25.78,
     "top_pct": 61.987,
     "width_pct": 3.44,
     "height_pct": 5.187,

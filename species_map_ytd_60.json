@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 7039,
+    "detections": 7040,
     "left_pct": 67.444,
     "top_pct": 52.584,
     "width_pct": 6.779,
@@ -51,33 +51,33 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 1865,
+    "detections": 1896,
     "left_pct": 35.452,
-    "top_pct": 29.43,
+    "top_pct": 29.425,
     "width_pct": 5.063,
-    "height_pct": 7.501,
+    "height_pct": 7.512,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 1831,
+    "left_pct": 41.073,
+    "top_pct": 29.046,
+    "width_pct": 4.72,
+    "height_pct": 8.27,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Northern Flicker",
     "detections": 1798,
     "left_pct": 81.431,
-    "top_pct": 53.005,
+    "top_pct": 53.001,
     "width_pct": 6.092,
-    "height_pct": 8.48,
+    "height_pct": 8.488,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
-  },
-  {
-    "common_name": "Pacific Wren",
-    "detections": 1779,
-    "left_pct": 41.073,
-    "top_pct": 29.695,
-    "width_pct": 4.72,
-    "height_pct": 6.972,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/pacwre1"
   },
   {
     "common_name": "Bald Eagle",
@@ -171,11 +171,11 @@
   },
   {
     "common_name": "Herring Gull",
-    "detections": 83,
+    "detections": 85,
     "left_pct": 47.951,
-    "top_pct": 49.449,
+    "top_pct": 49.445,
     "width_pct": 4.72,
-    "height_pct": 5.905,
+    "height_pct": 5.912,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/euhgul1"
   },
@@ -623,7 +623,7 @@
     "common_name": "Virginia Rail",
     "detections": 3,
     "left_pct": 76.325,
-    "top_pct": 69.537,
+    "top_pct": 69.538,
     "width_pct": 5.063,
     "height_pct": 5.396,
     "site_name": "eBird",
