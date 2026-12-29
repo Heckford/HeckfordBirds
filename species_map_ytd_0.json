@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 36007,
+    "detections": 36011,
     "left_pct": 5.677,
     "top_pct": 26.135,
     "width_pct": 7.024,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32562,
+    "detections": 32630,
     "left_pct": 13.182,
-    "top_pct": 25.498,
+    "top_pct": 25.497,
     "width_pct": 7.912,
-    "height_pct": 8.311,
+    "height_pct": 8.313,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12731,
+    "detections": 12732,
     "left_pct": 74.452,
     "top_pct": 49.428,
     "width_pct": 5.841,
-    "height_pct": 6.165,
+    "height_pct": 6.164,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -52,7 +52,7 @@
   {
     "common_name": "Northern Flicker",
     "detections": 9116,
-    "left_pct": 80.773,
+    "left_pct": 80.774,
     "top_pct": 48.718,
     "width_pct": 5.25,
     "height_pct": 7.585,
@@ -85,7 +85,7 @@
     "left_pct": 43.608,
     "top_pct": 26.223,
     "width_pct": 4.067,
-    "height_pct": 6.861,
+    "height_pct": 6.86,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -302,7 +302,7 @@
   {
     "common_name": "Green-winged Teal",
     "detections": 201,
-    "left_pct": 82.164,
+    "left_pct": 82.165,
     "top_pct": 15.221,
     "width_pct": 5.545,
     "height_pct": 4.941,
@@ -313,7 +313,7 @@
     "common_name": "California Scrub-Jay",
     "detections": 176,
     "left_pct": 25.826,
-    "top_pct": 42.829,
+    "top_pct": 42.828,
     "width_pct": 6.433,
     "height_pct": 5.795,
     "site_name": "eBird",
@@ -372,7 +372,7 @@
   {
     "common_name": "American Robin",
     "detections": 145,
-    "left_pct": 6.269,
+    "left_pct": 6.268,
     "top_pct": 49.568,
     "width_pct": 4.658,
     "height_pct": 5.168,
@@ -485,7 +485,7 @@
     "left_pct": 85.469,
     "top_pct": 58.28,
     "width_pct": 7.024,
-    "height_pct": 4.771,
+    "height_pct": 4.77,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
   },
@@ -862,7 +862,7 @@
   {
     "common_name": "Eurasian Wigeon",
     "detections": 10,
-    "left_pct": 85.117,
+    "left_pct": 85.118,
     "top_pct": 27.628,
     "width_pct": 4.954,
     "height_pct": 4.339,
@@ -942,8 +942,8 @@
   {
     "common_name": "MacGillivray's Warbler",
     "detections": 6,
-    "left_pct": 8.099,
-    "top_pct": 68.283,
+    "left_pct": 8.098,
+    "top_pct": 68.282,
     "width_pct": 7.024,
     "height_pct": 4.487,
     "site_name": "eBird",
@@ -1092,8 +1092,8 @@
   {
     "common_name": "Black-headed Grosbeak",
     "detections": 3,
-    "left_pct": 19.8,
-    "top_pct": 73.747,
+    "left_pct": 19.799,
+    "top_pct": 73.746,
     "width_pct": 6.729,
     "height_pct": 5.052,
     "site_name": "eBird",
@@ -1282,7 +1282,7 @@
   {
     "common_name": "Sooty Shearwater",
     "detections": 1,
-    "left_pct": 80.773,
+    "left_pct": 80.774,
     "top_pct": 39.534,
     "width_pct": 5.25,
     "height_pct": 4.175,
