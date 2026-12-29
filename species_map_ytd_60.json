@@ -400,24 +400,24 @@
     "target_url": "https://ebird.org/species/truswa"
   },
   {
+    "common_name": "Tundra Swan",
+    "detections": 11,
+    "left_pct": 78.224,
+    "top_pct": 23.199,
+    "width_pct": 4.342,
+    "height_pct": 5.091,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/tunswa"
+  },
+  {
     "common_name": "Eurasian Collared-Dove",
     "detections": 11,
     "left_pct": 79.99,
-    "top_pct": 62.641,
+    "top_pct": 62.579,
     "width_pct": 8.087,
-    "height_pct": 5.261,
+    "height_pct": 5.384,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eucdov"
-  },
-  {
-    "common_name": "Tundra Swan",
-    "detections": 10,
-    "left_pct": 78.224,
-    "top_pct": 23.206,
-    "width_pct": 4.342,
-    "height_pct": 5.076,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/tunswa"
   },
   {
     "common_name": "Common Loon",

@@ -372,7 +372,7 @@
   {
     "common_name": "Trumpeter Swan",
     "detections": 9,
-    "left_pct": 69.946,
+    "left_pct": 69.748,
     "top_pct": 24.45,
     "width_pct": 6.258,
     "height_pct": 6.571,
@@ -382,7 +382,7 @@
   {
     "common_name": "Great Blue Heron",
     "detections": 8,
-    "left_pct": 76.85,
+    "left_pct": 76.651,
     "top_pct": 23.745,
     "width_pct": 7.052,
     "height_pct": 7.98,
@@ -392,7 +392,7 @@
   {
     "common_name": "Canada Goose",
     "detections": 6,
-    "left_pct": 84.547,
+    "left_pct": 84.349,
     "top_pct": 24.511,
     "width_pct": 5.463,
     "height_pct": 6.447,
@@ -420,6 +420,16 @@
     "target_url": "https://ebird.org/species/amecro"
   },
   {
+    "common_name": "Tundra Swan",
+    "detections": 5,
+    "left_pct": 90.457,
+    "top_pct": 24.826,
+    "width_pct": 5.066,
+    "height_pct": 5.817,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/tunswa"
+  },
+  {
     "common_name": "Black Oystercatcher",
     "detections": 5,
     "left_pct": 50.464,
@@ -432,8 +442,8 @@
   {
     "common_name": "Snow Goose",
     "detections": 4,
-    "left_pct": 90.656,
-    "top_pct": 24.844,
+    "left_pct": 73.597,
+    "top_pct": 33.382,
     "width_pct": 4.668,
     "height_pct": 5.783,
     "site_name": "eBird",
@@ -442,22 +452,12 @@
   {
     "common_name": "Cackling Goose",
     "detections": 4,
-    "left_pct": 73.398,
+    "left_pct": 78.911,
     "top_pct": 33.382,
     "width_pct": 6.258,
     "height_pct": 5.783,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cacgoo1"
-  },
-  {
-    "common_name": "Tundra Swan",
-    "detections": 4,
-    "left_pct": 80.301,
-    "top_pct": 33.382,
-    "width_pct": 5.066,
-    "height_pct": 5.783,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/tunswa"
   },
   {
     "common_name": "Northern Saw-whet Owl",
@@ -522,7 +522,7 @@
   {
     "common_name": "Western Grebe",
     "detections": 2,
-    "left_pct": 86.012,
+    "left_pct": 85.814,
     "top_pct": 32.693,
     "width_pct": 5.86,
     "height_pct": 7.16,
