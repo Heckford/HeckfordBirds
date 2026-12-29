@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 1770,
+    "detections": 1788,
     "left_pct": 32.336,
-    "top_pct": 26.198,
+    "top_pct": 26.194,
     "width_pct": 5.867,
-    "height_pct": 8.767,
+    "height_pct": 8.775,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
