@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 36011,
+    "detections": 36012,
     "left_pct": 5.677,
     "top_pct": 26.135,
     "width_pct": 7.024,
@@ -65,7 +65,7 @@
     "left_pct": 30.964,
     "top_pct": 26.735,
     "width_pct": 6.729,
-    "height_pct": 5.837,
+    "height_pct": 5.836,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
   },
@@ -114,7 +114,7 @@
     "detections": 2675,
     "left_pct": 86.504,
     "top_pct": 50.037,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 4.946,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
@@ -304,7 +304,7 @@
     "detections": 201,
     "left_pct": 82.165,
     "top_pct": 15.221,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 4.941,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gnwtea"
@@ -324,7 +324,7 @@
     "detections": 174,
     "left_pct": 32.739,
     "top_pct": 42.996,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 5.46,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eursta"
@@ -421,11 +421,11 @@
   },
   {
     "common_name": "House Finch",
-    "detections": 119,
+    "detections": 120,
     "left_pct": 11.407,
-    "top_pct": 49.489,
+    "top_pct": 49.488,
     "width_pct": 3.771,
-    "height_pct": 5.326,
+    "height_pct": 5.328,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/houfin"
   },
@@ -524,7 +524,7 @@
     "detections": 67,
     "left_pct": 41.538,
     "top_pct": 49.499,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 5.306,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/swathr"
@@ -532,7 +532,7 @@
   {
     "common_name": "Cackling Goose",
     "detections": 65,
-    "left_pct": 87.594,
+    "left_pct": 87.595,
     "top_pct": 21.821,
     "width_pct": 4.658,
     "height_pct": 4.561,
@@ -874,7 +874,7 @@
     "detections": 9,
     "left_pct": 56.294,
     "top_pct": 56.559,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 4.931,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sposan"
@@ -1194,7 +1194,7 @@
     "detections": 2,
     "left_pct": 6.121,
     "top_pct": 79.679,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 4.863,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/linspa"
@@ -1224,7 +1224,7 @@
     "detections": 2,
     "left_pct": 74.747,
     "top_pct": 39.03,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 5.182,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pibgre"
@@ -1244,7 +1244,7 @@
     "detections": 2,
     "left_pct": 55.259,
     "top_pct": 67.877,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 4.712,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/lesyel"
@@ -1354,7 +1354,7 @@
     "detections": 1,
     "left_pct": 36.547,
     "top_pct": 79.761,
-    "width_pct": 5.545,
+    "width_pct": 5.546,
     "height_pct": 4.699,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/amered"
