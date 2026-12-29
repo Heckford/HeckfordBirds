@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12732,
+    "detections": 12735,
     "left_pct": 74.45,
     "top_pct": 48.865,
     "width_pct": 5.841,
@@ -221,11 +221,11 @@
   },
   {
     "common_name": "Canada Goose",
-    "detections": 351,
+    "detections": 357,
     "left_pct": 71.886,
-    "top_pct": 14.791,
+    "top_pct": 14.788,
     "width_pct": 4.066,
-    "height_pct": 5.801,
+    "height_pct": 5.806,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
   },
@@ -531,11 +531,11 @@
   },
   {
     "common_name": "Cackling Goose",
-    "detections": 65,
+    "detections": 66,
     "left_pct": 85.467,
-    "top_pct": 21.82,
+    "top_pct": 21.819,
     "width_pct": 4.658,
-    "height_pct": 4.561,
+    "height_pct": 4.563,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cacgoo1"
   },
