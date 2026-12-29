@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 137,
+    "detections": 148,
     "left_pct": 5.025,
-    "top_pct": 44.032,
+    "top_pct": 43.945,
     "width_pct": 10.211,
-    "height_pct": 16.962,
+    "height_pct": 17.136,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -91,11 +91,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 26,
+    "detections": 27,
     "left_pct": 37.715,
-    "top_pct": 44.381,
+    "top_pct": 44.35,
     "width_pct": 10.92,
-    "height_pct": 16.264,
+    "height_pct": 16.326,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
