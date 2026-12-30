@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 36369,
+    "detections": 36371,
     "left_pct": 4.006,
     "top_pct": 25.959,
     "width_pct": 7.049,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32970,
+    "detections": 33002,
     "left_pct": 11.537,
     "top_pct": 25.319,
     "width_pct": 7.939,
-    "height_pct": 8.342,
+    "height_pct": 8.343,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 13069,
+    "detections": 13131,
     "left_pct": 75.756,
-    "top_pct": 48.985,
+    "top_pct": 48.984,
     "width_pct": 5.862,
-    "height_pct": 6.195,
+    "height_pct": 6.198,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -45,7 +45,7 @@
     "left_pct": 24.522,
     "top_pct": 25.208,
     "width_pct": 4.378,
-    "height_pct": 8.565,
+    "height_pct": 8.564,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
@@ -512,7 +512,7 @@
   {
     "common_name": "Common Loon",
     "detections": 69,
-    "left_pct": 82.545,
+    "left_pct": 82.546,
     "top_pct": 21.56,
     "width_pct": 3.784,
     "height_pct": 5.165,
@@ -1072,7 +1072,7 @@
   {
     "common_name": "Sooty Grouse",
     "detections": 3,
-    "left_pct": 85.717,
+    "left_pct": 85.718,
     "top_pct": 70.476,
     "width_pct": 4.081,
     "height_pct": 4.256,
@@ -1303,7 +1303,7 @@
     "common_name": "Western Wood-Pewee",
     "detections": 1,
     "left_pct": 24.077,
-    "top_pct": 79.683,
+    "top_pct": 79.682,
     "width_pct": 5.862,
     "height_pct": 5.199,
     "site_name": "eBird",
