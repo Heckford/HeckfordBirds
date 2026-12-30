@@ -2,7 +2,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 86,
-    "left_pct": 22.28,
+    "left_pct": 13.287,
     "top_pct": 18.618,
     "width_pct": 12.188,
     "height_pct": 31.974,
@@ -12,7 +12,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 78,
-    "left_pct": 61.791,
+    "left_pct": 52.798,
     "top_pct": 18.618,
     "width_pct": 15.438,
     "height_pct": 23.925,
@@ -22,7 +22,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 76,
-    "left_pct": 35.569,
+    "left_pct": 26.575,
     "top_pct": 23.909,
     "width_pct": 22.345,
     "height_pct": 21.393,
@@ -32,7 +32,7 @@
   {
     "common_name": "Pacific Wren",
     "detections": 29,
-    "left_pct": 27.478,
+    "left_pct": 18.485,
     "top_pct": 52.964,
     "width_pct": 12.795,
     "height_pct": 19.175,
@@ -42,7 +42,7 @@
   {
     "common_name": "Song Sparrow",
     "detections": 23,
-    "left_pct": 41.373,
+    "left_pct": 32.38,
     "top_pct": 52.243,
     "width_pct": 11.342,
     "height_pct": 20.618,
@@ -52,7 +52,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 12,
-    "left_pct": 30.194,
+    "left_pct": 21.201,
     "top_pct": 74.511,
     "width_pct": 19.806,
     "height_pct": 18.196,
@@ -62,20 +62,30 @@
   {
     "common_name": "Marbled Murrelet",
     "detections": 6,
-    "left_pct": 62.146,
-    "top_pct": 68.724,
+    "left_pct": 71.986,
+    "top_pct": 18.618,
     "width_pct": 14.728,
     "height_pct": 14.933,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/marmur"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 1,
+    "left_pct": 52.306,
+    "top_pct": 70.853,
+    "width_pct": 16.421,
+    "height_pct": 12.495,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Northern Pygmy-Owl",
     "detections": 1,
-    "left_pct": 61.3,
+    "left_pct": 52.306,
     "top_pct": 44.193,
     "width_pct": 16.421,
-    "height_pct": 14.215,
+    "height_pct": 16.344,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nopowl"
   }

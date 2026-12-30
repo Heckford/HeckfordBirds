@@ -60,12 +60,22 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
+    "common_name": "Anna's Hummingbird",
+    "detections": 9,
+    "left_pct": 72.999,
+    "top_pct": 59.204,
+    "width_pct": 12.218,
+    "height_pct": 13.296,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
+  },
+  {
     "common_name": "Spotted Towhee",
     "detections": 9,
     "left_pct": 42.788,
-    "top_pct": 45.293,
+    "top_pct": 44.778,
     "width_pct": 9.699,
-    "height_pct": 13.152,
+    "height_pct": 14.182,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -85,19 +95,9 @@
     "left_pct": 74.889,
     "top_pct": 16.796,
     "width_pct": 8.439,
-    "height_pct": 12.908,
+    "height_pct": 12.04,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/cangoo"
-  },
-  {
-    "common_name": "Anna's Hummingbird",
-    "detections": 6,
-    "left_pct": 72.999,
-    "top_pct": 60.073,
-    "width_pct": 12.218,
-    "height_pct": 10.672,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Brown Creeper",
@@ -133,7 +133,7 @@
     "common_name": "Northern Flicker",
     "detections": 2,
     "left_pct": 73.629,
-    "top_pct": 71.973,
+    "top_pct": 73.729,
     "width_pct": 10.958,
     "height_pct": 11.952,
     "site_name": "eBird",
@@ -153,7 +153,7 @@
     "common_name": "Green-winged Teal",
     "detections": 1,
     "left_pct": 73.314,
-    "top_pct": 30.932,
+    "top_pct": 30.064,
     "width_pct": 11.588,
     "height_pct": 10.903,
     "site_name": "eBird",
@@ -183,7 +183,7 @@
     "common_name": "Tundra Swan",
     "detections": 1,
     "left_pct": 75.204,
-    "top_pct": 43.063,
+    "top_pct": 42.195,
     "width_pct": 7.809,
     "height_pct": 9.334,
     "site_name": "eBird",

@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13361,
+    "detections": 13369,
     "left_pct": 19.961,
     "top_pct": 25.906,
     "width_pct": 4.081,
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12747,
+    "detections": 12751,
     "left_pct": 75.754,
     "top_pct": 48.992,
     "width_pct": 5.861,
@@ -231,7 +231,7 @@
   },
   {
     "common_name": "Herring Gull",
-    "detections": 349,
+    "detections": 350,
     "left_pct": 59.511,
     "top_pct": 44.155,
     "width_pct": 4.081,
