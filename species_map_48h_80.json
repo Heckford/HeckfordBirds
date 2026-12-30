@@ -60,16 +60,6 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Anna's Hummingbird",
-    "detections": 8,
-    "left_pct": 74.324,
-    "top_pct": 41.209,
-    "width_pct": 15.561,
-    "height_pct": 16.337,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
-  },
-  {
     "common_name": "Marbled Murrelet",
     "detections": 6,
     "left_pct": 56.477,
@@ -78,6 +68,16 @@
     "height_pct": 13.423,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/marmur"
+  },
+  {
+    "common_name": "Anna's Hummingbird",
+    "detections": 6,
+    "left_pct": 74.324,
+    "top_pct": 41.209,
+    "width_pct": 15.561,
+    "height_pct": 13.365,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Spotted Towhee",
