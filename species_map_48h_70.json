@@ -42,7 +42,7 @@
   {
     "common_name": "Golden-crowned Kinglet",
     "detections": 66,
-    "left_pct": 5.353,
+    "left_pct": 5.368,
     "top_pct": 42.901,
     "width_pct": 17.224,
     "height_pct": 16.083,
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 66,
-    "left_pct": 23.534,
-    "top_pct": 42.833,
-    "width_pct": 10.719,
-    "height_pct": 16.219,
+    "detections": 65,
+    "left_pct": 23.549,
+    "top_pct": 42.85,
+    "width_pct": 10.689,
+    "height_pct": 16.186,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -92,7 +92,7 @@
   {
     "common_name": "Spotted Towhee",
     "detections": 12,
-    "left_pct": 35.21,
+    "left_pct": 35.195,
     "top_pct": 42.715,
     "width_pct": 11.335,
     "height_pct": 16.456,

@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 245,
-    "left_pct": 3.694,
+    "left_pct": 3.712,
     "top_pct": 28.484,
     "width_pct": 19.478,
     "height_pct": 19.07,
@@ -12,7 +12,7 @@
   {
     "common_name": "Steller's Jay",
     "detections": 130,
-    "left_pct": 24.131,
+    "left_pct": 24.15,
     "top_pct": 28.186,
     "width_pct": 11.793,
     "height_pct": 19.666,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 52,
-    "left_pct": 36.883,
-    "top_pct": 30.044,
-    "width_pct": 10.469,
-    "height_pct": 15.95,
+    "detections": 51,
+    "left_pct": 36.902,
+    "top_pct": 30.064,
+    "width_pct": 10.433,
+    "height_pct": 15.909,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
