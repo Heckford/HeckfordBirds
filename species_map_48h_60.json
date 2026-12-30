@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 274,
-    "left_pct": 16.659,
+    "left_pct": 16.67,
     "top_pct": 25.096,
     "width_pct": 16.895,
     "height_pct": 16.541,
@@ -11,18 +11,18 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 167,
-    "left_pct": 34.385,
-    "top_pct": 23.403,
-    "width_pct": 9.055,
-    "height_pct": 19.926,
+    "detections": 165,
+    "left_pct": 34.396,
+    "top_pct": 23.424,
+    "width_pct": 9.034,
+    "height_pct": 19.886,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 130,
-    "left_pct": 44.273,
+    "left_pct": 44.262,
     "top_pct": 22.781,
     "width_pct": 9.215,
     "height_pct": 21.171,
