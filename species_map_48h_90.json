@@ -30,30 +30,30 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
+    "common_name": "Golden-crowned Kinglet",
+    "detections": 12,
+    "left_pct": 34.445,
+    "top_pct": 49.958,
+    "width_pct": 22.678,
+    "height_pct": 19.805,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/gockin"
+  },
+  {
     "common_name": "Bald Eagle",
     "detections": 11,
     "left_pct": 67.679,
     "top_pct": 19.65,
     "width_pct": 11.048,
-    "height_pct": 18.975,
+    "height_pct": 22.708,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
-  },
-  {
-    "common_name": "Golden-crowned Kinglet",
-    "detections": 11,
-    "left_pct": 34.445,
-    "top_pct": 50.843,
-    "width_pct": 22.678,
-    "height_pct": 18.035,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/gockin"
   },
   {
     "common_name": "Marbled Murrelet",
     "detections": 6,
     "left_pct": 64.772,
-    "top_pct": 68.603,
+    "top_pct": 72.336,
     "width_pct": 16.863,
     "height_pct": 16.546,
     "site_name": "eBird",
@@ -73,7 +73,7 @@
     "common_name": "Northern Pygmy-Owl",
     "detections": 1,
     "left_pct": 63.803,
-    "top_pct": 40.515,
+    "top_pct": 44.248,
     "width_pct": 18.802,
     "height_pct": 16.276,
     "site_name": "eBird",

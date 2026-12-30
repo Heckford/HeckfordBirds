@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 5076,
+    "detections": 5077,
     "left_pct": 18.97,
     "top_pct": 28.289,
     "width_pct": 8.654,
@@ -101,11 +101,11 @@
   },
   {
     "common_name": "Spotted Towhee",
-    "detections": 622,
+    "detections": 623,
     "left_pct": 16.966,
     "top_pct": 38.376,
     "width_pct": 5.739,
-    "height_pct": 7.858,
+    "height_pct": 7.859,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
