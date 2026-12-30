@@ -10,24 +10,24 @@
     "target_url": "https://ebird.org/species/stejay"
   },
   {
+    "common_name": "Bald Eagle",
+    "detections": 78,
+    "left_pct": 62.287,
+    "top_pct": 18.917,
+    "width_pct": 16.088,
+    "height_pct": 24.931,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/baleag"
+  },
+  {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 76,
     "left_pct": 34.962,
-    "top_pct": 21.464,
+    "top_pct": 24.431,
     "width_pct": 23.285,
-    "height_pct": 28.226,
+    "height_pct": 22.292,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
-  },
-  {
-    "common_name": "Bald Eagle",
-    "detections": 75,
-    "left_pct": 64.142,
-    "top_pct": 18.917,
-    "width_pct": 12.377,
-    "height_pct": 30.494,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Pacific Wren",
@@ -53,7 +53,7 @@
     "common_name": "Marbled Murrelet",
     "detections": 6,
     "left_pct": 62.657,
-    "top_pct": 76.694,
+    "top_pct": 71.131,
     "width_pct": 15.347,
     "height_pct": 15.561,
     "site_name": "eBird",
@@ -73,7 +73,7 @@
     "common_name": "Northern Pygmy-Owl",
     "detections": 1,
     "left_pct": 61.775,
-    "top_pct": 51.131,
+    "top_pct": 45.568,
     "width_pct": 17.111,
     "height_pct": 14.813,
     "site_name": "eBird",

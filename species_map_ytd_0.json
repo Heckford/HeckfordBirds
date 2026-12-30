@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13283,
+    "detections": 13285,
     "left_pct": 19.961,
     "top_pct": 25.908,
     "width_pct": 4.081,
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2723,
+    "detections": 2731,
     "left_pct": 49.917,
-    "top_pct": 14.731,
+    "top_pct": 14.73,
     "width_pct": 3.487,
-    "height_pct": 5.913,
+    "height_pct": 5.914,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
