@@ -290,6 +290,16 @@
     "target_url": "https://ebird.org/species/brdowl"
   },
   {
+    "common_name": "Northern Pygmy-Owl",
+    "detections": 18,
+    "left_pct": 57.614,
+    "top_pct": 16.812,
+    "width_pct": 7.22,
+    "height_pct": 6.293,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/nopowl"
+  },
+  {
     "common_name": "Myotis Bats",
     "detections": 18,
     "left_pct": 51.376,
@@ -298,16 +308,6 @@
     "height_pct": 5.047,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Myotis"
-  },
-  {
-    "common_name": "Northern Pygmy-Owl",
-    "detections": 17,
-    "left_pct": 57.614,
-    "top_pct": 16.361,
-    "width_pct": 7.22,
-    "height_pct": 7.196,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/nopowl"
   },
   {
     "common_name": "Great Horned Owl",
