@@ -50,24 +50,24 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
-    "common_name": "Anna's Hummingbird",
-    "detections": 15,
-    "left_pct": 76.096,
-    "top_pct": 55.031,
-    "width_pct": 15.034,
-    "height_pct": 14.103,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/annhum"
-  },
-  {
     "common_name": "Bald Eagle",
     "detections": 15,
     "left_pct": 61.178,
     "top_pct": 18.017,
     "width_pct": 8.834,
-    "height_pct": 18.28,
+    "height_pct": 15.266,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
+  },
+  {
+    "common_name": "Anna's Hummingbird",
+    "detections": 13,
+    "left_pct": 76.096,
+    "top_pct": 55.031,
+    "width_pct": 15.034,
+    "height_pct": 16.666,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Spotted Towhee",
@@ -83,7 +83,7 @@
     "common_name": "Marbled Murrelet",
     "detections": 7,
     "left_pct": 58.854,
-    "top_pct": 63.526,
+    "top_pct": 60.512,
     "width_pct": 13.484,
     "height_pct": 13.166,
     "site_name": "eBird",
@@ -103,7 +103,7 @@
     "common_name": "Northern Pygmy-Owl",
     "detections": 3,
     "left_pct": 58.079,
-    "top_pct": 37.807,
+    "top_pct": 34.793,
     "width_pct": 15.034,
     "height_pct": 16.274,
     "site_name": "eBird",
@@ -163,7 +163,7 @@
     "common_name": "Herring Gull",
     "detections": 1,
     "left_pct": 60.403,
-    "top_pct": 78.203,
+    "top_pct": 75.189,
     "width_pct": 10.384,
     "height_pct": 12.723,
     "site_name": "eBird",
