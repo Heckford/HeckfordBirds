@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12782,
+    "detections": 12788,
     "left_pct": 75.754,
     "top_pct": 48.991,
     "width_pct": 5.861,
@@ -121,7 +121,7 @@
   },
   {
     "common_name": "Belted Kingfisher",
-    "detections": 2675,
+    "detections": 2676,
     "left_pct": 87.847,
     "top_pct": 48.588,
     "width_pct": 5.564,
