@@ -23,7 +23,7 @@
     "common_name": "Northern Flicker",
     "detections": 67,
     "left_pct": 68.909,
-    "top_pct": 43.45,
+    "top_pct": 42.089,
     "width_pct": 12.74,
     "height_pct": 20.078,
     "site_name": "eBird",
@@ -63,7 +63,7 @@
     "common_name": "Hairy Woodpecker",
     "detections": 34,
     "left_pct": 82.602,
-    "top_pct": 43.666,
+    "top_pct": 42.305,
     "width_pct": 12.74,
     "height_pct": 19.646,
     "site_name": "eBird",
@@ -73,7 +73,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 13,
     "left_pct": 67.811,
-    "top_pct": 64.955,
+    "top_pct": 64.131,
     "width_pct": 14.205,
     "height_pct": 12.98,
     "site_name": "eBird",
@@ -120,24 +120,24 @@
     "target_url": "https://ebird.org/species/marmur"
   },
   {
-    "common_name": "Canada Goose",
-    "detections": 2,
-    "left_pct": 77.22,
-    "top_pct": 21.126,
-    "width_pct": 9.812,
-    "height_pct": 13.4,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/cangoo"
-  },
-  {
     "common_name": "Belted Kingfisher",
     "detections": 2,
     "left_pct": 82.968,
-    "top_pct": 66.296,
+    "top_pct": 63.594,
     "width_pct": 13.473,
-    "height_pct": 10.297,
+    "height_pct": 14.054,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
+  },
+  {
+    "common_name": "Canada Goose",
+    "detections": 1,
+    "left_pct": 77.22,
+    "top_pct": 21.126,
+    "width_pct": 9.812,
+    "height_pct": 12.039,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/cangoo"
   },
   {
     "common_name": "Hermit Thrush",
