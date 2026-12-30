@@ -11,21 +11,21 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5182,
+    "detections": 5199,
     "left_pct": 68.942,
-    "top_pct": 55.819,
+    "top_pct": 55.818,
     "width_pct": 7.209,
-    "height_pct": 7.985,
+    "height_pct": 7.988,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 5161,
+    "detections": 5171,
     "left_pct": 18.915,
     "top_pct": 28.299,
     "width_pct": 8.67,
-    "height_pct": 8.228,
+    "height_pct": 8.23,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -131,11 +131,11 @@
   },
   {
     "common_name": "Brown Creeper",
-    "detections": 237,
+    "detections": 238,
     "left_pct": 32.148,
-    "top_pct": 38.865,
+    "top_pct": 38.864,
     "width_pct": 5.384,
-    "height_pct": 6.921,
+    "height_pct": 6.923,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brncre"
   },
