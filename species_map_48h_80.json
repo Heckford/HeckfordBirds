@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 225,
-    "left_pct": 14.025,
+    "left_pct": 14.063,
     "top_pct": 18.245,
     "width_pct": 21.176,
     "height_pct": 20.732,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 98,
-    "left_pct": 36.243,
-    "top_pct": 18.257,
-    "width_pct": 12.314,
-    "height_pct": 20.708,
+    "detections": 95,
+    "left_pct": 36.281,
+    "top_pct": 18.307,
+    "width_pct": 12.238,
+    "height_pct": 20.608,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
