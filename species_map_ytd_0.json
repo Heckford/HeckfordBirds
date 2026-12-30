@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 32773,
+    "detections": 32784,
     "left_pct": 11.541,
     "top_pct": 25.319,
     "width_pct": 7.939,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 12751,
+    "detections": 12782,
     "left_pct": 75.754,
-    "top_pct": 48.992,
+    "top_pct": 48.991,
     "width_pct": 5.861,
-    "height_pct": 6.184,
+    "height_pct": 6.186,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
