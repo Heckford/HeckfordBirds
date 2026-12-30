@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 7708,
+    "detections": 7709,
     "left_pct": 17.809,
     "top_pct": 26.688,
     "width_pct": 8.785,
@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 7448,
+    "detections": 7449,
     "left_pct": 70.239,
     "top_pct": 56.47,
     "width_pct": 7.305,
@@ -293,7 +293,7 @@
     "common_name": "Downy Woodpecker",
     "detections": 28,
     "left_pct": 76.851,
-    "top_pct": 67.455,
+    "top_pct": 67.456,
     "width_pct": 6.565,
     "height_pct": 6.037,
     "site_name": "eBird",

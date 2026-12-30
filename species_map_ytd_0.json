@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 36371,
+    "detections": 36374,
     "left_pct": 4.006,
     "top_pct": 25.959,
     "width_pct": 7.049,
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 13217,
+    "detections": 13226,
     "left_pct": 75.756,
     "top_pct": 48.982,
     "width_pct": 5.862,
-    "height_pct": 6.201,
+    "height_pct": 6.202,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -372,7 +372,7 @@
   {
     "common_name": "American Robin",
     "detections": 145,
-    "left_pct": 4.6,
+    "left_pct": 4.599,
     "top_pct": 49.474,
     "width_pct": 4.675,
     "height_pct": 5.184,
@@ -733,7 +733,7 @@
     "common_name": "Sandhill Crane",
     "detections": 26,
     "left_pct": 91.171,
-    "top_pct": 64.039,
+    "top_pct": 64.038,
     "width_pct": 4.675,
     "height_pct": 5.192,
     "site_name": "eBird",
@@ -983,7 +983,7 @@
     "common_name": "American Pipit",
     "detections": 4,
     "left_pct": 21.202,
-    "top_pct": 68.38,
+    "top_pct": 68.379,
     "width_pct": 4.675,
     "height_pct": 4.732,
     "site_name": "eBird",
@@ -1022,7 +1022,7 @@
   {
     "common_name": "Virginia Rail",
     "detections": 4,
-    "left_pct": 80.857,
+    "left_pct": 80.858,
     "top_pct": 70.276,
     "width_pct": 4.378,
     "height_pct": 4.656,
@@ -1052,7 +1052,7 @@
   {
     "common_name": "Northern Pintail",
     "detections": 3,
-    "left_pct": 74.513,
+    "left_pct": 74.514,
     "top_pct": 34.09,
     "width_pct": 5.268,
     "height_pct": 4.311,
