@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 197,
+    "detections": 205,
     "left_pct": 75.11,
     "top_pct": 40.194,
     "width_pct": 14.608,
-    "height_pct": 19.072,
+    "height_pct": 19.197,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -70,6 +70,16 @@
     "target_url": "https://ebird.org/species/pacwre1"
   },
   {
+    "common_name": "Spotted Towhee",
+    "detections": 8,
+    "left_pct": 34.055,
+    "top_pct": 44.818,
+    "width_pct": 11.596,
+    "height_pct": 16.272,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/spotow"
+  },
+  {
     "common_name": "Marbled Murrelet",
     "detections": 6,
     "left_pct": 50.939,
@@ -83,21 +93,11 @@
     "common_name": "Northern Flicker",
     "detections": 5,
     "left_pct": 68.446,
-    "top_pct": 60.734,
+    "top_pct": 60.859,
     "width_pct": 13.102,
-    "height_pct": 15.257,
+    "height_pct": 15.27,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
-  },
-  {
-    "common_name": "Spotted Towhee",
-    "detections": 5,
-    "left_pct": 34.055,
-    "top_pct": 45.178,
-    "width_pct": 11.596,
-    "height_pct": 15.552,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/spotow"
   },
   {
     "common_name": "Brown Creeper",
@@ -163,7 +163,7 @@
     "common_name": "Belted Kingfisher",
     "detections": 1,
     "left_pct": 82.528,
-    "top_pct": 61.459,
+    "top_pct": 61.59,
     "width_pct": 13.855,
     "height_pct": 13.808,
     "site_name": "eBird",
