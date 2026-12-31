@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3650,
+    "detections": 3664,
     "left_pct": 65.187,
-    "top_pct": 50.308,
+    "top_pct": 50.307,
     "width_pct": 7.344,
-    "height_pct": 7.999,
+    "height_pct": 8.002,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 2596,
+    "detections": 2598,
     "left_pct": 33.86,
-    "top_pct": 30.658,
+    "top_pct": 30.657,
     "width_pct": 5.113,
-    "height_pct": 9.747,
+    "height_pct": 9.748,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
