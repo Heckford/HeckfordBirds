@@ -21,21 +21,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13555,
+    "detections": 13621,
     "left_pct": 19.96,
-    "top_pct": 25.922,
+    "top_pct": 25.921,
     "width_pct": 4.081,
-    "height_pct": 7.173,
+    "height_pct": 7.177,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 13412,
+    "detections": 13431,
     "left_pct": 76.163,
-    "top_pct": 48.975,
+    "top_pct": 48.974,
     "width_pct": 5.861,
-    "height_pct": 6.208,
+    "height_pct": 6.209,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2853,
+    "detections": 2857,
     "left_pct": 50.325,
     "top_pct": 14.721,
     "width_pct": 3.487,
@@ -821,11 +821,11 @@
   },
   {
     "common_name": "Black-billed Magpie",
-    "detections": 13,
+    "detections": 14,
     "left_pct": 4.899,
-    "top_pct": 62.334,
+    "top_pct": 62.33,
     "width_pct": 6.158,
-    "height_pct": 4.378,
+    "height_pct": 4.386,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bkbmag1"
   },
