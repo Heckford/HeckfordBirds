@@ -31,21 +31,21 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 115,
+    "detections": 109,
     "left_pct": 30.425,
-    "top_pct": 18.94,
+    "top_pct": 19.033,
     "width_pct": 9.889,
-    "height_pct": 21.631,
+    "height_pct": 21.447,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 89,
+    "detections": 80,
     "left_pct": 5.297,
-    "top_pct": 44.014,
+    "top_pct": 44.138,
     "width_pct": 17.269,
-    "height_pct": 16.808,
+    "height_pct": 16.559,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
