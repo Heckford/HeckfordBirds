@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 33115,
+    "detections": 33117,
     "left_pct": 11.539,
     "top_pct": 25.318,
     "width_pct": 7.939,
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 13349,
+    "detections": 13355,
     "left_pct": 75.755,
     "top_pct": 48.976,
     "width_pct": 5.861,
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2842,
+    "detections": 2851,
     "left_pct": 49.917,
-    "top_pct": 14.722,
+    "top_pct": 14.721,
     "width_pct": 3.487,
-    "height_pct": 5.928,
+    "height_pct": 5.93,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
