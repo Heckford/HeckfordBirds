@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 8470,
+    "detections": 8471,
     "left_pct": 8.542,
     "top_pct": 28.294,
     "width_pct": 9.768,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 5473,
+    "detections": 5488,
     "left_pct": 68.635,
-    "top_pct": 56.191,
+    "top_pct": 56.19,
     "width_pct": 7.212,
-    "height_pct": 8.043,
+    "height_pct": 8.045,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -45,7 +45,7 @@
     "left_pct": 76.44,
     "top_pct": 55.301,
     "width_pct": 6.482,
-    "height_pct": 9.822,
+    "height_pct": 9.821,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/haiwoo"
   },
@@ -94,7 +94,7 @@
     "detections": 708,
     "left_pct": 10.186,
     "top_pct": 38.281,
-    "width_pct": 6.116,
+    "width_pct": 6.117,
     "height_pct": 8.079,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/daejun"
@@ -124,7 +124,7 @@
     "detections": 252,
     "left_pct": 23.24,
     "top_pct": 39.25,
-    "width_pct": 8.307,
+    "width_pct": 8.308,
     "height_pct": 6.141,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rebnut"
@@ -172,10 +172,10 @@
   {
     "common_name": "Wood Duck",
     "detections": 51,
-    "left_pct": 68.931,
+    "left_pct": 68.932,
     "top_pct": 15.367,
     "width_pct": 3.926,
-    "height_pct": 6.26,
+    "height_pct": 6.259,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/wooduc"
   },
@@ -233,7 +233,7 @@
     "common_name": "Varied Thrush",
     "detections": 29,
     "left_pct": 38.071,
-    "top_pct": 47.653,
+    "top_pct": 47.652,
     "width_pct": 5.386,
     "height_pct": 6.306,
     "site_name": "eBird",
@@ -432,7 +432,7 @@
   {
     "common_name": "Vesper Bats",
     "detections": 6,
-    "left_pct": 56.31,
+    "left_pct": 56.311,
     "top_pct": 78.788,
     "width_pct": 4.656,
     "height_pct": 4.886,
@@ -483,7 +483,7 @@
     "common_name": "Merlin",
     "detections": 3,
     "left_pct": 53.686,
-    "top_pct": 25.764,
+    "top_pct": 25.763,
     "width_pct": 2.83,
     "height_pct": 6.681,
     "site_name": "eBird",
@@ -504,7 +504,7 @@
     "detections": 3,
     "left_pct": 21.78,
     "top_pct": 62.954,
-    "width_pct": 8.307,
+    "width_pct": 8.308,
     "height_pct": 5.874,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/yerwar"
@@ -512,8 +512,8 @@
   {
     "common_name": "American Goldfinch",
     "detections": 3,
-    "left_pct": 30.681,
-    "top_pct": 62.744,
+    "left_pct": 30.68,
+    "top_pct": 62.743,
     "width_pct": 7.212,
     "height_pct": 6.295,
     "site_name": "eBird",
@@ -584,7 +584,7 @@
     "detections": 2,
     "left_pct": 78.266,
     "top_pct": 38,
-    "width_pct": 6.116,
+    "width_pct": 6.117,
     "height_pct": 5.228,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/eurwig"
@@ -643,8 +643,8 @@
     "common_name": "Northern Saw-whet Owl",
     "detections": 1,
     "left_pct": 57.109,
-    "top_pct": 25.998,
-    "width_pct": 8.307,
+    "top_pct": 25.997,
+    "width_pct": 8.308,
     "height_pct": 6.213,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/nswowl"
@@ -664,7 +664,7 @@
     "detections": 1,
     "left_pct": 49.418,
     "top_pct": 33.582,
-    "width_pct": 6.116,
+    "width_pct": 6.117,
     "height_pct": 6.598,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/rethaw"
