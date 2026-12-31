@@ -361,11 +361,11 @@
   },
   {
     "common_name": "Bushtit",
-    "detections": 149,
+    "detections": 150,
     "left_pct": 43.554,
-    "top_pct": 42.928,
+    "top_pct": 42.927,
     "width_pct": 2.597,
-    "height_pct": 5.377,
+    "height_pct": 5.378,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/bushti"
   },
