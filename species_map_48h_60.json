@@ -50,22 +50,12 @@
     "target_url": "https://ebird.org/species/baleag"
   },
   {
-    "common_name": "Steller's Jay",
-    "detections": 60,
-    "left_pct": 22.724,
-    "top_pct": 38.608,
-    "width_pct": 9.302,
-    "height_pct": 14.214,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/stejay"
-  },
-  {
     "common_name": "Spotted Towhee",
     "detections": 15,
-    "left_pct": 32.866,
-    "top_pct": 39.117,
+    "left_pct": 22.724,
+    "top_pct": 38.607,
     "width_pct": 9.948,
-    "height_pct": 13.195,
+    "height_pct": 14.217,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/spotow"
   },
@@ -73,11 +63,21 @@
     "common_name": "Northern Flicker",
     "detections": 11,
     "left_pct": 84.199,
-    "top_pct": 49.62,
+    "top_pct": 49.626,
     "width_pct": 11.24,
-    "height_pct": 13.568,
+    "height_pct": 13.557,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/norfli"
+  },
+  {
+    "common_name": "Steller's Jay",
+    "detections": 11,
+    "left_pct": 33.512,
+    "top_pct": 39.696,
+    "width_pct": 9.302,
+    "height_pct": 12.037,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/stejay"
   },
   {
     "common_name": "Marbled Murrelet",
