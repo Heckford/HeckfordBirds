@@ -11,9 +11,9 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 33102,
+    "detections": 33115,
     "left_pct": 11.539,
-    "top_pct": 25.319,
+    "top_pct": 25.318,
     "width_pct": 7.939,
     "height_pct": 8.344,
     "site_name": "eBird",
@@ -21,7 +21,7 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13554,
+    "detections": 13555,
     "left_pct": 19.96,
     "top_pct": 25.904,
     "width_pct": 4.081,
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 13347,
+    "detections": 13349,
     "left_pct": 75.755,
     "top_pct": 48.976,
     "width_pct": 5.861,
@@ -81,11 +81,11 @@
   },
   {
     "common_name": "Pacific Wren",
-    "detections": 4117,
+    "detections": 4120,
     "left_pct": 42.07,
     "top_pct": 26.047,
     "width_pct": 4.081,
-    "height_pct": 6.887,
+    "height_pct": 6.888,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/pacwre1"
   },
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2828,
+    "detections": 2842,
     "left_pct": 49.917,
-    "top_pct": 14.723,
+    "top_pct": 14.722,
     "width_pct": 3.487,
-    "height_pct": 5.926,
+    "height_pct": 5.928,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
