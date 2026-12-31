@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 36566,
+    "detections": 36568,
     "left_pct": 4.006,
     "top_pct": 25.978,
     "width_pct": 7.049,
@@ -11,11 +11,11 @@
   },
   {
     "common_name": "Chestnut-backed Chickadee",
-    "detections": 33275,
+    "detections": 33315,
     "left_pct": 11.537,
-    "top_pct": 25.337,
+    "top_pct": 25.336,
     "width_pct": 7.939,
-    "height_pct": 8.346,
+    "height_pct": 8.347,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 13631,
+    "detections": 13640,
     "left_pct": 76.164,
     "top_pct": 48.97,
     "width_pct": 5.862,
@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2921,
+    "detections": 2929,
     "left_pct": 50.325,
-    "top_pct": 14.717,
+    "top_pct": 14.716,
     "width_pct": 3.487,
-    "height_pct": 5.939,
+    "height_pct": 5.94,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -125,7 +125,7 @@
     "left_pct": 88.259,
     "top_pct": 48.584,
     "width_pct": 5.565,
-    "height_pct": 6.989,
+    "height_pct": 6.988,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/belkin1"
   },
@@ -853,7 +853,7 @@
     "common_name": "White-winged Crossbill",
     "detections": 11,
     "left_pct": 21.257,
-    "top_pct": 62.34,
+    "top_pct": 62.339,
     "width_pct": 7.049,
     "height_pct": 4.362,
     "site_name": "eBird",
@@ -882,7 +882,7 @@
   {
     "common_name": "Pine Grosbeak",
     "detections": 9,
-    "left_pct": 28.789,
+    "left_pct": 28.788,
     "top_pct": 61.773,
     "width_pct": 4.378,
     "height_pct": 5.496,
@@ -1173,7 +1173,7 @@
     "common_name": "Rock Pigeon",
     "detections": 2,
     "left_pct": 90.689,
-    "top_pct": 70.389,
+    "top_pct": 70.388,
     "width_pct": 3.784,
     "height_pct": 4.412,
     "site_name": "eBird",
