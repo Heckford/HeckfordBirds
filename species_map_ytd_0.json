@@ -581,11 +581,11 @@
   },
   {
     "common_name": "Barred Owl",
-    "detections": 58,
+    "detections": 59,
     "left_pct": 65.981,
-    "top_pct": 14.698,
+    "top_pct": 14.696,
     "width_pct": 3.487,
-    "height_pct": 5.978,
+    "height_pct": 5.982,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
   },
@@ -660,6 +660,16 @@
     "target_url": "https://ebird.org/species/rufhum"
   },
   {
+    "common_name": "Tundra Swan",
+    "detections": 33,
+    "left_pct": 91.969,
+    "top_pct": 21.901,
+    "width_pct": 3.784,
+    "height_pct": 4.483,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/tunswa"
+  },
+  {
     "common_name": "Bats",
     "detections": 33,
     "left_pct": 62.703,
@@ -668,16 +678,6 @@
     "height_pct": 4.066,
     "site_name": "iNaturalist",
     "target_url": "https://www.inaturalist.org/taxa/search?q=Chiroptera"
-  },
-  {
-    "common_name": "Tundra Swan",
-    "detections": 32,
-    "left_pct": 91.969,
-    "top_pct": 21.902,
-    "width_pct": 3.784,
-    "height_pct": 4.479,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/tunswa"
   },
   {
     "common_name": "Greater White-fronted Goose",
