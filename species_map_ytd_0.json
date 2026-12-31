@@ -581,11 +581,11 @@
   },
   {
     "common_name": "Barred Owl",
-    "detections": 59,
+    "detections": 60,
     "left_pct": 65.981,
-    "top_pct": 14.696,
+    "top_pct": 14.694,
     "width_pct": 3.487,
-    "height_pct": 5.982,
+    "height_pct": 5.986,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/brdowl"
   },
