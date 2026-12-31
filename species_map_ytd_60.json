@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 7678,
+    "detections": 7680,
     "left_pct": 69.42,
     "top_pct": 53.397,
     "width_pct": 6.765,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Golden-crowned Kinglet",
-    "detections": 7395,
+    "detections": 7466,
     "left_pct": 20.09,
-    "top_pct": 29.479,
+    "top_pct": 29.475,
     "width_pct": 8.135,
-    "height_pct": 7.889,
+    "height_pct": 7.897,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   },
@@ -51,11 +51,11 @@
   },
   {
     "common_name": "Steller's Jay",
-    "detections": 1893,
+    "detections": 1899,
     "left_pct": 34.048,
-    "top_pct": 29.682,
+    "top_pct": 29.681,
     "width_pct": 5.052,
-    "height_pct": 7.484,
+    "height_pct": 7.486,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
   },
