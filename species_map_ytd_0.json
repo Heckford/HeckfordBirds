@@ -21,9 +21,9 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 13622,
+    "detections": 13628,
     "left_pct": 19.96,
-    "top_pct": 25.921,
+    "top_pct": 25.92,
     "width_pct": 4.081,
     "height_pct": 7.177,
     "site_name": "eBird",
@@ -31,7 +31,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 13505,
+    "detections": 13507,
     "left_pct": 76.163,
     "top_pct": 48.973,
     "width_pct": 5.861,
@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2860,
+    "detections": 2861,
     "left_pct": 50.325,
     "top_pct": 14.721,
     "width_pct": 3.487,

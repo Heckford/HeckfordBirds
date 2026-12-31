@@ -12,7 +12,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 349,
-    "left_pct": 9.029,
+    "left_pct": 8.517,
     "top_pct": 19.206,
     "width_pct": 19.947,
     "height_pct": 23.361,
@@ -20,24 +20,24 @@
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
-    "common_name": "Bald Eagle",
-    "detections": 194,
-    "left_pct": 51.791,
-    "top_pct": 17.854,
-    "width_pct": 9.15,
-    "height_pct": 22.989,
-    "site_name": "eBird",
-    "target_url": "https://ebird.org/species/baleag"
-  },
-  {
     "common_name": "Song Sparrow",
-    "detections": 191,
-    "left_pct": 29.958,
-    "top_pct": 19.902,
-    "width_pct": 10.125,
-    "height_pct": 21.969,
+    "detections": 198,
+    "left_pct": 29.447,
+    "top_pct": 20.825,
+    "width_pct": 11.148,
+    "height_pct": 20.122,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
+    "common_name": "Bald Eagle",
+    "detections": 195,
+    "left_pct": 50.491,
+    "top_pct": 17.854,
+    "width_pct": 11.75,
+    "height_pct": 18.83,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Golden-crowned Kinglet",
@@ -93,7 +93,7 @@
     "common_name": "Glaucous-winged Gull",
     "detections": 3,
     "left_pct": 48.281,
-    "top_pct": 50.051,
+    "top_pct": 45.892,
     "width_pct": 16.169,
     "height_pct": 13.267,
     "site_name": "eBird",
@@ -143,7 +143,7 @@
     "common_name": "Herring Gull",
     "detections": 1,
     "left_pct": 51.303,
-    "top_pct": 64.792,
+    "top_pct": 60.633,
     "width_pct": 10.125,
     "height_pct": 12.405,
     "site_name": "eBird",
