@@ -111,11 +111,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2857,
+    "detections": 2858,
     "left_pct": 50.325,
     "top_pct": 14.721,
     "width_pct": 3.487,
-    "height_pct": 5.93,
+    "height_pct": 5.931,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
