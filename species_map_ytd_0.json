@@ -31,11 +31,11 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 13467,
+    "detections": 13505,
     "left_pct": 76.163,
-    "top_pct": 48.974,
+    "top_pct": 48.973,
     "width_pct": 5.861,
-    "height_pct": 6.211,
+    "height_pct": 6.212,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
@@ -111,7 +111,7 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 2858,
+    "detections": 2860,
     "left_pct": 50.325,
     "top_pct": 14.721,
     "width_pct": 3.487,
