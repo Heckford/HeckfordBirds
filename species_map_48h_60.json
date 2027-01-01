@@ -1,31 +1,51 @@
 [
   {
+    "common_name": "Chestnut-backed Chickadee",
+    "detections": 58,
+    "left_pct": 23.898,
+    "top_pct": 21.061,
+    "width_pct": 27.674,
+    "height_pct": 27.095,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/chbchi"
+  },
+  {
     "common_name": "Bald Eagle",
-    "detections": 53,
-    "left_pct": 56.681,
-    "top_pct": 20.196,
-    "width_pct": 14.972,
-    "height_pct": 36.748,
+    "detections": 56,
+    "left_pct": 56.236,
+    "top_pct": 20.315,
+    "width_pct": 19.395,
+    "height_pct": 29.973,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 17,
-    "left_pct": 54.136,
-    "top_pct": 69.546,
-    "width_pct": 20.061,
-    "height_pct": 22.072,
+    "detections": 23,
+    "left_pct": 55.765,
+    "top_pct": 63.064,
+    "width_pct": 20.336,
+    "height_pct": 28.472,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
+    "common_name": "Steller's Jay",
+    "detections": 10,
+    "left_pct": 30.188,
+    "top_pct": 50.2,
+    "width_pct": 15.095,
+    "height_pct": 22.698,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/stejay"
+  },
+  {
     "common_name": "Golden-crowned Kinglet",
     "detections": 1,
-    "left_pct": 25.803,
-    "top_pct": 48.09,
-    "width_pct": 24.197,
-    "height_pct": 15.633,
+    "left_pct": 25.471,
+    "top_pct": 74.942,
+    "width_pct": 24.529,
+    "height_pct": 15.848,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/gockin"
   }

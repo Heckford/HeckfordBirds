@@ -1,21 +1,41 @@
 [
   {
+    "common_name": "Chestnut-backed Chickadee",
+    "detections": 53,
+    "left_pct": 18.465,
+    "top_pct": 27.941,
+    "width_pct": 32.759,
+    "height_pct": 27.902,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/chbchi"
+  },
+  {
     "common_name": "Bald Eagle",
     "detections": 32,
-    "left_pct": 43.142,
-    "top_pct": 23.146,
-    "width_pct": 13.716,
-    "height_pct": 33.968,
+    "left_pct": 60.727,
+    "top_pct": 24.373,
+    "width_pct": 17.43,
+    "height_pct": 28.473,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
   {
+    "common_name": "Steller's Jay",
+    "detections": 4,
+    "left_pct": 25.813,
+    "top_pct": 58.828,
+    "width_pct": 18.064,
+    "height_pct": 26.336,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/stejay"
+  },
+  {
     "common_name": "Anna's Hummingbird",
     "detections": 1,
-    "left_pct": 39.059,
-    "top_pct": 73.993,
-    "width_pct": 21.882,
-    "height_pct": 15.586,
+    "left_pct": 57.348,
+    "top_pct": 71.503,
+    "width_pct": 24.187,
+    "height_pct": 17.228,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   }
