@@ -1,42 +1,72 @@
 [
   {
     "common_name": "Bald Eagle",
-    "detections": 54,
-    "left_pct": 60.169,
-    "top_pct": 22.537,
-    "width_pct": 12.999,
-    "height_pct": 32.191,
+    "detections": 65,
+    "left_pct": 67.859,
+    "top_pct": 22.121,
+    "width_pct": 12.509,
+    "height_pct": 30.979,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 54,
-    "left_pct": 22.964,
-    "top_pct": 32.07,
-    "width_pct": 28.086,
-    "height_pct": 29.845,
+    "left_pct": 15.908,
+    "top_pct": 22.796,
+    "width_pct": 27.029,
+    "height_pct": 27.864,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/chbchi"
   },
   {
+    "common_name": "Song Sparrow",
+    "detections": 53,
+    "left_pct": 44.579,
+    "top_pct": 23.616,
+    "width_pct": 14.505,
+    "height_pct": 26.224,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/sonspa"
+  },
+  {
+    "common_name": "Pacific Wren",
+    "detections": 14,
+    "left_pct": 22.277,
+    "top_pct": 53.123,
+    "width_pct": 13.893,
+    "height_pct": 19.505,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/pacwre1"
+  },
+  {
     "common_name": "Anna's Hummingbird",
     "detections": 11,
-    "left_pct": 56.3,
-    "top_pct": 70.723,
-    "width_pct": 20.736,
-    "height_pct": 19.278,
+    "left_pct": 64.136,
+    "top_pct": 68.493,
+    "width_pct": 19.956,
+    "height_pct": 21.795,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
   },
   {
     "common_name": "Steller's Jay",
     "detections": 7,
-    "left_pct": 29.264,
-    "top_pct": 64.474,
-    "width_pct": 15.487,
-    "height_pct": 15.993,
+    "left_pct": 37.812,
+    "top_pct": 53.348,
+    "width_pct": 14.904,
+    "height_pct": 19.055,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/stejay"
+  },
+  {
+    "common_name": "Golden-crowned Kinglet",
+    "detections": 1,
+    "left_pct": 25.497,
+    "top_pct": 75.091,
+    "width_pct": 23.997,
+    "height_pct": 14.521,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/gockin"
   }
 ]
