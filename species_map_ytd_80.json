@@ -1,7 +1,7 @@
 [
   {
     "common_name": "Bald Eagle",
-    "detections": 24,
+    "detections": 40,
     "left_pct": 43.142,
     "top_pct": 23.146,
     "width_pct": 13.716,
@@ -11,7 +11,7 @@
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 3,
+    "detections": 9,
     "left_pct": 39.059,
     "top_pct": 73.993,
     "width_pct": 21.882,

@@ -1,22 +1,32 @@
 [
   {
     "common_name": "Bald Eagle",
-    "detections": 28,
-    "left_pct": 43.142,
-    "top_pct": 23.146,
-    "width_pct": 13.716,
-    "height_pct": 33.968,
+    "detections": 46,
+    "left_pct": 58.379,
+    "top_pct": 22.261,
+    "width_pct": 12.674,
+    "height_pct": 31.386,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
   {
     "common_name": "Anna's Hummingbird",
-    "detections": 4,
-    "left_pct": 39.059,
-    "top_pct": 73.993,
-    "width_pct": 21.882,
-    "height_pct": 15.586,
+    "detections": 21,
+    "left_pct": 54.607,
+    "top_pct": 69.242,
+    "width_pct": 20.218,
+    "height_pct": 20.949,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/annhum"
+  },
+  {
+    "common_name": "Golden-crowned Kinglet",
+    "detections": 1,
+    "left_pct": 25.175,
+    "top_pct": 48.87,
+    "width_pct": 24.313,
+    "height_pct": 14.712,
+    "site_name": "eBird",
+    "target_url": "https://ebird.org/species/gockin"
   }
 ]
