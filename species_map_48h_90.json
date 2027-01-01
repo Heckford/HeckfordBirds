@@ -2,7 +2,7 @@
   {
     "common_name": "Chestnut-backed Chickadee",
     "detections": 101,
-    "left_pct": 14.054,
+    "left_pct": 14.003,
     "top_pct": 20.839,
     "width_pct": 29.317,
     "height_pct": 28.703,
@@ -12,7 +12,7 @@
   {
     "common_name": "Bald Eagle",
     "detections": 60,
-    "left_pct": 66.131,
+    "left_pct": 66.181,
     "top_pct": 20.839,
     "width_pct": 18.088,
     "height_pct": 28.692,
@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Song Sparrow",
-    "detections": 37,
-    "left_pct": 44.814,
-    "top_pct": 21.299,
-    "width_pct": 15.147,
-    "height_pct": 27.783,
+    "detections": 38,
+    "left_pct": 44.764,
+    "top_pct": 21.226,
+    "width_pct": 15.247,
+    "height_pct": 27.928,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/sonspa"
   },
@@ -42,7 +42,7 @@
   {
     "common_name": "Anna's Hummingbird",
     "detections": 8,
-    "left_pct": 64.403,
+    "left_pct": 64.453,
     "top_pct": 63.065,
     "width_pct": 21.544,
     "height_pct": 22.181,
