@@ -21,11 +21,11 @@
   },
   {
     "common_name": "Bald Eagle",
-    "detections": 84,
+    "detections": 86,
     "left_pct": 68.735,
     "top_pct": 22.269,
     "width_pct": 12.038,
-    "height_pct": 29.498,
+    "height_pct": 29.65,
     "site_name": "eBird",
     "target_url": "https://ebird.org/species/baleag"
   },
@@ -33,7 +33,7 @@
     "common_name": "Anna's Hummingbird",
     "detections": 34,
     "left_pct": 64.637,
-    "top_pct": 67.375,
+    "top_pct": 67.527,
     "width_pct": 20.234,
     "height_pct": 18.878,
     "site_name": "eBird",
